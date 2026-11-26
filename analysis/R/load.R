@@ -24,17 +24,17 @@ question_map <- function(include_short_text=FALSE) {
   # Abbreviations of official 2019 signalling questions (effect of assignment).
   # Sterne et al., BMJ 2019;366:l4898, Table 1 (official question wording).
   if(include_short_text) map$short_text <- c(
-    'Random allocation sequence','Concealment until enrolment and assignment',
-    'Baseline imbalance suggesting a randomisation problem',
+    'Random allocation sequence','Concealment until enrollment and assignment',
+    'Baseline imbalance suggesting a randomization problem',
     'Participants aware of assignment','Carers or intervention providers aware of assignment',
     'Deviations arising from trial context','Deviations affecting the outcome',
     'Deviations balanced across groups','Appropriate analysis of assignment effect',
-    'Substantial impact of analysing outside assigned groups',
+    'Substantial impact of analyzing outside assigned groups',
     'Outcome data available for nearly everyone','Evidence against bias from missing data',
     'Missingness potentially depends on true outcome','Missingness likely depends on true outcome',
     'Inappropriate measurement method','Measurement differs across groups',
     'Assessors aware of received intervention','Assessment potentially influenced by awareness',
-    'Assessment likely influenced by awareness','Analysis plan finalised before unblinding',
+    'Assessment likely influenced by awareness','Analysis plan finalized before unblinding',
     'Result selected from eligible outcome measurements','Result selected from eligible analyses')
   map
 }

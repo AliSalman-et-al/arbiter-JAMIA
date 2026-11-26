@@ -3,7 +3,7 @@ figure_legend_sections <- function() {
   supplied <- gsub('grey text','gray text',supplied,fixed=TRUE)
   supplied <- supplied[!startsWith(supplied,'# ') & !startsWith(supplied,'The independent verifier checks archive structure') & !startsWith(supplied,'For the version without')]
   supplied <- gsub('{{eTable:avatar-trace}}','the linked repository AVATAR answer and evidence records',supplied,fixed=TRUE)
-  domains <- 'D1, randomisation process; D2, deviations from intended interventions; D3, missing outcome data; D4, outcome measurement; D5, selection of the reported result.'
+  domains <- 'D1, randomization process; D2, deviations from intended interventions; D3, missing outcome data; D4, outcome measurement; D5, selection of the reported result.'
   sections <- c(paste(supplied,collapse='\n'),
     'Figure 3 Paired evaluation and blinded label choices. Both model arms used the same reported model identifier and documents for 102 trials. Human reviews covered all 510 domain cells before reviewers saw labels. Choices were among three anonymized labels in random order without rationales. The conditional comparison uses 60 agreed choices from 80 cells where arms differed; 20 split choices enter sensitivities. Agreement analyses use all 510 cells.',
     paste('Figure 4 Domain agreement with human reviews and published labels. Blue circles show ARBITER; orange squares, Direct prompting. Bars show 95% CIs. Diamonds show paired ARBITER minus Direct prompting differences in percentage points; zero lines indicate no difference. Each human review includes 510 pooled cells, 102 per domain. Human agreement provides context, not a performance ceiling.',domains,CI_NOTE),

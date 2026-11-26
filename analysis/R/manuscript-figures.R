@@ -75,7 +75,7 @@ study_flow_plot <- function(cells) {
 
 domain_agreement_plot <- function() {
   domains <- c('D1-D5',paste0('D',1:5))
-  labels <- c('Pooled (510 cells)','D1 Randomisation','D2 Deviations','D3 Missing data','D4 Measurement','D5 Reported result')
+  labels <- c('Pooled (510 cells)','D1 Randomization','D2 Deviations','D3 Missing data','D4 Measurement','D5 Reported result')
   panels <- list()
   for(expert in c('1','2')) {
     x <- read_display('independent-estimates') |> filter(adjudicator==expert,metric=='accuracy',domain %in% domains,source %in% c('ARBITER','Unassisted')) |>
