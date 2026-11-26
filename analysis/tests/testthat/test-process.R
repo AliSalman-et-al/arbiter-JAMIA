@@ -26,7 +26,7 @@ test_that('proposals follow official algorithms and no Sonnet departure is recor
 test_that('process differences are paired by trial, not row order', {
   a <- tibble(arm='ARBITER-Sonnet',slug=c('a','b'))
   b <- tibble(arm='Baseline-Sonnet',slug=c('b','a'))
-  fields <- c('wall_seconds','input_tokens','cache_creation_tokens','cache_read_tokens',
+  fields <- c('harness_seconds','input_tokens','cache_creation_tokens','cache_read_tokens',
     'output_tokens','thinking_tokens','cost_usd','turns','agent_steps','continues')
   for(f in fields) { a[[f]]<-c(5,10); b[[f]]<-c(4,3) }
   w <- stratified_cluster_weights(tibble(slug=c('a','b'),meta_id='m'),100,4)

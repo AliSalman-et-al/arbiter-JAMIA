@@ -180,6 +180,8 @@ house_table <- function(x,footnote=NULL,width=6.85) {
   if(all(c('Exact agreement (95% CI)','Weighted κ (95% CI)') %in% visible)) weights <- c(.85,.9,1.4,.4,1.75,1.55)
   else if(all(c('Reference','Coding','ARBITER','Direct prompting','Paired N') %in% visible)) weights <- c(.95,.7,.8,1.4,1.4,.65,1.5)
   else if(all(c('Sensitivity','Specificity') %in% visible)) weights <- c(1.05,.75,.9,.8,1.1,1.15,1.1)
+  else if(all(c('Arm','Run','Low','Some concerns','High','Missing') %in% visible))
+    weights <- c(1.55,.8,1.1,1.25,.95,.8)
   else if(all(c('Low','Some concerns','High','Missing') %in% visible))
     weights <- c(Reference=1,Source=1.1,source=1.1,Domain=.8,domain=.8,N=.45,n=.45,`Human reviewer rating`=1.2,Low=.6,`Some concerns`=.9,High=.6,Missing=.6)[visible]
   else if('Recomputed' %in% visible) weights <- c(.95,.7,1.05,1.15,1.65,1.4)
@@ -192,6 +194,8 @@ house_table <- function(x,footnote=NULL,width=6.85) {
   else if(all(c('Specialty','DOI') %in% visible)) weights <- c(1.3,1.3,1.8,1.8,.65,1.3,.8)
   else if('Specialty' %in% visible) weights <- c(1.25,1.25,2,.55,1.2,.6)
   else if(all(c('Item','Reporting item','Location','Reporting note') %in% visible)) weights <- c(.4,1.1,2.25,3.1)
+  else if(all(c('Trial','Selection','Assessed result','Source and move') %in% visible))
+    weights <- c(.9,1.15,.85,2.55,.7,.7)
   else if('Guideline' %in% visible) weights <- c(.75,.45,1,3.1,1.55)
   else {
     # Reserve readable identifier gutters, then distribute the remaining width.

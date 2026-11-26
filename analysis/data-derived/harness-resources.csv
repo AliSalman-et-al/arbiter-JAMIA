@@ -1,0 +1,613 @@
+arm,run,slug,harness_seconds,cost_usd
+ARBITER-Sonnet,Original,aarnoutse-2017,319.113,
+ARBITER-Sonnet,Original,abbasi-2012,400.452,
+ARBITER-Sonnet,Original,aboelfadl-2022,323.395,
+ARBITER-Sonnet,Original,albert-2013,336.548,
+ARBITER-Sonnet,Original,allen-2014,363.997,
+ARBITER-Sonnet,Original,allsop-2014,411.52,
+ARBITER-Sonnet,Original,amini-2022,331.034,
+ARBITER-Sonnet,Original,an-2021,678.211,
+ARBITER-Sonnet,Original,apalla-2013,242.028,
+ARBITER-Sonnet,Original,arezzo-2008,359.788,
+ARBITER-Sonnet,Original,ascet,309.394,
+ARBITER-Sonnet,Original,ashar-2022,618.586,
+ARBITER-Sonnet,Original,atli-2005,391.864,
+ARBITER-Sonnet,Original,attal-2016,641.002,
+ARBITER-Sonnet,Original,attal-2021,364.051,
+ARBITER-Sonnet,Original,award-1-2014,526.977,
+ARBITER-Sonnet,Original,award-10-2018,482.515,
+ARBITER-Sonnet,Original,award-chn3-2023,435.54,
+ARBITER-Sonnet,Original,bagg-2022,468.157,
+ARBITER-Sonnet,Original,baillard-2006,316.93,
+ARBITER-Sonnet,Original,baillard-2018,310.856,
+ARBITER-Sonnet,Original,banovic26-avatar-2024,377.285,
+ARBITER-Sonnet,Original,barratt-2024,697.482,
+ARBITER-Sonnet,Original,bausys-2023,358.18,
+ARBITER-Sonnet,Original,becker-2015,360.471,
+ARBITER-Sonnet,Original,beerendonk-1996,300.678,
+ARBITER-Sonnet,Original,beerendonk-1999,255.843,
+ARBITER-Sonnet,Original,bendix-1996,287.426,
+ARBITER-Sonnet,Original,bendix-2000,416.434,
+ARBITER-Sonnet,Original,bente-2014,267.311,
+ARBITER-Sonnet,Original,boedt-2023,455.533,
+ARBITER-Sonnet,Original,boeree-2017,538.606,
+ARBITER-Sonnet,Original,cadet,325.472,
+ARBITER-Sonnet,Original,canvas-program,622.842,
+ARBITER-Sonnet,Original,caprie,384.076,
+ARBITER-Sonnet,Original,castoldi-2020,275.489,
+ARBITER-Sonnet,Original,chiba-2021,383.071,
+ARBITER-Sonnet,Original,chua-2022,417.644,
+ARBITER-Sonnet,Original,clyman-2019,401.145,
+ARBITER-Sonnet,Original,dapa-hf,526.844,
+ARBITER-Sonnet,Original,de-waal-2021,302.338,
+ARBITER-Sonnet,Original,declare-timi-58,994.639,
+ARBITER-Sonnet,Original,deliver,506.037,
+ARBITER-Sonnet,Original,dian-2018,358.983,
+ARBITER-Sonnet,Original,duration-8-2016,446.671,
+ARBITER-Sonnet,Original,einarsson-2017,330.146,
+ARBITER-Sonnet,Original,el-khuffash-2021,345.411,
+ARBITER-Sonnet,Original,elixa,494.695,
+ARBITER-Sonnet,Original,empa-reg-outcome,490.021,
+ARBITER-Sonnet,Original,emperor-preserved,642.528,
+ARBITER-Sonnet,Original,emperor-reduced,565.29,
+ARBITER-Sonnet,Original,envision,665.318,
+ARBITER-Sonnet,Original,espinos-2017,297.853,
+ARBITER-Sonnet,Original,exscel,510.614,
+ARBITER-Sonnet,Original,ferreira-2021,329.688,
+ARBITER-Sonnet,Original,fr-as-2018,550.515,
+ARBITER-Sonnet,Original,frat-2019,416.489,
+ARBITER-Sonnet,Original,freeman-2020,380.78,
+ARBITER-Sonnet,Original,fulop-2021,438.421,
+ARBITER-Sonnet,Original,getgoal-duo1-2013,370.513,
+ARBITER-Sonnet,Original,getgoal-f1-2013,450.542,
+ARBITER-Sonnet,Original,getgood-2020,450.214,
+ARBITER-Sonnet,Original,gillis-2014,466.852,
+ARBITER-Sonnet,Original,grant-2017,348.92,
+ARBITER-Sonnet,Original,guitton-2019,428.979,
+ARBITER-Sonnet,Original,gupta-2024,394.073,
+ARBITER-Sonnet,Original,hamido-2021,351.482,
+ARBITER-Sonnet,Original,hanafiah-2022,379.506,
+ARBITER-Sonnet,Original,harmony-outcomes,659.664,
+ARBITER-Sonnet,Original,heemskerk-2016,613.236,
+ARBITER-Sonnet,Original,hill-2017,604.926,
+ARBITER-Sonnet,Original,host-exam,557.569,
+ARBITER-Sonnet,Original,hundscheid-2022,442.38,
+ARBITER-Sonnet,Original,ibrahim-2017,267.232,
+ARBITER-Sonnet,Original,jaber-2016,430.321,
+ARBITER-Sonnet,Original,jindani-2016,312.751,
+ARBITER-Sonnet,Original,kang25-recovery-2020,458.847,
+ARBITER-Sonnet,Original,leader,677.101,
+ARBITER-Sonnet,Original,levin-2011,632.155,
+ARBITER-Sonnet,Original,levin-2016,574.896,
+ARBITER-Sonnet,Original,lv-2023,608.127,
+ARBITER-Sonnet,Original,monaleesa-2,763.088,
+ARBITER-Sonnet,Original,monaleesa-3,754.496,
+ARBITER-Sonnet,Original,monaleesa-7,516.594,
+ARBITER-Sonnet,Original,monarch-2,639.677,
+ARBITER-Sonnet,Original,monarch-3,635.609,
+ARBITER-Sonnet,Original,monarch-plus,475.893,
+ARBITER-Sonnet,Original,nefigard,528.113,
+ARBITER-Sonnet,Original,paloma-2,753.73,
+ARBITER-Sonnet,Original,pioneer-6,782.672,
+ARBITER-Sonnet,Original,potsiurko-2022,328.135,
+ARBITER-Sonnet,Original,rewind,377.458,
+ARBITER-Sonnet,Original,rosen-2021,323.243,
+ARBITER-Sonnet,Original,sanctuary,620.328,
+ARBITER-Sonnet,Original,smart-choice-3,425.753,
+ARBITER-Sonnet,Original,stop-igan,498.792,
+ARBITER-Sonnet,Original,stopdapt-2,505.592,
+ARBITER-Sonnet,Original,stopdapt-3,492.533,
+ARBITER-Sonnet,Original,sung-2020,343.167,
+ARBITER-Sonnet,Original,sustain-6,394.186,
+ARBITER-Sonnet,Original,testing,445.595,
+ARBITER-Sonnet,Original,vel-squez-2018,469.536,
+ARBITER-Sonnet,Repeat 1,aarnoutse-2017,272.318,3.8027394999999995
+ARBITER-Sonnet,Repeat 1,abbasi-2012,272.351,3.3845389
+ARBITER-Sonnet,Repeat 1,aboelfadl-2022,314.926,3.4400978999999996
+ARBITER-Sonnet,Repeat 1,albert-2013,310.312,3.6997712
+ARBITER-Sonnet,Repeat 1,allen-2014,318.709,3.5663140999999996
+ARBITER-Sonnet,Repeat 1,allsop-2014,296.301,3.812104
+ARBITER-Sonnet,Repeat 1,amini-2022,277.762,3.548812
+ARBITER-Sonnet,Repeat 1,an-2021,234.449,2.8754627999999998
+ARBITER-Sonnet,Repeat 1,apalla-2013,193.361,2.5114628
+ARBITER-Sonnet,Repeat 1,arezzo-2008,306.474,3.2424011999999998
+ARBITER-Sonnet,Repeat 1,ascet,215.553,2.9234757
+ARBITER-Sonnet,Repeat 1,ashar-2022,381.699,4.2551347
+ARBITER-Sonnet,Repeat 1,atli-2005,270.452,2.8442659
+ARBITER-Sonnet,Repeat 1,attal-2016,345.642,3.6017634
+ARBITER-Sonnet,Repeat 1,attal-2021,322.87,3.7993404
+ARBITER-Sonnet,Repeat 1,award-1-2014,333.949,3.6508616999999997
+ARBITER-Sonnet,Repeat 1,award-10-2018,344.614,3.6971993000000003
+ARBITER-Sonnet,Repeat 1,award-chn3-2023,319.573,3.9219447
+ARBITER-Sonnet,Repeat 1,bagg-2022,323.111,3.8701445000000003
+ARBITER-Sonnet,Repeat 1,baillard-2006,251.878,3.3548858
+ARBITER-Sonnet,Repeat 1,baillard-2018,272.31,3.0140803
+ARBITER-Sonnet,Repeat 1,banovic26-avatar-2024,253.42,3.1464056
+ARBITER-Sonnet,Repeat 1,barratt-2024,342.751,3.5981476999999997
+ARBITER-Sonnet,Repeat 1,bausys-2023,271.737,3.3276127
+ARBITER-Sonnet,Repeat 1,becker-2015,251.827,3.5152776999999995
+ARBITER-Sonnet,Repeat 1,beerendonk-1996,211.71,2.5976632000000004
+ARBITER-Sonnet,Repeat 1,beerendonk-1999,216.694,2.6338377
+ARBITER-Sonnet,Repeat 1,bendix-1996,226.12,2.8119768
+ARBITER-Sonnet,Repeat 1,bendix-2000,233.954,2.7089251
+ARBITER-Sonnet,Repeat 1,bente-2014,244.369,2.9179616
+ARBITER-Sonnet,Repeat 1,boedt-2023,350.6,3.6236895000000002
+ARBITER-Sonnet,Repeat 1,boeree-2017,343.703,3.8654289000000004
+ARBITER-Sonnet,Repeat 1,cadet,218.477,2.8153307
+ARBITER-Sonnet,Repeat 1,canvas-program,446.174,4.2910538
+ARBITER-Sonnet,Repeat 1,caprie,268.285,3.1516557
+ARBITER-Sonnet,Repeat 1,castoldi-2020,245.405,2.9147983
+ARBITER-Sonnet,Repeat 1,chiba-2021,279.186,3.2492506000000003
+ARBITER-Sonnet,Repeat 1,chua-2022,335.493,3.5197994
+ARBITER-Sonnet,Repeat 1,clyman-2019,343.846,3.7636145
+ARBITER-Sonnet,Repeat 1,dapa-hf,309.976,3.8009202
+ARBITER-Sonnet,Repeat 1,de-waal-2021,236.907,2.9516915000000004
+ARBITER-Sonnet,Repeat 1,declare-timi-58,379.442,3.8399629
+ARBITER-Sonnet,Repeat 1,deliver,297.052,3.3527079
+ARBITER-Sonnet,Repeat 1,dian-2018,283.825,3.2845793
+ARBITER-Sonnet,Repeat 1,duration-8-2016,300.666,3.6665281
+ARBITER-Sonnet,Repeat 1,einarsson-2017,262.177,3.2002337
+ARBITER-Sonnet,Repeat 1,el-khuffash-2021,241.058,3.0073057000000003
+ARBITER-Sonnet,Repeat 1,elixa,363.968,3.4791448000000003
+ARBITER-Sonnet,Repeat 1,empa-reg-outcome,347.721,3.5872791
+ARBITER-Sonnet,Repeat 1,emperor-preserved,345.654,3.5941262
+ARBITER-Sonnet,Repeat 1,emperor-reduced,332.55,3.2993492999999994
+ARBITER-Sonnet,Repeat 1,envision,452.513,4.2673833000000005
+ARBITER-Sonnet,Repeat 1,espinos-2017,269.269,3.1479342
+ARBITER-Sonnet,Repeat 1,exscel,289.738,3.4195492000000005
+ARBITER-Sonnet,Repeat 1,ferreira-2021,234.587,2.8674677
+ARBITER-Sonnet,Repeat 1,fr-as-2018,357.789,3.9991727999999998
+ARBITER-Sonnet,Repeat 1,frat-2019,306.644,3.4344902
+ARBITER-Sonnet,Repeat 1,freeman-2020,283.265,3.2564794
+ARBITER-Sonnet,Repeat 1,fulop-2021,367.123,3.6169285
+ARBITER-Sonnet,Repeat 1,getgoal-duo1-2013,308.36,3.3714044000000003
+ARBITER-Sonnet,Repeat 1,getgoal-f1-2013,349.908,3.7135853
+ARBITER-Sonnet,Repeat 1,getgood-2020,309.181,3.5902095
+ARBITER-Sonnet,Repeat 1,gillis-2014,307.355,3.2666631
+ARBITER-Sonnet,Repeat 1,grant-2017,244.987,2.8111222
+ARBITER-Sonnet,Repeat 1,guitton-2019,302.601,3.4775906
+ARBITER-Sonnet,Repeat 1,gupta-2024,261.214,3.0654538000000002
+ARBITER-Sonnet,Repeat 1,hamido-2021,272.743,3.0975995000000003
+ARBITER-Sonnet,Repeat 1,hanafiah-2022,288.615,3.1185099999999997
+ARBITER-Sonnet,Repeat 1,harmony-outcomes,358.935,3.5798483
+ARBITER-Sonnet,Repeat 1,heemskerk-2016,337.775,3.6643553000000004
+ARBITER-Sonnet,Repeat 1,hill-2017,263.588,3.1188093
+ARBITER-Sonnet,Repeat 1,host-exam,300.571,3.3551603
+ARBITER-Sonnet,Repeat 1,hundscheid-2022,371.228,3.7396779999999996
+ARBITER-Sonnet,Repeat 1,ibrahim-2017,226.009,2.7762786999999998
+ARBITER-Sonnet,Repeat 1,jaber-2016,282.272,3.3475762000000002
+ARBITER-Sonnet,Repeat 1,jindani-2016,181.704,2.5122747
+ARBITER-Sonnet,Repeat 1,kang25-recovery-2020,255.197,3.0147736
+ARBITER-Sonnet,Repeat 1,leader,308.416,3.5003671
+ARBITER-Sonnet,Repeat 1,levin-2011,283.216,3.2186435999999996
+ARBITER-Sonnet,Repeat 1,levin-2016,407.772,4.2670457
+ARBITER-Sonnet,Repeat 1,lv-2023,252.324,3.0631440999999997
+ARBITER-Sonnet,Repeat 1,monaleesa-2,337.029,3.6406766
+ARBITER-Sonnet,Repeat 1,monaleesa-3,290.437,3.3760515
+ARBITER-Sonnet,Repeat 1,monaleesa-7,295.714,3.5366261999999997
+ARBITER-Sonnet,Repeat 1,monarch-2,406.025,4.0177929
+ARBITER-Sonnet,Repeat 1,monarch-3,381.107,4.0844426
+ARBITER-Sonnet,Repeat 1,monarch-plus,297.215,3.4531712
+ARBITER-Sonnet,Repeat 1,nefigard,419.45,4.101861899999999
+ARBITER-Sonnet,Repeat 1,paloma-2,429.314,3.8537043
+ARBITER-Sonnet,Repeat 1,pioneer-6,327.972,3.6813906999999997
+ARBITER-Sonnet,Repeat 1,potsiurko-2022,252.061,3.0664229
+ARBITER-Sonnet,Repeat 1,rewind,359.274,3.7738050000000003
+ARBITER-Sonnet,Repeat 1,rosen-2021,295.232,3.0736588
+ARBITER-Sonnet,Repeat 1,sanctuary,351.422,3.9533533000000003
+ARBITER-Sonnet,Repeat 1,smart-choice-3,301.438,3.4015617000000002
+ARBITER-Sonnet,Repeat 1,stop-igan,305.653,3.3568893
+ARBITER-Sonnet,Repeat 1,stopdapt-2,370.199,4.1600351
+ARBITER-Sonnet,Repeat 1,stopdapt-3,386.467,4.4843627
+ARBITER-Sonnet,Repeat 1,sung-2020,283.42,3.3342869
+ARBITER-Sonnet,Repeat 1,sustain-6,313.16,3.5324295999999995
+ARBITER-Sonnet,Repeat 1,testing,367.711,3.9038119
+ARBITER-Sonnet,Repeat 1,vel-squez-2018,323.137,3.460789
+ARBITER-Sonnet,Repeat 2,aarnoutse-2017,299.227,3.5185606999999997
+ARBITER-Sonnet,Repeat 2,abbasi-2012,309.055,3.3321355000000006
+ARBITER-Sonnet,Repeat 2,aboelfadl-2022,294.491,3.6115855999999997
+ARBITER-Sonnet,Repeat 2,albert-2013,312.403,3.6665473
+ARBITER-Sonnet,Repeat 2,allen-2014,294.754,3.2320791
+ARBITER-Sonnet,Repeat 2,allsop-2014,362.75,4.2992194999999995
+ARBITER-Sonnet,Repeat 2,amini-2022,251.062,3.3695136999999997
+ARBITER-Sonnet,Repeat 2,an-2021,258.419,3.0635138
+ARBITER-Sonnet,Repeat 2,apalla-2013,209.72,2.6242663
+ARBITER-Sonnet,Repeat 2,arezzo-2008,290.543,3.2771980000000003
+ARBITER-Sonnet,Repeat 2,ascet,224.895,2.8892482
+ARBITER-Sonnet,Repeat 2,ashar-2022,421.322,4.1835246
+ARBITER-Sonnet,Repeat 2,atli-2005,300.067,3.0557479
+ARBITER-Sonnet,Repeat 2,attal-2016,304.645,3.4189491999999997
+ARBITER-Sonnet,Repeat 2,attal-2021,339.122,3.7476939
+ARBITER-Sonnet,Repeat 2,award-1-2014,416.538,4.2804602
+ARBITER-Sonnet,Repeat 2,award-10-2018,518.022,5.1151091
+ARBITER-Sonnet,Repeat 2,award-chn3-2023,324.912,3.8225397
+ARBITER-Sonnet,Repeat 2,bagg-2022,295.902,3.5181959999999997
+ARBITER-Sonnet,Repeat 2,baillard-2006,175.982,2.500153
+ARBITER-Sonnet,Repeat 2,baillard-2018,212.512,2.6738066999999996
+ARBITER-Sonnet,Repeat 2,banovic26-avatar-2024,311.595,3.5057128
+ARBITER-Sonnet,Repeat 2,barratt-2024,331.582,3.9485968999999996
+ARBITER-Sonnet,Repeat 2,bausys-2023,299.918,2.9583712999999996
+ARBITER-Sonnet,Repeat 2,becker-2015,277.498,3.0547438
+ARBITER-Sonnet,Repeat 2,beerendonk-1996,215.243,2.641625
+ARBITER-Sonnet,Repeat 2,beerendonk-1999,216.303,2.6313162
+ARBITER-Sonnet,Repeat 2,bendix-1996,231.502,2.6513434
+ARBITER-Sonnet,Repeat 2,bendix-2000,229.477,2.7277262999999996
+ARBITER-Sonnet,Repeat 2,bente-2014,227.844,2.7122684999999995
+ARBITER-Sonnet,Repeat 2,boedt-2023,388.324,3.7730826000000004
+ARBITER-Sonnet,Repeat 2,boeree-2017,413.05,4.3877206
+ARBITER-Sonnet,Repeat 2,cadet,275.843,3.3907337
+ARBITER-Sonnet,Repeat 2,canvas-program,297.427,3.2425038
+ARBITER-Sonnet,Repeat 2,caprie,245.637,3.1437958
+ARBITER-Sonnet,Repeat 2,castoldi-2020,247.469,2.9957418
+ARBITER-Sonnet,Repeat 2,chiba-2021,261.501,2.9323259000000004
+ARBITER-Sonnet,Repeat 2,chua-2022,319.2,3.5086633999999997
+ARBITER-Sonnet,Repeat 2,clyman-2019,293.196,3.4859235
+ARBITER-Sonnet,Repeat 2,dapa-hf,323.085,3.7792573
+ARBITER-Sonnet,Repeat 2,de-waal-2021,255.898,3.0141833
+ARBITER-Sonnet,Repeat 2,declare-timi-58,404.432,3.8718608
+ARBITER-Sonnet,Repeat 2,deliver,320.4,3.3880346
+ARBITER-Sonnet,Repeat 2,dian-2018,264.117,3.0229162
+ARBITER-Sonnet,Repeat 2,duration-8-2016,332.709,3.9253362
+ARBITER-Sonnet,Repeat 2,einarsson-2017,308.781,3.2103485000000003
+ARBITER-Sonnet,Repeat 2,el-khuffash-2021,209.365,2.8270526
+ARBITER-Sonnet,Repeat 2,elixa,308.411,3.3630384
+ARBITER-Sonnet,Repeat 2,empa-reg-outcome,389.354,4.5369318
+ARBITER-Sonnet,Repeat 2,emperor-preserved,373.357,3.819763
+ARBITER-Sonnet,Repeat 2,emperor-reduced,339.08,3.5303250999999998
+ARBITER-Sonnet,Repeat 2,envision,376.168,4.006146
+ARBITER-Sonnet,Repeat 2,espinos-2017,230.551,2.721528
+ARBITER-Sonnet,Repeat 2,exscel,310.458,3.5440525
+ARBITER-Sonnet,Repeat 2,ferreira-2021,287.347,2.9527949000000002
+ARBITER-Sonnet,Repeat 2,fr-as-2018,421.133,3.8978729999999997
+ARBITER-Sonnet,Repeat 2,frat-2019,330.08,3.4316135
+ARBITER-Sonnet,Repeat 2,freeman-2020,299.141,3.3614406000000003
+ARBITER-Sonnet,Repeat 2,fulop-2021,270.611,3.0312492
+ARBITER-Sonnet,Repeat 2,getgoal-duo1-2013,283.011,3.2450665
+ARBITER-Sonnet,Repeat 2,getgoal-f1-2013,294.341,3.406485
+ARBITER-Sonnet,Repeat 2,getgood-2020,319.298,3.7516755999999996
+ARBITER-Sonnet,Repeat 2,gillis-2014,321.748,3.3579586
+ARBITER-Sonnet,Repeat 2,grant-2017,227.845,2.611002
+ARBITER-Sonnet,Repeat 2,guitton-2019,320.436,3.2610763
+ARBITER-Sonnet,Repeat 2,gupta-2024,284.334,3.2735759
+ARBITER-Sonnet,Repeat 2,hamido-2021,210.973,2.757657
+ARBITER-Sonnet,Repeat 2,hanafiah-2022,230.552,2.8998379000000005
+ARBITER-Sonnet,Repeat 2,harmony-outcomes,348.622,3.5194894
+ARBITER-Sonnet,Repeat 2,heemskerk-2016,316.688,3.4283255
+ARBITER-Sonnet,Repeat 2,hill-2017,307.101,3.2093945
+ARBITER-Sonnet,Repeat 2,host-exam,281.563,3.2027547999999997
+ARBITER-Sonnet,Repeat 2,hundscheid-2022,333.276,3.4272333
+ARBITER-Sonnet,Repeat 2,ibrahim-2017,216.35,2.8534812
+ARBITER-Sonnet,Repeat 2,jaber-2016,373.647,3.8222723
+ARBITER-Sonnet,Repeat 2,jindani-2016,184.073,2.5034976
+ARBITER-Sonnet,Repeat 2,kang25-recovery-2020,228.714,2.8234377000000004
+ARBITER-Sonnet,Repeat 2,leader,342.939,3.5192900999999996
+ARBITER-Sonnet,Repeat 2,levin-2011,268.15,3.1367537000000003
+ARBITER-Sonnet,Repeat 2,levin-2016,299.064,3.9131641999999998
+ARBITER-Sonnet,Repeat 2,lv-2023,269.154,3.2530162000000002
+ARBITER-Sonnet,Repeat 2,monaleesa-2,326.338,3.6249767999999998
+ARBITER-Sonnet,Repeat 2,monaleesa-3,294.544,3.4528474
+ARBITER-Sonnet,Repeat 2,monaleesa-7,421.943,4.055734
+ARBITER-Sonnet,Repeat 2,monarch-2,333.289,3.9060316999999998
+ARBITER-Sonnet,Repeat 2,monarch-3,409.39,4.297173
+ARBITER-Sonnet,Repeat 2,monarch-plus,299.997,3.4027700000000003
+ARBITER-Sonnet,Repeat 2,nefigard,344.206,3.7666182
+ARBITER-Sonnet,Repeat 2,paloma-2,415.894,3.6693374000000003
+ARBITER-Sonnet,Repeat 2,pioneer-6,358.131,3.8581491999999997
+ARBITER-Sonnet,Repeat 2,potsiurko-2022,226.191,2.9639897
+ARBITER-Sonnet,Repeat 2,rewind,318.803,3.4346997
+ARBITER-Sonnet,Repeat 2,rosen-2021,273.795,2.7550817999999997
+ARBITER-Sonnet,Repeat 2,sanctuary,342.915,4.0203411000000004
+ARBITER-Sonnet,Repeat 2,smart-choice-3,294.799,3.6338464000000004
+ARBITER-Sonnet,Repeat 2,stop-igan,327.492,3.2955250000000005
+ARBITER-Sonnet,Repeat 2,stopdapt-2,343.259,3.9397213
+ARBITER-Sonnet,Repeat 2,stopdapt-3,325.06,4.0491087
+ARBITER-Sonnet,Repeat 2,sung-2020,288.292,3.1966379
+ARBITER-Sonnet,Repeat 2,sustain-6,347.098,3.5274877
+ARBITER-Sonnet,Repeat 2,testing,370.749,3.8282253
+ARBITER-Sonnet,Repeat 2,vel-squez-2018,369.259,3.7010006
+Baseline-Sonnet,Original,aarnoutse-2017,35.737,
+Baseline-Sonnet,Original,abbasi-2012,30.139,
+Baseline-Sonnet,Original,aboelfadl-2022,27.045,
+Baseline-Sonnet,Original,albert-2013,31.157,
+Baseline-Sonnet,Original,allen-2014,19.68,
+Baseline-Sonnet,Original,allsop-2014,24.024,
+Baseline-Sonnet,Original,amini-2022,26.191,
+Baseline-Sonnet,Original,an-2021,25.228,
+Baseline-Sonnet,Original,apalla-2013,17.902,
+Baseline-Sonnet,Original,arezzo-2008,27.251,
+Baseline-Sonnet,Original,ascet,23.823,
+Baseline-Sonnet,Original,ashar-2022,44.792,
+Baseline-Sonnet,Original,atli-2005,23.816,
+Baseline-Sonnet,Original,attal-2016,28.371,
+Baseline-Sonnet,Original,attal-2021,35.547,
+Baseline-Sonnet,Original,award-1-2014,33.094,
+Baseline-Sonnet,Original,award-10-2018,21.147,
+Baseline-Sonnet,Original,award-chn3-2023,26.463,
+Baseline-Sonnet,Original,bagg-2022,28.843,
+Baseline-Sonnet,Original,baillard-2006,20.699,
+Baseline-Sonnet,Original,baillard-2018,26.567,
+Baseline-Sonnet,Original,banovic26-avatar-2024,28.702,
+Baseline-Sonnet,Original,barratt-2024,51.124,
+Baseline-Sonnet,Original,bausys-2023,30.422,
+Baseline-Sonnet,Original,becker-2015,29.719,
+Baseline-Sonnet,Original,beerendonk-1996,27.098,
+Baseline-Sonnet,Original,beerendonk-1999,24.002,
+Baseline-Sonnet,Original,bendix-1996,51.244,
+Baseline-Sonnet,Original,bendix-2000,28.16,
+Baseline-Sonnet,Original,bente-2014,30.519,
+Baseline-Sonnet,Original,boedt-2023,48.098,
+Baseline-Sonnet,Original,boeree-2017,34.6,
+Baseline-Sonnet,Original,cadet,26.085,
+Baseline-Sonnet,Original,canvas-program,18.437,
+Baseline-Sonnet,Original,caprie,22.133,
+Baseline-Sonnet,Original,castoldi-2020,24.691,
+Baseline-Sonnet,Original,chiba-2021,30.983,
+Baseline-Sonnet,Original,chua-2022,34.712,
+Baseline-Sonnet,Original,clyman-2019,36.118,
+Baseline-Sonnet,Original,dapa-hf,12.769,
+Baseline-Sonnet,Original,de-waal-2021,28.344,
+Baseline-Sonnet,Original,declare-timi-58,21.991,
+Baseline-Sonnet,Original,deliver,19.224,
+Baseline-Sonnet,Original,dian-2018,31.608,
+Baseline-Sonnet,Original,duration-8-2016,15.136,
+Baseline-Sonnet,Original,einarsson-2017,21.717,
+Baseline-Sonnet,Original,el-khuffash-2021,29.366,
+Baseline-Sonnet,Original,elixa,18.108,
+Baseline-Sonnet,Original,empa-reg-outcome,12.89,
+Baseline-Sonnet,Original,emperor-preserved,13.354,
+Baseline-Sonnet,Original,emperor-reduced,12.051,
+Baseline-Sonnet,Original,envision,49.72,
+Baseline-Sonnet,Original,espinos-2017,23.973,
+Baseline-Sonnet,Original,exscel,12.161,
+Baseline-Sonnet,Original,ferreira-2021,26.427,
+Baseline-Sonnet,Original,fr-as-2018,26.398,
+Baseline-Sonnet,Original,frat-2019,13.727,
+Baseline-Sonnet,Original,freeman-2020,35.006,
+Baseline-Sonnet,Original,fulop-2021,35.38,
+Baseline-Sonnet,Original,getgoal-duo1-2013,23.03,
+Baseline-Sonnet,Original,getgoal-f1-2013,31.076,
+Baseline-Sonnet,Original,getgood-2020,29.719,
+Baseline-Sonnet,Original,gillis-2014,28.263,
+Baseline-Sonnet,Original,grant-2017,21.778,
+Baseline-Sonnet,Original,guitton-2019,19.971,
+Baseline-Sonnet,Original,gupta-2024,15.333,
+Baseline-Sonnet,Original,hamido-2021,26.658,
+Baseline-Sonnet,Original,hanafiah-2022,24.356,
+Baseline-Sonnet,Original,harmony-outcomes,14.435,
+Baseline-Sonnet,Original,heemskerk-2016,24.699,
+Baseline-Sonnet,Original,hill-2017,24.506,
+Baseline-Sonnet,Original,host-exam,27.925,
+Baseline-Sonnet,Original,hundscheid-2022,24.526,
+Baseline-Sonnet,Original,ibrahim-2017,23.828,
+Baseline-Sonnet,Original,jaber-2016,40.734,
+Baseline-Sonnet,Original,jindani-2016,21.591,
+Baseline-Sonnet,Original,kang25-recovery-2020,21.545,
+Baseline-Sonnet,Original,leader,11.316,
+Baseline-Sonnet,Original,levin-2011,24.817,
+Baseline-Sonnet,Original,levin-2016,32.335,
+Baseline-Sonnet,Original,lv-2023,32.762,
+Baseline-Sonnet,Original,monaleesa-2,17.138,
+Baseline-Sonnet,Original,monaleesa-3,26.571,
+Baseline-Sonnet,Original,monaleesa-7,25.88,
+Baseline-Sonnet,Original,monarch-2,22.74,
+Baseline-Sonnet,Original,monarch-3,22.561,
+Baseline-Sonnet,Original,monarch-plus,20.162,
+Baseline-Sonnet,Original,nefigard,43.06,
+Baseline-Sonnet,Original,paloma-2,20.246,
+Baseline-Sonnet,Original,pioneer-6,15.465,
+Baseline-Sonnet,Original,potsiurko-2022,24.531,
+Baseline-Sonnet,Original,rewind,11.231,
+Baseline-Sonnet,Original,rosen-2021,28.885,
+Baseline-Sonnet,Original,sanctuary,42.055,
+Baseline-Sonnet,Original,smart-choice-3,27.121,
+Baseline-Sonnet,Original,stop-igan,26.268,
+Baseline-Sonnet,Original,stopdapt-2,29.273,
+Baseline-Sonnet,Original,stopdapt-3,27.509,
+Baseline-Sonnet,Original,sung-2020,36.508,
+Baseline-Sonnet,Original,sustain-6,17.39,
+Baseline-Sonnet,Original,testing,41.994,
+Baseline-Sonnet,Original,vel-squez-2018,26.837,
+Baseline-Sonnet,Repeat 1,aarnoutse-2017,23.813,0.1536351
+Baseline-Sonnet,Repeat 1,abbasi-2012,31.95,0.0797383
+Baseline-Sonnet,Repeat 1,aboelfadl-2022,26.288,0.0931153
+Baseline-Sonnet,Repeat 1,albert-2013,32.57,0.0960868
+Baseline-Sonnet,Repeat 1,allen-2014,29.058,0.08098839999999999
+Baseline-Sonnet,Repeat 1,allsop-2014,24.914,0.07413660000000001
+Baseline-Sonnet,Repeat 1,amini-2022,23.356,0.07087239999999999
+Baseline-Sonnet,Repeat 1,an-2021,21.804,0.060929800000000006
+Baseline-Sonnet,Repeat 1,apalla-2013,18.261,0.0616281
+Baseline-Sonnet,Repeat 1,arezzo-2008,24.88,0.1070187
+Baseline-Sonnet,Repeat 1,ascet,22.055,0.1059341
+Baseline-Sonnet,Repeat 1,ashar-2022,33.234,0.23951039999999998
+Baseline-Sonnet,Repeat 1,atli-2005,23.399,0.0714499
+Baseline-Sonnet,Repeat 1,attal-2016,27.639,0.10098069999999999
+Baseline-Sonnet,Repeat 1,attal-2021,25.653,0.09069160000000001
+Baseline-Sonnet,Repeat 1,award-1-2014,17.099,0.024382099999999997
+Baseline-Sonnet,Repeat 1,award-10-2018,20.84,0.1559929
+Baseline-Sonnet,Repeat 1,award-chn3-2023,14.626,0.021882099999999998
+Baseline-Sonnet,Repeat 1,bagg-2022,25.302,0.0847409
+Baseline-Sonnet,Repeat 1,baillard-2006,19.995,0.0591061
+Baseline-Sonnet,Repeat 1,baillard-2018,22.468,0.08263989999999999
+Baseline-Sonnet,Repeat 1,banovic26-avatar-2024,26.079,0.14786839999999998
+Baseline-Sonnet,Repeat 1,barratt-2024,29.071,0.2265164
+Baseline-Sonnet,Repeat 1,bausys-2023,29.35,0.10144389999999999
+Baseline-Sonnet,Repeat 1,becker-2015,24.019,0.10052589999999999
+Baseline-Sonnet,Repeat 1,beerendonk-1996,22.503,0.060904400000000004
+Baseline-Sonnet,Repeat 1,beerendonk-1999,24.567,0.1227192
+Baseline-Sonnet,Repeat 1,bendix-1996,37.099,0.1338176
+Baseline-Sonnet,Repeat 1,bendix-2000,26.414,0.06970130000000001
+Baseline-Sonnet,Repeat 1,bente-2014,26.341,0.074035
+Baseline-Sonnet,Repeat 1,boedt-2023,32.995,0.12265469999999999
+Baseline-Sonnet,Repeat 1,boeree-2017,26.52,0.1331305
+Baseline-Sonnet,Repeat 1,cadet,22.826,0.0650967
+Baseline-Sonnet,Repeat 1,canvas-program,17.496,0.0628207
+Baseline-Sonnet,Repeat 1,caprie,18.192,0.059747800000000004
+Baseline-Sonnet,Repeat 1,castoldi-2020,21.423,0.0661797
+Baseline-Sonnet,Repeat 1,chiba-2021,28.853,0.09179939999999999
+Baseline-Sonnet,Repeat 1,chua-2022,24.581,0.1088827
+Baseline-Sonnet,Repeat 1,clyman-2019,24.699,0.1428398
+Baseline-Sonnet,Repeat 1,dapa-hf,15.7,0.0996107
+Baseline-Sonnet,Repeat 1,de-waal-2021,25.114,0.0889678
+Baseline-Sonnet,Repeat 1,declare-timi-58,18.667,0.056446800000000005
+Baseline-Sonnet,Repeat 1,deliver,15.938,0.0968551
+Baseline-Sonnet,Repeat 1,dian-2018,29.387,0.1448531
+Baseline-Sonnet,Repeat 1,duration-8-2016,17.126,0.0247801
+Baseline-Sonnet,Repeat 1,einarsson-2017,23.797,0.0970934
+Baseline-Sonnet,Repeat 1,el-khuffash-2021,19.97,0.101586
+Baseline-Sonnet,Repeat 1,elixa,10.213,0.0151801
+Baseline-Sonnet,Repeat 1,empa-reg-outcome,16.805,0.0614979
+Baseline-Sonnet,Repeat 1,emperor-preserved,17.096,0.0644859
+Baseline-Sonnet,Repeat 1,emperor-reduced,10.807,0.0176501
+Baseline-Sonnet,Repeat 1,envision,25.047,0.16034089999999998
+Baseline-Sonnet,Repeat 1,espinos-2017,21.299,0.1611486
+Baseline-Sonnet,Repeat 1,exscel,16.308,0.0619952
+Baseline-Sonnet,Repeat 1,ferreira-2021,22.338,0.092248
+Baseline-Sonnet,Repeat 1,fr-as-2018,25.569,0.1615115
+Baseline-Sonnet,Repeat 1,frat-2019,21.782,0.0938308
+Baseline-Sonnet,Repeat 1,freeman-2020,33.086,0.1548098
+Baseline-Sonnet,Repeat 1,fulop-2021,39.053,0.1229704
+Baseline-Sonnet,Repeat 1,getgoal-duo1-2013,24.757,0.1533041
+Baseline-Sonnet,Repeat 1,getgoal-f1-2013,30.401,0.1528497
+Baseline-Sonnet,Repeat 1,getgood-2020,22.367,0.1012088
+Baseline-Sonnet,Repeat 1,gillis-2014,26.909,0.0949807
+Baseline-Sonnet,Repeat 1,grant-2017,19.834,0.06779160000000001
+Baseline-Sonnet,Repeat 1,guitton-2019,17.114,0.0728577
+Baseline-Sonnet,Repeat 1,gupta-2024,16.672,0.061184699999999995
+Baseline-Sonnet,Repeat 1,hamido-2021,25.86,0.094679
+Baseline-Sonnet,Repeat 1,hanafiah-2022,24.807,0.0914471
+Baseline-Sonnet,Repeat 1,harmony-outcomes,20.601,0.1169534
+Baseline-Sonnet,Repeat 1,heemskerk-2016,16.159,0.049966000000000003
+Baseline-Sonnet,Repeat 1,hill-2017,27.13,0.1478197
+Baseline-Sonnet,Repeat 1,host-exam,20.664,0.09484519999999999
+Baseline-Sonnet,Repeat 1,hundscheid-2022,13.669,0.020484099999999998
+Baseline-Sonnet,Repeat 1,ibrahim-2017,19.577,0.0658675
+Baseline-Sonnet,Repeat 1,jaber-2016,38.395,0.1888101
+Baseline-Sonnet,Repeat 1,jindani-2016,20.352,0.13503220000000002
+Baseline-Sonnet,Repeat 1,kang25-recovery-2020,26.512,0.1534606
+Baseline-Sonnet,Repeat 1,leader,12.856,0.0427409
+Baseline-Sonnet,Repeat 1,levin-2011,22.978,0.09699239999999999
+Baseline-Sonnet,Repeat 1,levin-2016,25.9,0.11063880000000001
+Baseline-Sonnet,Repeat 1,lv-2023,23.556,0.0992242
+Baseline-Sonnet,Repeat 1,monaleesa-2,15.705,0.0605514
+Baseline-Sonnet,Repeat 1,monaleesa-3,14.613,0.0884369
+Baseline-Sonnet,Repeat 1,monaleesa-7,11.17,0.0173281
+Baseline-Sonnet,Repeat 1,monarch-2,17.209,0.1339146
+Baseline-Sonnet,Repeat 1,monarch-3,17.089,0.0563886
+Baseline-Sonnet,Repeat 1,monarch-plus,25.497,0.21209160000000002
+Baseline-Sonnet,Repeat 1,nefigard,34.272,0.1282659
+Baseline-Sonnet,Repeat 1,paloma-2,13.954,0.020854099999999997
+Baseline-Sonnet,Repeat 1,pioneer-6,19.95,0.12351369999999999
+Baseline-Sonnet,Repeat 1,potsiurko-2022,20.312,0.09481730000000001
+Baseline-Sonnet,Repeat 1,rewind,17.634,0.06622019999999999
+Baseline-Sonnet,Repeat 1,rosen-2021,28.37,0.0788708
+Baseline-Sonnet,Repeat 1,sanctuary,37.479,0.2979303
+Baseline-Sonnet,Repeat 1,smart-choice-3,41.405,0.2248079
+Baseline-Sonnet,Repeat 1,stop-igan,26.102,0.11340639999999999
+Baseline-Sonnet,Repeat 1,stopdapt-2,26.86,0.1258979
+Baseline-Sonnet,Repeat 1,stopdapt-3,33.805,0.13647289999999998
+Baseline-Sonnet,Repeat 1,sung-2020,32.526,0.15435010000000002
+Baseline-Sonnet,Repeat 1,sustain-6,16.411,0.053424400000000004
+Baseline-Sonnet,Repeat 1,testing,29.49,0.2281227
+Baseline-Sonnet,Repeat 1,vel-squez-2018,25.843,0.113662
+Baseline-Sonnet,Repeat 2,aarnoutse-2017,21.945,0.13927689999999998
+Baseline-Sonnet,Repeat 2,abbasi-2012,25.295,0.0715597
+Baseline-Sonnet,Repeat 2,aboelfadl-2022,31.824,0.0956158
+Baseline-Sonnet,Repeat 2,albert-2013,28.746,0.08830239999999999
+Baseline-Sonnet,Repeat 2,allen-2014,31.179,0.07853610000000001
+Baseline-Sonnet,Repeat 2,allsop-2014,22.303,0.06913739999999999
+Baseline-Sonnet,Repeat 2,amini-2022,28.627,0.075625
+Baseline-Sonnet,Repeat 2,an-2021,25.379,0.0620077
+Baseline-Sonnet,Repeat 2,apalla-2013,19.948,0.0613882
+Baseline-Sonnet,Repeat 2,arezzo-2008,26.799,0.103087
+Baseline-Sonnet,Repeat 2,ascet,20.157,0.1011272
+Baseline-Sonnet,Repeat 2,ashar-2022,31.111,0.2735597
+Baseline-Sonnet,Repeat 2,atli-2005,23.153,0.06826839999999999
+Baseline-Sonnet,Repeat 2,attal-2016,31.233,0.10059739999999999
+Baseline-Sonnet,Repeat 2,attal-2021,30.697,0.1105578
+Baseline-Sonnet,Repeat 2,award-1-2014,25.746,0.143092
+Baseline-Sonnet,Repeat 2,award-10-2018,19.872,0.1427246
+Baseline-Sonnet,Repeat 2,award-chn3-2023,21.754,0.0550467
+Baseline-Sonnet,Repeat 2,bagg-2022,26.372,0.07793510000000001
+Baseline-Sonnet,Repeat 2,baillard-2006,23.815,0.0574116
+Baseline-Sonnet,Repeat 2,baillard-2018,24.738,0.078845
+Baseline-Sonnet,Repeat 2,banovic26-avatar-2024,28.808,0.1397065
+Baseline-Sonnet,Repeat 2,barratt-2024,29.432,0.2341459
+Baseline-Sonnet,Repeat 2,bausys-2023,26.495,0.0924196
+Baseline-Sonnet,Repeat 2,becker-2015,26.629,0.1022996
+Baseline-Sonnet,Repeat 2,beerendonk-1996,24.825,0.0606659
+Baseline-Sonnet,Repeat 2,beerendonk-1999,21.808,0.1156832
+Baseline-Sonnet,Repeat 2,bendix-1996,19.697,0.0618784
+Baseline-Sonnet,Repeat 2,bendix-2000,19.78,0.059530400000000004
+Baseline-Sonnet,Repeat 2,bente-2014,22.417,0.0695235
+Baseline-Sonnet,Repeat 2,boedt-2023,48.952,0.2189685
+Baseline-Sonnet,Repeat 2,boeree-2017,33.899,0.14727310000000002
+Baseline-Sonnet,Repeat 2,cadet,23.225,0.0626577
+Baseline-Sonnet,Repeat 2,canvas-program,18.155,0.0610406
+Baseline-Sonnet,Repeat 2,caprie,18.439,0.0564455
+Baseline-Sonnet,Repeat 2,castoldi-2020,22.902,0.06755180000000001
+Baseline-Sonnet,Repeat 2,chiba-2021,24.664,0.0951072
+Baseline-Sonnet,Repeat 2,chua-2022,27.819,0.1151438
+Baseline-Sonnet,Repeat 2,clyman-2019,25.087,0.1416785
+Baseline-Sonnet,Repeat 2,dapa-hf,16.185,0.1005007
+Baseline-Sonnet,Repeat 2,de-waal-2021,23.42,0.0830158
+Baseline-Sonnet,Repeat 2,declare-timi-58,18.606,0.0621661
+Baseline-Sonnet,Repeat 2,deliver,15.701,0.050010599999999995
+Baseline-Sonnet,Repeat 2,dian-2018,36.273,0.1460875
+Baseline-Sonnet,Repeat 2,duration-8-2016,16.913,0.0220804
+Baseline-Sonnet,Repeat 2,einarsson-2017,25.677,0.09780119999999999
+Baseline-Sonnet,Repeat 2,el-khuffash-2021,19.116,0.0971463
+Baseline-Sonnet,Repeat 2,elixa,12.861,0.0177813
+Baseline-Sonnet,Repeat 2,empa-reg-outcome,12.158,0.0161876
+Baseline-Sonnet,Repeat 2,emperor-preserved,9.75,0.0135735
+Baseline-Sonnet,Repeat 2,emperor-reduced,15.337,0.11747189999999999
+Baseline-Sonnet,Repeat 2,envision,37.317,0.2479813
+Baseline-Sonnet,Repeat 2,espinos-2017,22.196,0.1583921
+Baseline-Sonnet,Repeat 2,exscel,12.745,0.0175639
+Baseline-Sonnet,Repeat 2,ferreira-2021,23.22,0.0917827
+Baseline-Sonnet,Repeat 2,fr-as-2018,45.199,0.3505864
+Baseline-Sonnet,Repeat 2,frat-2019,21.532,0.0888058
+Baseline-Sonnet,Repeat 2,freeman-2020,29.811,0.1489406
+Baseline-Sonnet,Repeat 2,fulop-2021,45.493,0.1291072
+Baseline-Sonnet,Repeat 2,getgoal-duo1-2013,19.199,0.13972279999999998
+Baseline-Sonnet,Repeat 2,getgoal-f1-2013,23.116,0.1320616
+Baseline-Sonnet,Repeat 2,getgood-2020,13.914,0.0183759
+Baseline-Sonnet,Repeat 2,gillis-2014,21.676,0.0776725
+Baseline-Sonnet,Repeat 2,grant-2017,19.907,0.066145
+Baseline-Sonnet,Repeat 2,guitton-2019,19.544,0.0825597
+Baseline-Sonnet,Repeat 2,gupta-2024,18.798,0.0579073
+Baseline-Sonnet,Repeat 2,hamido-2021,23.178,0.08774539999999999
+Baseline-Sonnet,Repeat 2,hanafiah-2022,26.413,0.0986972
+Baseline-Sonnet,Repeat 2,harmony-outcomes,16.148,0.063369
+Baseline-Sonnet,Repeat 2,heemskerk-2016,17.892,0.0506804
+Baseline-Sonnet,Repeat 2,hill-2017,28.615,0.1580866
+Baseline-Sonnet,Repeat 2,host-exam,20.388,0.1017887
+Baseline-Sonnet,Repeat 2,hundscheid-2022,13.903,0.018443900000000003
+Baseline-Sonnet,Repeat 2,ibrahim-2017,22.109,0.0669276
+Baseline-Sonnet,Repeat 2,jaber-2016,29.251,0.1423129
+Baseline-Sonnet,Repeat 2,jindani-2016,22.488,0.1367621
+Baseline-Sonnet,Repeat 2,kang25-recovery-2020,19.756,0.0750901
+Baseline-Sonnet,Repeat 2,leader,9.029,0.0127822
+Baseline-Sonnet,Repeat 2,levin-2011,21.077,0.09132989999999999
+Baseline-Sonnet,Repeat 2,levin-2016,24.323,0.1053395
+Baseline-Sonnet,Repeat 2,lv-2023,27.841,0.1659011
+Baseline-Sonnet,Repeat 2,monaleesa-2,18.672,0.0614043
+Baseline-Sonnet,Repeat 2,monaleesa-3,18.064,0.1274745
+Baseline-Sonnet,Repeat 2,monaleesa-7,15.675,0.0529436
+Baseline-Sonnet,Repeat 2,monarch-2,21.478,0.0733672
+Baseline-Sonnet,Repeat 2,monarch-3,23.295,0.1356963
+Baseline-Sonnet,Repeat 2,monarch-plus,30.1,0.23164579999999999
+Baseline-Sonnet,Repeat 2,nefigard,30.499,0.2047294
+Baseline-Sonnet,Repeat 2,paloma-2,11.422,0.0153021
+Baseline-Sonnet,Repeat 2,pioneer-6,16.248,0.052025800000000004
+Baseline-Sonnet,Repeat 2,potsiurko-2022,23.731,0.0942943
+Baseline-Sonnet,Repeat 2,rewind,10.853,0.016033600000000002
+Baseline-Sonnet,Repeat 2,rosen-2021,25.319,0.069494
+Baseline-Sonnet,Repeat 2,sanctuary,32.783,0.25206870000000003
+Baseline-Sonnet,Repeat 2,smart-choice-3,29.591,0.151451
+Baseline-Sonnet,Repeat 2,stop-igan,22.464,0.1050064
+Baseline-Sonnet,Repeat 2,stopdapt-2,13.122,0.017179299999999998
+Baseline-Sonnet,Repeat 2,stopdapt-3,38.575,0.182819
+Baseline-Sonnet,Repeat 2,sung-2020,27.26,0.0959633
+Baseline-Sonnet,Repeat 2,sustain-6,15.502,0.057354800000000004
+Baseline-Sonnet,Repeat 2,testing,28.81,0.250574
+Baseline-Sonnet,Repeat 2,vel-squez-2018,22.57,0.1062208

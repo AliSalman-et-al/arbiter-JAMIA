@@ -73,3 +73,11 @@ Reporting amendment, 2 November 2026: the separate failure-mode Table 1 has been
 Supplementary presentation amendment (2 November 2026): eTables are ordered by first manuscript citation. Previous numbers 1, 4, 2, 6, 8, 4A, 3, 9, 7, 9A, 5B, 5, 5A become eTables 1–13, respectively. Lettered subtables are standalone tables. Main table/figure numbers, saved results, uncertainty and benchmark runs are unchanged.
 
 The author subsequently requested removal of the post hoc display label from table headings and notes. Analysis provenance, stored results and estimates remain unchanged.
+
+## Revision 1 analyses
+
+The original runs remain the basis of the main evaluation. Runtime is the sum of terminal model-turn `duration_ms` per trial, converted to minutes. Table 2 gives median (IQR) and mean (SD), with paired mean contrasts. The original API cost point ledger remains the source for the original runs.
+
+The supplement adds two binary thresholds, exact agreement within reference-severity strata, and direction of disagreement. Missing model ratings count as incorrect for agreement and binary classification and are counted separately in the direction table. The same-result analysis includes all three workbook variants of “same” and resamples the restricted trial set within its reviews. Published Overall agreement uses the subset with published Overall ratings. The per-trial table uses the curated workbook's structured fields and logs display corrections separately.
+
+Repeatability compares three observed runs per arm. All cross-run contrasts share the original trial-cluster weights. Pairwise exact agreement and all-three equality retain all cells. Fleiss kappa uses complete three-run ratings. Within-arm intervals resample trials and preserve all three runs. Repeat costs use the original Sonnet rate card applied to terminal model token counts, including additional calls. The extraction script requires local raw logs and ARBITER bundles. The analysis build uses the versioned derived ledgers.

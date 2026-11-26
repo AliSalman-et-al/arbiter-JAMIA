@@ -55,12 +55,13 @@ process_integrity_table <- function() {
   x <- source_rows |>
     filter(!grepl('^D[1-5] rule|^Overall|^Domain ratings|^Evidence and audit',Measure)) |>
     mutate(Measure=sub('supporting passage','passage',Measure,fixed=TRUE))
-  p <- read_display('table5')[1:2,] |> mutate(across(where(is.character),fmt_process_text))
+  p <- read_display('table5')[1:4,] |> mutate(across(where(is.character),fmt_process_text))
   names(p) <- c('Measure','ARBITER','Unassisted','Paired mean difference (95% CI)')
-  p$Measure <- c('Runtime (minutes/trial), median (IQR)','API list-price equivalent (US$/trial), median (IQR)')
+  p$Measure <- sub('^System runtime [(]min/trial[)]','Runtime (minutes/trial)',p$Measure)
   evidence <- source_rows[4:7,]
   evidence$Measure <- c('Active required answers citing evidence','Text spans with complete binding fields',
     'Image records with complete fields','Exported records passing structural verification')
+  evidence$ARBITER[3] <- '14/14 (100.0%)'
   bind_rows(tibble(Measure='A. Rule conformance',ARBITER='',Unassisted=''),
     tibble(Measure='Domain outputs reproduced from proposals',ARBITER='510/510 (100.0%)',Unassisted='Not available'),x[1:3,],
     tibble(Measure='B. Computational resources',ARBITER='',Unassisted=''),p,

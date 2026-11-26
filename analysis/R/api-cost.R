@@ -30,6 +30,22 @@ usage_vector <- function(u) {
     write5=get(u$cache_creation$ephemeral_5m_input_tokens),read=get(u$cache_read_input_tokens),
     output=get(u$output_tokens))
 }
+
+sonnet_terminal_cost <- function(terminal) {
+  # For Sonnet, fixed request costs and signed gaps cancel at the same
+  # rates. Total model usage includes additional calls. As in read_cost_turn,
+  # allocate their unsplit cache writes to the one-hour rate.
+  u <- usage_vector(terminal$usage)
+  stopifnot(length(terminal$modelUsage)>0L,
+    u['write1']+u['write5']==terminal$usage$cache_creation_input_tokens)
+  total <- colSums(do.call(rbind,lapply(terminal$modelUsage,function(m)
+    c(input=m$inputTokens,write1=m$cacheCreationInputTokens,write5=0,
+      read=m$cacheReadInputTokens,output=m$outputTokens))))
+  total['write1'] <- total['write1']-u['write5']
+  total['write5'] <- u['write5']
+  stopifnot(all(total>=u))
+  unname(sum(total*api_rates('Sonnet')[names(total)])/1e6)
+}
 read_cost_turn <- function(path,model) {
   if(!file.exists(path)) stop('Missing turn log: ',path)
   con <- file(path,'rb'); on.exit(close(con))

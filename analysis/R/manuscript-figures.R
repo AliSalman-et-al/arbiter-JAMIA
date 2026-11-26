@@ -17,13 +17,20 @@ export_manuscript_figure <- function(plot,name,height_mm,width_mm=174) {
   invisible(plot)
 }
 study_flow_plot <- function(cells) {
+  exclusions <- readr::read_csv('output/tables/trial-exclusions.csv',show_col_types=FALSE)
+  unsupported <- sum(grepl('unsupported design',exclusions$Reason,fixed=TRUE))
+  replacements <- sum(grepl('replaced by',exclusions$Reason,fixed=TRUE))
+  duplicates <- sum(grepl('Same RCT',exclusions$Reason,fixed=TRUE))
+  trials <- n_distinct(cells$slug)
   nodes <- tibble(
     x=c(5,5,1.65,5,8.35,3.325,8.35,2.5,7.5,6.15,8.7),
     y=c(14,12.6,10.65,10.65,10.65,8.1,8.1,5.75,5.75,2.7,2.7),
     w=c(9.6,9.6,3.1,3.1,3.1,6.45,3.1,4.6,4.6,2.4,2.4),
-    h=c(.8,.9,1.7,1.7,1.7,1.3,1.3,1.9,1.9,1.2,1.2),
-    label=c('105 benchmark trials; 3 unsupported designs excluded',
-      '102 trials from 16 reviews; five domains per trial',
+    h=c(1.05,.9,1.7,1.7,1.7,1.3,1.3,1.9,1.9,1.2,1.2),
+    label=c(sprintf('Selection: %d replacements and %d duplicate dropped\n%d trial reports obtained after selection and deduplication',
+      replacements,duplicates,trials+unsupported),
+      sprintf('%d unsupported designs excluded; %d trials from %d reviews; five domains per trial',
+        unsupported,trials,n_distinct(cells$meta_id)),
       'ARBITER\nComplete workflow\nGuidance, tools and rules',
       'Unassisted\nMinimal task and\nformat prompt',
       'Human Reviewers\nTwo independent reviews\nRatings and signalling answers\nfrozen before label exposure',
@@ -35,7 +42,7 @@ study_flow_plot <- function(cells) {
       '20 split choices\nSensitivity analyses'))
   arrows <- tibble(
     x=c(5,1.65,5,8.35,3.325,8.35,2.5,7.5,6.15,8.7),
-    y=c(13.6,11.75,11.75,11.75,9.2,9.8,6.95,6.95,3.7,3.7),
+    y=c(13.475,11.75,11.75,11.75,9.2,9.8,6.95,6.95,3.7,3.7),
     xend=c(5,1.65,5,8.35,3.325,8.35,2.5,7.5,6.15,8.7),
     yend=c(13.05,11.5,11.5,11.5,8.75,8.75,6.7,6.7,3.3,3.3))
   lines <- tibble(
@@ -53,7 +60,7 @@ study_flow_plot <- function(cells) {
       fill='#F5F5F3',color='grey30')+
     ggplot2::geom_text(ggplot2::aes(label=label),family='Fira Sans Condensed',size=3)+
     ggplot2::annotate('text',x=2.5,y=3.5,label='Separate human references\nHuman Review 1 and Human Review 2',size=2.9)+
-    ggplot2::coord_cartesian(xlim=c(0,10),ylim=c(1.9,14.5),expand=FALSE,clip='off')+
+    ggplot2::coord_cartesian(xlim=c(0,10),ylim=c(1.9,14.65),expand=FALSE,clip='off')+
     ggplot2::theme_void()
 }
 

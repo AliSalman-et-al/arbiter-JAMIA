@@ -3,22 +3,25 @@ load_run_metrics <- function(directory='data-derived') {
   if(!all(file.exists(paths))) stop('Derived run metrics absent. Run Rscript R/extract-run-metrics.R with raw logs available.')
   out <- bind_rows(lapply(paths,function(p) readr::read_csv(p,show_col_types=FALSE)))
   stopifnot(nrow(out)==204L,!anyDuplicated(paste(out$arm,out$slug)))
+  durations <- readr::read_csv(file.path(directory,'harness-resources.csv'),show_col_types=FALSE)
+  out <- left_join(out,filter(durations,run=='Original') |> select(arm,slug,harness_seconds),by=c('arm','slug'),relationship='one-to-one')
+  stopifnot(!anyNA(out$harness_seconds))
   out
 }
 
 process_summary <- function(metrics) {
-  columns <- c('wall_seconds','input_tokens','cache_creation_tokens','cache_read_tokens',
+  columns <- c('harness_seconds','input_tokens','cache_creation_tokens','cache_read_tokens',
     'output_tokens','thinking_tokens','cost_usd','turns','agent_steps','continues','approved')
   bind_rows(lapply(split(metrics,metrics$arm),function(x) bind_rows(lapply(columns,function(m) {
     v <- as.numeric(x[[m]]); ok <- !is.na(v)
     q <- if(any(ok)) quantile(v[ok],c(.25,.5,.75),names=FALSE,type=7) else rep(NA_real_,3)
     tibble(arm=x$arm[1],metric=m,n=sum(ok),missing=sum(!ok),median=q[2],q1=q[1],q3=q[3],
-      total=if(all(ok)) sum(v) else NA_real_)
+      mean=mean(v[ok]),sd=sd(v[ok]),total=if(all(ok)) sum(v) else NA_real_)
   }))))
 }
 
 paired_process_difference <- function(metrics,weights,model='Sonnet') {
-  columns <- c('wall_seconds','input_tokens','cache_creation_tokens','cache_read_tokens',
+  columns <- c('harness_seconds','input_tokens','cache_creation_tokens','cache_read_tokens',
     'output_tokens','thinking_tokens','cost_usd','turns','agent_steps','continues')
   a <- filter(metrics,arm==paste0('ARBITER-',.env$model))
   b <- filter(metrics,arm==paste0('Baseline-',.env$model)); b <- b[match(a$slug,b$slug),]
@@ -35,7 +38,7 @@ paired_process_difference <- function(metrics,weights,model='Sonnet') {
 process_display <- function(metrics,weights,model='Sonnet') {
   summaries <- process_summary(metrics)
   differences <- paired_process_difference(metrics,weights,model) |> filter(estimand=='Mean paired trial difference')
-  columns <- c('wall_seconds','cost_usd','input_tokens','cache_creation_tokens','cache_read_tokens',
+  columns <- c('harness_seconds','cost_usd','input_tokens','cache_creation_tokens','cache_read_tokens',
     'output_tokens','thinking_tokens','agent_steps','continues','turns')
   labels <- c('System runtime (min/trial)','API list-price equivalent (US$/trial)','Input tokens (count/trial)',
     'Cache creation tokens (millions/trial)','Cache read tokens (millions/trial)',
@@ -44,19 +47,25 @@ process_display <- function(metrics,weights,model='Sonnet') {
   bind_rows(lapply(seq_along(columns),function(i) {
     m <- columns[i]
     cache <- m %in% c('cache_creation_tokens','cache_read_tokens')
-    scale <- if(m=='wall_seconds') 60 else if(cache) 1e6 else
+    scale <- if(m=='harness_seconds') 60 else if(cache) 1e6 else
       if(m %in% c('output_tokens','thinking_tokens')) 1000 else 1
     digits <- if(m=='input_tokens') 0 else if(m=='cost_usd' || cache) 2 else 1
     fmt <- function(v) ifelse(is.na(v),'—',formatC(v/scale,format='f',digits=digits,
       big.mark=if(m=='input_tokens') ',' else ''))
-    row <- tibble(Metric=labels[i])
+    report_mean <- i<=2
+    row <- tibble(Metric=if(report_mean) paste0(labels[i],', median (IQR)') else labels[i])
+    mean_row <- tibble(Metric=paste0(labels[i],', mean (SD)'))
     for(arm in paste0(c('ARBITER-','Baseline-'),model)) {
       s <- filter(summaries,.data$arm==.env$arm,metric==m)
       row[[arm]] <- paste0(fmt(s$median),' [',fmt(s$q1),' to ',fmt(s$q3),']')
+      if(report_mean) mean_row[[arm]] <- paste0(fmt(s$mean),' (',fmt(s$sd),')')
     }
     d <- filter(differences,metric==m)
-    row[['Paired mean difference (95% CI)']] <- paste0(fmt(d$estimate),' (',fmt(d$lower),' to ',fmt(d$upper),')')
-    row
+    contrast <- paste0(fmt(d$estimate),' (',fmt(d$lower),' to ',fmt(d$upper),')')
+    row[['Paired mean difference (95% CI)']] <- if(report_mean) '' else contrast
+    if(!report_mean) return(row)
+    mean_row[['Paired mean difference (95% CI)']] <- contrast
+    bind_rows(row,mean_row)
   }))
 }
 
