@@ -37,6 +37,17 @@ _Avoid_: preferred judgement
 
 **Concordant cell**: A D1-D5 cell where the meta, ARBITER and baseline labels are all equal. The forced choice carries no information there.
 
+**Assessed result**: The single result (outcome, comparison, time point and numerical result) that every source assessed for a trial, fixed before any model run. It is the trial's primary result where that is what the review rated; otherwise the result the review rated.
+_Avoid_: target (in reader-facing text), outcome (alone)
+
+**Label-target match**: Whether the published label refers to the assessed result: same, partly, different or unknown, marked inferred where the review does not state which result its rating covers.
+
+**Replacement**: Substituting the next eligible trial in a review's risk-of-bias table order for a trial whose report could not be obtained. Duplicates and unsupported designs are dropped, not replaced.
+
+**Run**: One complete pass of an arm over all trials. The original run feeds every main analysis and the blinded label choices; repeat runs 1 and 2 serve only the repeatability sensitivity analysis.
+
+**Run-to-run agreement**: Agreement between two runs of the same arm on the same cells. It measures stochastic variation, not accuracy.
+
 **Analysis set**: The 102 trials that both reported arms assessed. Three trials remain excluded as unsupported designs: atwine-2020, haney-2004 and herrmann-2016. The author confirms Atwine is unsupported despite an incorrect stored model classification; no specific alternative design subtype is established.
 
 ## Judgements
