@@ -18,7 +18,7 @@ results_sentences <- function() {
     'Figure 5 distinguishes five-level from collapsed signalling-answer agreement on paired eligible components. In D3 against Expert 1, the five-level difference is −10.3 points (95% CI −17.2 to −3.2), whereas the collapsed difference is +8.5 (3.5–13.7), both on 165 components. D5 collapsed gains are +11.3 points for Expert 1 and +3.7 (−0.3 to 7.4) for Expert 2. eTables 11–13 retain source-specific domain summaries, eligibility accounting and complete paired question contrasts for both codings, including sparse and unfavorable results.',
     'Table 2 reports process conformance and computational resources. All 510 ARBITER domain outputs reproduce from the rule engine; Unassisted has 65/509 evaluable rule breaks (26 contradictory ratings and 39 required-question omissions). In separate structural checks, all 1538 active required answers cite evidence; 1407/1407 text spans and 14 image records are source-bound, and 102 bundles pass structural verification. These checks do not establish semantic support.',
     sprintf('Median (IQR) runtime is %s versus %s minutes per trial, with a paired mean difference of %s minutes. API list-price equivalents are US$%s versus US$%s, with a paired mean difference of US$%s. Human time and expenditure were not measured.',
-      runtime$ARBITER[1],runtime$Unassisted[1],runtime[[4]][2],
+      runtime$ARBITER[1],runtime$Unassisted[1],sub('(', '(95% CI, ',runtime[[4]][2],fixed=TRUE),
       cost$ARBITER[1],cost$Unassisted[1],cost[[4]][2]))
   reader_label(gsub('95% CI ([−0-9])','95% CI, \\1',out))
 }
