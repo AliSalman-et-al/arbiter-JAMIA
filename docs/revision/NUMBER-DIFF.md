@@ -39,7 +39,7 @@ The [number crosswalk](ETABLE-CROSSWALK.csv) preserves eTables 1–13 and lists 
 | eTable 18 | [Less severe, more severe, equal and missing counts](../../analysis/output/tables/disagreement-direction.csv) for each arm and reference. |
 | eTable 19 | [Same-result sensitivity](../../analysis/output/tables/same-result-published-agreement.csv). Across 76 trials and 380 domain cells, exact agreement is 306/380 versus 318/380, or −3.2 percentage points (95% CI −6.8 to 0.5). Weighted kappa is 0.431 versus 0.363. Available published Overall ratings cover 57 of the 76 trials. |
 | eTable 20 | [Agreement by run](../../analysis/output/tables/repeat-reference-agreement.csv), [three paired matrices](../../analysis/output/tables/repeat-paired-differences.csv), [within-arm agreement](../../analysis/output/tables/repeat-within-arm-agreement.csv), [rule checks](../../analysis/output/tables/repeat-rule-checks.csv), [recorded override](../../analysis/output/tables/repeat-recorded-overrides.csv), [rating distributions](../../analysis/output/tables/repeat-rating-distributions.csv), and [runtime and cost](../../analysis/output/tables/repeat-resources.csv). Against Human Review 1, ARBITER agreement is 72.7%, 72.4%, and 72.7%. All-three equality is 88.8% and 91.0%, with Fleiss kappa 0.813 and 0.824. |
-| eTable 21 | [TRIPOD-LLM reporting map](../../analysis/output/tables/display-supplement-tripod-llm-reporting-map.csv). |
+| Separate document | [TRIPOD-LLM reporting map](../../analysis/output/manuscript/TRIPOD-LLM.docx). |
 
 ## Source checks
 
@@ -69,4 +69,4 @@ The end-to-end R build, publication rebuild, testthat suite (215 checks), and `v
 - eTable 20D [Rule checks](../../analysis/output/tables/display-supplement-etable-20-d-rule-checks.csv)
 - eTable 20E [Rating distributions](../../analysis/output/tables/display-supplement-etable-20-e-rating-distributions.csv)
 - eTable 20F [Runtime and cost](../../analysis/output/tables/display-supplement-etable-20-f-runtime-and-api-list-price-equivalents.csv)
-- eTable 21 [TRIPOD-LLM map](../../analysis/output/tables/display-supplement-tripod-llm-reporting-map.csv)
+- The separate [TRIPOD-LLM reporting map document](../../analysis/output/manuscript/TRIPOD-LLM.docx)

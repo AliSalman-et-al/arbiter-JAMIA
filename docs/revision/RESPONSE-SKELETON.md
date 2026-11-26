@@ -60,7 +60,7 @@ Quotes reproduce the supplied comment summaries. Bullets describe the changes to
 
 > Reporting: TRIPOD-LLM map, list of 102 trials, archived release of code and outputs, ethics/funding/COI/contribution statements.
 
-- **Change and location** — Cite the TRIPOD-LLM map from Methods (eTable 21) and the 102 analyzed trials from Methods and Data Availability (eTable 14). [eTable 21 CSV](../../analysis/output/tables/display-supplement-tripod-llm-reporting-map.csv) · [trial-selection.csv](../../analysis/output/tables/trial-selection.csv)
+- **Change and location** — Cite the separate TRIPOD-LLM reporting map document from Methods and the 102 analyzed trials from Methods and Data Availability (eTable 14). [TRIPOD-LLM.docx](../../analysis/output/manuscript/TRIPOD-LLM.docx) · [trial-selection.csv](../../analysis/output/tables/trial-selection.csv)
 - **Availability** — ARBITER code on GitHub. Cite the exact evaluated revision and specify actual access to study outputs in Data Availability. No Zenodo deposit or separate analysis repository release. Trial reports identified in eTable 14 with access via publishers. [ARBITER repository](https://github.com/AliSalman-et-al/ARBITER/) · [ANALYSIS-PLAN.md](../../ANALYSIS-PLAN.md)
 - **Declarations** — Ethics approval deemed unnecessary for public data. No funding. Current declaration records no competing interests. Confirm disclosure of the authors’ developer-reviewer roles as a non-financial interest. Add author-supplied CRediT roles. [Curated reporting checklist](../../analysis/data-curated/reporting-checklist.csv) · [author checks](../../analysis/output/manuscript/TRIPOD-LLM-author-checks.md)
 
