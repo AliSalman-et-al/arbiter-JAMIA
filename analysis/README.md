@@ -37,7 +37,7 @@ The active IMRaD draft, its bibliography and its Word/HTML outputs were removed 
 Rscript build-publication.R
 ```
 
-This reuses finalized numerical exports without resampling. The native editable tables originate in gt. The shared finalizer adds pagination and stable heading bookmarks to the standalone tables, supplement and reporting map. HTML refresh checks every source table cell, figure and local link, then exports Main-analysis.docx from the analysis page with the same text, embedded figures and native editable tables.
+This reuses finalized numerical exports without resampling. The native editable tables originate in gt. The Word layout template in assets/supplement-layout.docx carries page setup, styles, and table formatting from the circulated supplement. The R build supplies every title, prompt, and table cell. On Windows with Microsoft Word and PowerShell 7, the build caches TOC page numbers. Set ARBITER_CACHE_WORD_PAGES=0 to skip Word pagination. The active Word TOC updates on open. HTML refresh checks every source table cell, figure and local link, then exports Main-analysis.docx from the analysis page with the same text, embedded figures and native editable tables.
 
 To refresh only web pages from already finalized artifacts, run from the repository root:
 

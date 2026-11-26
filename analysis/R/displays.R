@@ -105,4 +105,5 @@ finalize_publication_documents <- function() {
   if(!nzchar(python)) python <- Sys.which('python3')
   if(!nzchar(python)) stop('Install Python with python-docx and lxml, or set ARBITER_PYTHON to that interpreter.')
   stopifnot(system2(python,'../docs/manuscript/assemble-publication.py')==0L)
+  stopifnot(system2(python,c('supplement-layout.py','output/manuscript'))==0L)
 }

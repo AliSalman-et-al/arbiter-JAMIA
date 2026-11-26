@@ -70,7 +70,7 @@ def supplement_navigation(root):
         if normalized(heading.text_content()) == 'ARBITER supplementary tables and materials':
             heading.getparent().remove(heading)
     contents = next(p for p in root.xpath('.//p|.//h2')
-                    if normalized(p.text_content()) == 'Contents and stable display locators')
+                    if normalized(p.text_content()) == 'CONTENTS AND STABLE DISPLAY LOCATORS')
     first_table = next(h for h in root.xpath('.//p[contains(@class,"heading")]|.//h1|.//h2|.//h3')
                        if normalized(h.text_content()).startswith('eTable 1.'))
     node = contents.getnext()
@@ -83,7 +83,7 @@ def supplement_navigation(root):
     for heading in root.xpath('.//p[contains(@class,"heading")]'):
         heading.tag = 'h2'
     nav = dom.Element('details')
-    etree.SubElement(nav, 'summary').text = 'Contents and stable display locators'
+    etree.SubElement(nav, 'summary').text = 'CONTENTS AND STABLE DISPLAY LOCATORS'
     listing = etree.SubElement(nav, 'ul')
     contents.getparent().replace(contents, nav)
     seen = {}
@@ -92,8 +92,8 @@ def supplement_navigation(root):
         slug = 'supp-' + re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')
         seen[slug] = seen.get(slug, 0) + 1
         heading.set('id', slug + (f'-{seen[slug]}' if seen[slug] > 1 else ''))
-        heading.tag = 'h2' if title.startswith('eTable ') or title == 'Prompt templates' else 'h3'
-        if '(continued ' not in title:
+        heading.tag = 'h2' if title.startswith('eTable ') or title == 'PROMPT TEMPLATES' else 'h3'
+        if re.match(r'^eTable \d+\.', title) or title == 'PROMPT TEMPLATES':
             etree.SubElement(etree.SubElement(listing, 'li'), 'a', href='#' + heading.get('id')).text = title
 
 

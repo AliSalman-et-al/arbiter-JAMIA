@@ -1,5 +1,5 @@
 METHODS_APPENDIX <- c(
-  'Algorithms and validation'=paste('The official 22 August 2019 RoB 2 algorithms cover randomisation, deviations from intended interventions (effect of assignment), missing outcome data, outcome measurement and selection of the reported result. Required missing or not-applicable answers invalidate a nonempty question path; absent ratings or wholly absent answer sets are unevaluable. Checks compare each source with the rating implied by its own answers. Proposed and adopted ARBITER ratings are checked separately because a documented override is permitted. No domain overrides were recorded. Source occurrence and structural verification do not establish that evidence supports an answer.'),
+  'Algorithms and validation'=paste('The official 22 August 2019 RoB 2 algorithms cover randomization, deviations from intended interventions (effect of assignment), missing outcome data, outcome measurement and selection of the reported result. Required missing or not-applicable answers invalidate a nonempty question path; absent ratings or wholly absent answer sets are unevaluable. Checks compare each source with the rating implied by its own answers. Proposed and adopted ARBITER ratings are checked separately because a documented override is permitted. No domain overrides were recorded. Source occurrence and structural verification do not establish that evidence supports an answer.'),
   'Benchmark and supplied inputs'=paste('The source set contained 105 trials from 16 purposively selected reviews. Three unsupported designs, Atwine, Haney and Herrmann, were excluded, leaving 102 trials and 510 domain cells. The author confirms Atwine is unsupported despite its incorrect stored design classification; no more specific subtype is established. Reviews were selected across specialties using Europe PMC, prioritizing recent highly cited reviews in high-ranking journals with extractable RoB 2 labels. Search dates and ranking records are unavailable. Within reviews, selection followed table order, up to seven obtainable eligible trials, with availability-dependent replacement and deduplication. This is not a representative sample.'),
   'Targets and input parity'=paste('Before the runs, 43 of 105 trial-primary targets were revised toward the results underlying the published labels. Final tasks specified outcome, comparison, time point and numerical result. Some published labels covered broader, different or uncertain targets; no target-matching filter was applied. Both arms received the same captured trial inputs, with availability varying by trial. Unassisted received captured registry copies and documents acquired during the ARBITER run, rather than new retrievals. The supplied De Waal registry record concerned another trial. Equal inputs therefore do not establish completeness or correctness. The repository trial index retains full targets and source records.'),
   'Blinded expert assessment'=paste('Two blinded published researchers from BEACON Lab independently rated all five domains for all 102 trials without AI, freezing ratings and signalling answers before offered labels. They received the same trial materials and task targets as the arms, including available supplements and ClinicalTrials.gov records, with access to Cochrane guidance. Individual qualifications, prior experience, calibration and multi-outcome conventions remain unprovided. Each expert subsequently chose the most defensible of three labels in cell-randomized order without identities or rationales. Credit follows label equality. Conditional analyses retain the 80 cells where the arms differed; the agreed-choice estimate further retains 60 equal expert choices. The remaining 20 choices split. Expert-specific choices use all 80 cells. The split-loss sensitivity counts splits against ARBITER without assigning Unassisted wins. Later revised ratings were collected but are not analyzed in this focused report.'),
@@ -33,8 +33,7 @@ SUPPLEMENT_SPECS <- list(
   c('Exact agreement by reference rating severity','severity-stratified-agreement'),
   c('Direction of disagreement by reference','disagreement-direction'),
   c('Agreement with published labels covering the same result','same-result-published-agreement'),
-  c('Repeatability sensitivity analysis','repeatability'),
-  c('TRIPOD-LLM reporting map','tripod-map'))
+  c('Repeatability sensitivity analysis','repeatability'))
 supplement_number <- function(caption) match(caption,vapply(SUPPLEMENT_SPECS,`[`,character(1),1))
 clean_display <- function(x) {
   for(k in names(x)) {
@@ -43,7 +42,8 @@ clean_display <- function(x) {
     x[[k]][is.na(x[[k]])] <- '—'
     x[[k]] <- fmt_process_text(reader_label(x[[k]]))
   }
-  names(x) <- tools::toTitleCase(gsub('_',' ',names(x),fixed=TRUE))
+  headers <- gsub('_',' ',names(x),fixed=TRUE)
+  names(x) <- paste0(toupper(substr(headers,1L,1L)),substring(headers,2L))
   x
 }
 expert_display <- function(x) {
@@ -116,9 +116,7 @@ supplement_entries <- function(inputs) {
     revision_pair_display('binary-classification',c('reference','positive_class','measure')),
     revision_pair_display('severity-stratified-agreement',c('reference','stratum')),
     clean_display(read_display('disagreement-direction')),
-    same_result_display(),list(),reporting_checklist() |> filter(guideline=='TRIPOD-LLM') |>
-      transmute(Item=item,`Reporting item`=topic,Location=section,
-        `Reporting note`=paste0(status,'. ',applicability_and_notes)))
+    same_result_display(),list())
   lapply(seq_along(SUPPLEMENT_SPECS),function(i) list(number=i,title=SUPPLEMENT_SPECS[[i]][1],
     source=SUPPLEMENT_SPECS[[i]][2],data=data[[i]]))
 }
@@ -153,7 +151,8 @@ supplement_note <- function(e) {
     'disagreement-direction'='Severity is ordered Low, Some concerns, High. Missing ratings are counted separately.',
     'same-result-published-agreement'=paste('The 76 trials include inferred matches and ratings covering several outcomes. Overall uses available published Overall ratings. Exact-agreement differences are percentage points.',CI_NOTE),
     'signalling-agreement'='Arm values use source-specific eligible components; paired differences use components evaluable in both arms and need not equal the difference between arm percentages. Differences are percentage points. Five-level coding keeps all answers separate; collapsed coding merges yes/probably yes and no/probably no, retaining no information. Pooled includes all five domains.')
-  paste(specific,if(e$source %in% c('published-agreement','expert-agreement','signalling-agreement')) CI_NOTE else '')
+  if(e$source %in% c('published-agreement','expert-agreement','signalling-agreement')) return(paste(specific,CI_NOTE))
+  if(is.null(specific)) '' else specific
 }
 build_supplement <- function(inputs) {
   entries <- supplement_entries(inputs)
@@ -163,8 +162,7 @@ build_supplement <- function(inputs) {
     '../docs/revision/ETABLE-CROSSWALK.csv',na='')
   SUPPLEMENT_HTML$tables <- list()
   doc <- manuscript_doc() |> manuscript_par('ARBITER supplementary tables and materials',style='heading 1') |>
-    manuscript_par('eTables 1–13 cover benchmark composition, agreement, rating distributions, and signaling. eTables 14–21 cover trial selection, the assessed results, severity-specific agreement, the same-result subset, repeatability, and TRIPOD-LLM reporting.') |>
-    manuscript_par('Contents and stable display locators',style='heading 2') |> officer::body_add_toc(level=2)
+    manuscript_par('CONTENTS AND STABLE DISPLAY LOCATORS',style='heading 2')
   for(e in entries) {
     if(e$source=='repeatability') {
       doc <- add_repeatability_tables(doc,e)
@@ -175,29 +173,16 @@ build_supplement <- function(inputs) {
       next
     }
     doc <- officer::body_add_break(doc) |> manuscript_par(paste0('eTable ',e$number,'. ',e$title),style='heading 2')
-    rows <- if(e$source %in% c('trial-selection','trial-exclusions')) Inf else if(e$source %in% c('benchmark-set','tripod-map')) 9L else if(e$source=='category-disagreements' || ncol(e$data)>6L) 12L else 18L
+    rows <- if(e$source=='benchmark-set') 9L else if(e$source=='category-disagreements' || ncol(e$data)>6L) 12L else 18L
     doc <- add_paginated_table(doc,e$data,e$title,supplement_note(e),rows)
   }
-  doc <- officer::body_add_break(doc) |> manuscript_par('Prompt templates',style='heading 2')
+  doc <- officer::body_add_break(doc) |> manuscript_par('PROMPT TEMPLATES',style='heading 2')
   prompts <- read_display('prompt-template-example')
-  for(i in seq_len(nrow(prompts))) doc <- doc |> manuscript_par(prompts$type[i],style='heading 2') |> manuscript_par(prompts$prompt[i])
-  doc <- manuscript_par(doc,'Linked source records and reproducibility materials',style='heading 2')
-  resources <- c('Complete AVATAR answers'='analysis/output/tables/avatar-trace-answers.csv',
-    'Complete AVATAR evidence and quotations'='analysis/output/tables/avatar-trace-evidence.csv',
-    'Complete benchmark targets and alignment notes'='rob2-meta-benchmark-set/LABEL-TARGETS.csv',
-    'Trial and source manifest'='rob2-meta-benchmark-set/TRIAL-SUMMARY.csv',
-    'Official signalling-question map'='analysis/output/tables/question-map.csv',
-    'Derived Overall and domain agreement exports'='analysis/output/tables/independent-estimates.csv',
-    'Rules-only recomputed agreement exports'='analysis/output/tables/rules-only-agreement.csv',
-    'The 26 labels changed by rules-only recomputation'='analysis/output/tables/rules-only-changed.csv',
-    'Hypothetical invalid-path completion sensitivity'='analysis/output/tables/invalid-path-sensitivity.csv',
-    'API reconstruction bounds and cache sensitivity'='analysis/output/tables/api-cost-summary.csv',
-    'Signed token reconciliation'='analysis/output/tables/api-token-reconciliation.csv')
-  doc <- officer::body_add_fpar(doc,officer::fpar(officer::hyperlink_ftext(
-    text='AVATAR worked-example report (HTML)',
-    href='https://alisalman-et-al.github.io/arbiter-JAMIA/output/manuscript/banovic26-avatar-2024.html')))
-  for(label in names(resources)) doc <- officer::body_add_fpar(doc,officer::fpar(
-    officer::hyperlink_ftext(text=reader_label(label),href=paste0('https://github.com/AliSalman-et-al/arbiter-JAMIA/blob/main/',resources[[label]]))))
+  for(i in seq_len(nrow(prompts))) {
+    doc <- manuscript_par(doc,toupper(reader_label(prompts$type[i])),style='heading 2') |>
+      manuscript_par(prompts$prompt[i])
+  }
+  unlink('output/tables/display-supplement-tripod-llm-reporting-map.csv')
   save_manuscript_doc(doc,'output/manuscript/Supplement.docx')
   writeLines(paste(SUPPLEMENT_HTML$tables,collapse='\n<!--GT_TABLE_BOUNDARY-->\n'),'output/manuscript/qa/supplement-gt.html')
   build_reporting_map()

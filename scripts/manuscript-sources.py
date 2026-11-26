@@ -4,7 +4,7 @@ import re
 MAIN_FIGURE_COUNT = 5
 MAIN_TABLE_COUNT = 3
 MAIN_TABLE_NUMBERS = (1, 2, 3)
-SUPPLEMENT_TABLE_COUNT = 13
+SUPPLEMENT_TABLE_COUNT = 20
 AVATAR_REPORT = "output/manuscript/banovic26-avatar-2024.html"
 WORKED_EXAMPLE_LINKS = [
     ('Complete AVATAR answers', 'https://github.com/AliSalman-et-al/arbiter-JAMIA/blob/main/analysis/output/tables/avatar-trace-answers.csv'),

@@ -60,18 +60,12 @@ def bookkeep(doc):
 
 
 def finalize():
-    for name in ['Table1','Table2','Table3','Supplement','TRIPOD-LLM']:
+    for name in ['Table1','Table2','Table3']:
         path = OUT / f'{name}.docx'
         doc = Document(path)
-        if name == 'Supplement':
-            assert not doc.inline_shapes, 'The compact supplement has no supplementary figures'
-            for p in doc.paragraphs:
-                if not p.style.name.lower().startswith('heading'):
-                    p.paragraph_format.line_spacing = 1.3
-                    p.paragraph_format.space_after = Pt(4)
         bookkeep(doc)
         doc.save(path)
-    print('Finalized three main tables, supplement and reporting map.')
+    print('Finalized three main tables.')
 
 
 if __name__ == '__main__':
