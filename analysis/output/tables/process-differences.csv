@@ -1,6 +1,6 @@
 estimand,estimate,lower,upper,valid_replicates,metric
-Mean paired trial difference,660.1078431372549,504.6185049019608,846.6157598039216,10000,wall_seconds
-Total paired difference,67331,51471.08750000001,86354.8075,10000,wall_seconds
+Mean paired trial difference,433.2584509803922,414.0838615196078,452.99849166666667,10000,harness_seconds
+Total paired difference,44192.362,42236.553875,46205.84615,10000,harness_seconds
 Mean paired trial difference,89.70588235294117,87.66666666666667,91.72549019607843,10000,input_tokens
 Total paired difference,9150,8942,9356,10000,input_tokens
 Mean paired trial difference,478287.7156862745,469390.0090686275,487123.9225490196,10000,cache_creation_tokens

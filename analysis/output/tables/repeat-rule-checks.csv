@@ -1,0 +1,31 @@
+arm,run,status,n
+ARBITER (Sonnet 5.5),Original,Consistent,510
+ARBITER (Sonnet 5.5),Original,Required question skipped,0
+ARBITER (Sonnet 5.5),Original,Not evaluable,0
+ARBITER (Sonnet 5.5),Original,Recorded override,0
+ARBITER (Sonnet 5.5),Original,Algorithm violation,0
+ARBITER (Sonnet 5.5),Repeat 1,Consistent,510
+ARBITER (Sonnet 5.5),Repeat 1,Required question skipped,0
+ARBITER (Sonnet 5.5),Repeat 1,Not evaluable,0
+ARBITER (Sonnet 5.5),Repeat 1,Recorded override,0
+ARBITER (Sonnet 5.5),Repeat 1,Algorithm violation,0
+ARBITER (Sonnet 5.5),Repeat 2,Consistent,509
+ARBITER (Sonnet 5.5),Repeat 2,Required question skipped,0
+ARBITER (Sonnet 5.5),Repeat 2,Not evaluable,0
+ARBITER (Sonnet 5.5),Repeat 2,Recorded override,1
+ARBITER (Sonnet 5.5),Repeat 2,Algorithm violation,0
+Direct prompting (Sonnet 5.5),Original,Consistent,444
+Direct prompting (Sonnet 5.5),Original,Required question skipped,39
+Direct prompting (Sonnet 5.5),Original,Not evaluable,1
+Direct prompting (Sonnet 5.5),Original,Recorded override,0
+Direct prompting (Sonnet 5.5),Original,Algorithm violation,26
+Direct prompting (Sonnet 5.5),Repeat 1,Consistent,459
+Direct prompting (Sonnet 5.5),Repeat 1,Required question skipped,25
+Direct prompting (Sonnet 5.5),Repeat 1,Not evaluable,0
+Direct prompting (Sonnet 5.5),Repeat 1,Recorded override,0
+Direct prompting (Sonnet 5.5),Repeat 1,Algorithm violation,26
+Direct prompting (Sonnet 5.5),Repeat 2,Consistent,443
+Direct prompting (Sonnet 5.5),Repeat 2,Required question skipped,39
+Direct prompting (Sonnet 5.5),Repeat 2,Not evaluable,2
+Direct prompting (Sonnet 5.5),Repeat 2,Recorded override,0
+Direct prompting (Sonnet 5.5),Repeat 2,Algorithm violation,26

@@ -1,0 +1,13 @@
+Reference,Positive Class,Measure,ARBITER,Direct Prompting,"Difference, Percentage Points (95% CI)"
+Human Review 1,Some concerns or High,Sensitivity,129/233 (55.4%; 49.6–60.8),91/233 (39.1%; 32.7–45.0),+16.3 (10.6–22.1)
+Human Review 1,Some concerns or High,Specificity,271/277 (97.8%; 96.1–99.3),265/277 (95.7%; 93.6–97.6),+2.2 (0.7–3.9)
+Human Review 1,High,Sensitivity,19/70 (27%; 18–36),16/70 (23%; 14–32),+4.3 (−3.2 to 12.3)
+Human Review 1,High,Specificity,438/440 (99.5%; 98.9–100.0),433/440 (98.4%; 97.3–99.3),+1.1 (0.2–2.3)
+Human Review 2,Some concerns or High,Sensitivity,118/164 (72.0%; 65.4–78.2),86/164 (52.4%; 44.1–60.5),+19.5 (12.8–26.4)
+Human Review 2,Some concerns or High,Specificity,329/346 (95.1%; 93.0–97.1),329/346 (95.1%; 92.8–97.2),+0.0 (−2.5 to 2.6)
+Human Review 2,High,Sensitivity,18/33 (55%; 39–69),16/33 (48%; 34–62),+6.1 (−8.8 to 21.6)
+Human Review 2,High,Specificity,474/477 (99.4%; 98.7–100.0),470/477 (98.5%; 97.3–99.6),+0.8 (−0.4 to 2.1)
+Published label,Some concerns or High,Sensitivity,55/83 (66%; 57–75),42/83 (51%; 40–60),+15.7 (6.8–24.4)
+Published label,Some concerns or High,Specificity,347/427 (81.3%; 77.7–84.7),366/427 (85.7%; 82.1–89.3),−4.4 (−7.6 to −1.2)
+Published label,High,Sensitivity,3/14 (21%; 0–42),2/14 (14%; 0–33),+7.1 (−16.7 to 30.8)
+Published label,High,Specificity,478/496 (96.4%; 94.9–97.8),475/496 (95.8%; 94.0–97.4),+0.6 (−0.8 to 2.0)

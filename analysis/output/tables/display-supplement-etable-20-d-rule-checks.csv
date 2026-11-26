@@ -1,0 +1,7 @@
+Arm,Run,Consistent,Required Question Skipped,Not Evaluable,Recorded Override,Algorithm Violation
+ARBITER (Sonnet 5.5),Original,510,0,0,0,0
+ARBITER (Sonnet 5.5),Repeat 1,510,0,0,0,0
+ARBITER (Sonnet 5.5),Repeat 2,509,0,0,1,0
+Direct prompting (Sonnet 5.5),Original,444,39,1,0,26
+Direct prompting (Sonnet 5.5),Repeat 1,459,25,0,0,26
+Direct prompting (Sonnet 5.5),Repeat 2,443,39,2,0,26

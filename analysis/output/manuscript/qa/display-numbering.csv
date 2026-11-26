@@ -20,3 +20,11 @@ eTable,10,Overall judgment availability
 eTable,11,Signaling eligibility counts
 eTable,12,Signaling-answer agreement
 eTable,13,Paired signaling-answer differences by question
+eTable,14,Trial selection and assessed results
+eTable,15,Trials outside the analysis set and replacements
+eTable,16,Sensitivity and specificity by reference
+eTable,17,Exact agreement by reference rating severity
+eTable,18,Direction of disagreement by reference
+eTable,19,Agreement with published labels covering the same result
+eTable,20,Repeatability sensitivity analysis
+eTable,21,TRIPOD-LLM reporting map

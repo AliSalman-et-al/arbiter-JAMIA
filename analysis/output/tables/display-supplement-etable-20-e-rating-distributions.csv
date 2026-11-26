@@ -1,0 +1,7 @@
+Arm,Run,Low,Some Concerns,High,Missing
+ARBITER (Sonnet 5.5),Original,375/510 (73.5%),114/510 (22.4%),21/510 (4.1%),0/510 (0.0%)
+ARBITER (Sonnet 5.5),Repeat 1,375/510 (73.5%),112/510 (22.0%),23/510 (4.5%),0/510 (0.0%)
+ARBITER (Sonnet 5.5),Repeat 2,377/510 (73.9%),117/510 (22.9%),16/510 (3.1%),0/510 (0.0%)
+Direct prompting (Sonnet 5.5),Original,407/510 (79.8%),80/510 (15.7%),23/510 (4.5%),0/510 (0.0%)
+Direct prompting (Sonnet 5.5),Repeat 1,405/510 (79.4%),86/510 (16.9%),19/510 (3.7%),0/510 (0.0%)
+Direct prompting (Sonnet 5.5),Repeat 2,402/510 (78.8%),85/510 (16.7%),23/510 (4.5%),0/510 (0.0%)

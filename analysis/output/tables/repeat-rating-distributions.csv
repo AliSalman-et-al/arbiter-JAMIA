@@ -1,0 +1,25 @@
+arm,run,label,n,share
+ARBITER (Sonnet 5.5),Original,High,21,0.041176470588235294
+ARBITER (Sonnet 5.5),Original,Low,375,0.7352941176470589
+ARBITER (Sonnet 5.5),Original,Missing,0,0
+ARBITER (Sonnet 5.5),Original,Some concerns,114,0.2235294117647059
+ARBITER (Sonnet 5.5),Repeat 1,High,23,0.045098039215686274
+ARBITER (Sonnet 5.5),Repeat 1,Low,375,0.7352941176470589
+ARBITER (Sonnet 5.5),Repeat 1,Missing,0,0
+ARBITER (Sonnet 5.5),Repeat 1,Some concerns,112,0.2196078431372549
+ARBITER (Sonnet 5.5),Repeat 2,High,16,0.03137254901960784
+ARBITER (Sonnet 5.5),Repeat 2,Low,377,0.7392156862745098
+ARBITER (Sonnet 5.5),Repeat 2,Missing,0,0
+ARBITER (Sonnet 5.5),Repeat 2,Some concerns,117,0.22941176470588234
+Direct prompting (Sonnet 5.5),Original,High,23,0.045098039215686274
+Direct prompting (Sonnet 5.5),Original,Low,407,0.7980392156862746
+Direct prompting (Sonnet 5.5),Original,Missing,0,0
+Direct prompting (Sonnet 5.5),Original,Some concerns,80,0.1568627450980392
+Direct prompting (Sonnet 5.5),Repeat 1,High,19,0.03725490196078431
+Direct prompting (Sonnet 5.5),Repeat 1,Low,405,0.7941176470588235
+Direct prompting (Sonnet 5.5),Repeat 1,Missing,0,0
+Direct prompting (Sonnet 5.5),Repeat 1,Some concerns,86,0.16862745098039217
+Direct prompting (Sonnet 5.5),Repeat 2,High,23,0.045098039215686274
+Direct prompting (Sonnet 5.5),Repeat 2,Low,402,0.788235294117647
+Direct prompting (Sonnet 5.5),Repeat 2,Missing,0,0
+Direct prompting (Sonnet 5.5),Repeat 2,Some concerns,85,0.16666666666666666

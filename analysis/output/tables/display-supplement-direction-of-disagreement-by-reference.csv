@@ -1,0 +1,7 @@
+Source,less Severe,more Severe,Equal,Missing,n,Reference
+ARBITER,132,7,371,0,510,Human Review 1
+Direct prompting,161,17,332,0,510,Human Review 1
+ARBITER,58,19,433,0,510,Human Review 2
+Direct prompting,87,23,400,0,510,Human Review 2
+ARBITER,36,88,386,0,510,Published label
+Direct prompting,46,69,395,0,510,Published label
