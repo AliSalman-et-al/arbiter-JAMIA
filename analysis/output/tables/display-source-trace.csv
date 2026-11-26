@@ -42914,66 +42914,214 @@ trial-exclusions,16,Reason,"Closed access; the meta has only 4 trials, so no rep
 trial-exclusions,17,Reason,Excluded from the analysis for an unsupported design
 trial-exclusions,18,Reason,Excluded from the analysis for an unsupported design
 trial-exclusions,19,Reason,Excluded from the analysis for an unsupported design
-trial-selection-corrections,1,slug,kang25-recovery-2020
-trial-selection-corrections,2,slug,canvas-program
-trial-selection-corrections,3,slug,declare-timi-58
-trial-selection-corrections,4,slug,empa-reg-outcome
-trial-selection-corrections,5,slug,dapa-hf
-trial-selection-corrections,6,slug,deliver
-trial-selection-corrections,7,slug,emperor-reduced
-trial-selection-corrections,8,slug,emperor-preserved
-trial-selection-corrections,9,slug,canvas-program
-trial-selection-corrections,10,slug,declare-timi-58
-trial-selection-corrections,11,slug,empa-reg-outcome
-trial-selection-corrections,12,slug,dapa-hf
-trial-selection-corrections,13,slug,deliver
-trial-selection-corrections,14,slug,emperor-reduced
-trial-selection-corrections,15,slug,emperor-preserved
-trial-selection-corrections,1,field,Trial
-trial-selection-corrections,2,field,Review
-trial-selection-corrections,3,field,Review
-trial-selection-corrections,4,field,Review
-trial-selection-corrections,5,field,Review
-trial-selection-corrections,6,field,Review
-trial-selection-corrections,7,field,Review
-trial-selection-corrections,8,field,Review
-trial-selection-corrections,9,field,Review field
-trial-selection-corrections,10,field,Review field
-trial-selection-corrections,11,field,Review field
-trial-selection-corrections,12,field,Review field
-trial-selection-corrections,13,field,Review field
-trial-selection-corrections,14,field,Review field
-trial-selection-corrections,15,field,Review field
-trial-selection-corrections,1,old,Kang 202025 RECOVERY
-trial-selection-corrections,2,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,3,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,4,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,5,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,6,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,7,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,8,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,9,old,
-trial-selection-corrections,10,old,
-trial-selection-corrections,11,old,
-trial-selection-corrections,12,old,
-trial-selection-corrections,13,old,
-trial-selection-corrections,14,old,
-trial-selection-corrections,15,old,
-trial-selection-corrections,1,new,Kang 2020 RECOVERY
-trial-selection-corrections,2,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,3,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,4,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,5,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,6,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,7,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,8,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
-trial-selection-corrections,9,new,General medicine
-trial-selection-corrections,10,new,General medicine
-trial-selection-corrections,11,new,General medicine
-trial-selection-corrections,12,new,General medicine
-trial-selection-corrections,13,new,General medicine
-trial-selection-corrections,14,new,General medicine
-trial-selection-corrections,15,new,General medicine
+trial-selection-corrections,1,slug,an-2021
+trial-selection-corrections,2,slug,aarnoutse-2017
+trial-selection-corrections,3,slug,boeree-2017
+trial-selection-corrections,4,slug,dian-2018
+trial-selection-corrections,5,slug,testing
+trial-selection-corrections,6,slug,barratt-2024
+trial-selection-corrections,7,slug,caprie
+trial-selection-corrections,8,slug,stopdapt-2
+trial-selection-corrections,9,slug,stopdapt-3
+trial-selection-corrections,10,slug,monarch-plus
+trial-selection-corrections,11,slug,freeman-2020
+trial-selection-corrections,12,slug,kang25-recovery-2020
+trial-selection-corrections,13,slug,canvas-program
+trial-selection-corrections,14,slug,declare-timi-58
+trial-selection-corrections,15,slug,empa-reg-outcome
+trial-selection-corrections,16,slug,dapa-hf
+trial-selection-corrections,17,slug,deliver
+trial-selection-corrections,18,slug,emperor-reduced
+trial-selection-corrections,19,slug,emperor-preserved
+trial-selection-corrections,20,slug,canvas-program
+trial-selection-corrections,21,slug,declare-timi-58
+trial-selection-corrections,22,slug,empa-reg-outcome
+trial-selection-corrections,23,slug,dapa-hf
+trial-selection-corrections,24,slug,deliver
+trial-selection-corrections,25,slug,emperor-reduced
+trial-selection-corrections,26,slug,emperor-preserved
+trial-selection-corrections,1,field,Assessed comparison
+trial-selection-corrections,2,field,Assessed comparison
+trial-selection-corrections,3,field,Assessed comparison
+trial-selection-corrections,4,field,Assessed comparison
+trial-selection-corrections,5,field,Assessed comparison
+trial-selection-corrections,6,field,Assessed comparison
+trial-selection-corrections,7,field,Assessed comparison
+trial-selection-corrections,8,field,Assessed comparison
+trial-selection-corrections,9,field,Assessed comparison
+trial-selection-corrections,10,field,Assessed comparison
+trial-selection-corrections,11,field,Assessed comparison
+trial-selection-corrections,12,field,Trial
+trial-selection-corrections,13,field,Review
+trial-selection-corrections,14,field,Review
+trial-selection-corrections,15,field,Review
+trial-selection-corrections,16,field,Review
+trial-selection-corrections,17,field,Review
+trial-selection-corrections,18,field,Review
+trial-selection-corrections,19,field,Review
+trial-selection-corrections,20,field,Review field
+trial-selection-corrections,21,field,Review field
+trial-selection-corrections,22,field,Review field
+trial-selection-corrections,23,field,Review field
+trial-selection-corrections,24,field,Review field
+trial-selection-corrections,25,field,Review field
+trial-selection-corrections,26,field,Review field
+trial-selection-corrections,1,old,Preoperative telerehabilitation (18) vs usual care (18); patient-education arm not used
+trial-selection-corrections,2,old,"900 mg + 1,200 mg pooled (DDR, 15 and 20 mg/kg) vs 600 mg (SDR)"
+trial-selection-corrections,3,old,"RIF35HZE (TDR) vs control + RIFQHZ pooled (SDR); DDR arms (RIF20QHZ, RIF20MHZ) used only in Supp Fig 4A"
+trial-selection-corrections,4,old,"1,350 mg (30 mg/kg, TDR) vs 450 mg (10 mg/kg, SDR); 900 mg (20 mg/kg, DDR) only in Supp Fig 4"
+trial-selection-corrections,5,old,methylprednisolone vs placebo (pooled; also reduced-dose vs placebo and full-dose vs placebo rows)
+trial-selection-corrections,6,old,
+trial-selection-corrections,7,old,"clopidogrel 75 mg vs aspirin 325 mg, CAPRIE patients with prior MI (4242 vs 4204)"
+trial-selection-corrections,8,old,"clopidogrel monotherapy (after 1-month DAPT) vs aspirin monotherapy (after 12-month DAPT); 1445 vs 1437 = 2882 patients, fewer than the 3009 ITT of the 1-year report"
+trial-selection-corrections,9,old,clopidogrel monotherapy vs aspirin monotherapy after 1 month (2765 vs 2760 = 5525)
+trial-selection-corrections,10,old,cohort A: abemaciclib + NSAI vs placebo + NSAI; cohort B: abemaciclib + fulvestrant vs placebo + fulvestrant (both used)
+trial-selection-corrections,11,old,CBD 400 mg vs placebo and CBD 800 mg vs placebo (placebo split 11/12 for continuous outcomes; arms combined 47 vs 23 for AEs/dropout)
+trial-selection-corrections,12,old,Kang 202025 RECOVERY
+trial-selection-corrections,13,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,14,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,15,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,16,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,17,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,18,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,19,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,20,old,
+trial-selection-corrections,21,old,
+trial-selection-corrections,22,old,
+trial-selection-corrections,23,old,
+trial-selection-corrections,24,old,
+trial-selection-corrections,25,old,
+trial-selection-corrections,26,old,
+trial-selection-corrections,1,new,"Preoperative telerehabilitation, patient education, and usual care (time-by-group test)"
+trial-selection-corrections,2,new,"Rifampin 600 mg, 900 mg, and 1,200 mg, reported separately"
+trial-selection-corrections,3,new,"Control and four experimental regimens, reported separately"
+trial-selection-corrections,4,new,"Rifampin 450 mg, 900 mg, and 1,350 mg, reported separately"
+trial-selection-corrections,5,new,"Methylprednisolone vs placebo, all visits"
+trial-selection-corrections,6,new,Cemdisiran vs placebo
+trial-selection-corrections,7,new,"Clopidogrel 75 mg vs aspirin 325 mg, full trial population"
+trial-selection-corrections,8,new,"1-month DAPT followed by clopidogrel vs 12-month DAPT, as reported in the 1-year trial"
+trial-selection-corrections,9,new,Clopidogrel vs aspirin from 30 days to 1 year
+trial-selection-corrections,10,new,"Abemaciclib plus NSAI vs placebo plus NSAI, cohort A"
+trial-selection-corrections,11,new,"CBD 400 mg and CBD 800 mg, each vs placebo (three groups at week 16)"
+trial-selection-corrections,12,new,Kang 2020 RECOVERY
+trial-selection-corrections,13,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,14,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,15,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,16,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,17,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,18,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,19,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
+trial-selection-corrections,20,new,General medicine
+trial-selection-corrections,21,new,General medicine
+trial-selection-corrections,22,new,General medicine
+trial-selection-corrections,23,new,General medicine
+trial-selection-corrections,24,new,General medicine
+trial-selection-corrections,25,new,General medicine
+trial-selection-corrections,26,new,General medicine
+trial-selection-corrections,1,correction_type,Author-approved
+trial-selection-corrections,2,correction_type,Author-approved
+trial-selection-corrections,3,correction_type,Author-approved
+trial-selection-corrections,4,correction_type,Author-approved
+trial-selection-corrections,5,correction_type,Author-approved
+trial-selection-corrections,6,correction_type,Author-approved
+trial-selection-corrections,7,correction_type,Author-approved
+trial-selection-corrections,8,correction_type,Author-approved
+trial-selection-corrections,9,correction_type,Author-approved
+trial-selection-corrections,10,correction_type,Author-approved
+trial-selection-corrections,11,correction_type,Author-approved
+trial-selection-corrections,12,correction_type,Clerical
+trial-selection-corrections,13,correction_type,Clerical
+trial-selection-corrections,14,correction_type,Clerical
+trial-selection-corrections,15,correction_type,Clerical
+trial-selection-corrections,16,correction_type,Clerical
+trial-selection-corrections,17,correction_type,Clerical
+trial-selection-corrections,18,correction_type,Clerical
+trial-selection-corrections,19,correction_type,Clerical
+trial-selection-corrections,20,correction_type,Clerical
+trial-selection-corrections,21,correction_type,Clerical
+trial-selection-corrections,22,correction_type,Clerical
+trial-selection-corrections,23,correction_type,Clerical
+trial-selection-corrections,24,correction_type,Clerical
+trial-selection-corrections,25,correction_type,Clerical
+trial-selection-corrections,26,correction_type,Clerical
+trial-selection-corrections,1,approved_by,Ali Salman
+trial-selection-corrections,2,approved_by,Ali Salman
+trial-selection-corrections,3,approved_by,Ali Salman
+trial-selection-corrections,4,approved_by,Ali Salman
+trial-selection-corrections,5,approved_by,Ali Salman
+trial-selection-corrections,6,approved_by,Ali Salman
+trial-selection-corrections,7,approved_by,Ali Salman
+trial-selection-corrections,8,approved_by,Ali Salman
+trial-selection-corrections,9,approved_by,Ali Salman
+trial-selection-corrections,10,approved_by,Ali Salman
+trial-selection-corrections,11,approved_by,Ali Salman
+trial-selection-corrections,12,approved_by,
+trial-selection-corrections,13,approved_by,
+trial-selection-corrections,14,approved_by,
+trial-selection-corrections,15,approved_by,
+trial-selection-corrections,16,approved_by,
+trial-selection-corrections,17,approved_by,
+trial-selection-corrections,18,approved_by,
+trial-selection-corrections,19,approved_by,
+trial-selection-corrections,20,approved_by,
+trial-selection-corrections,21,approved_by,
+trial-selection-corrections,22,approved_by,
+trial-selection-corrections,23,approved_by,
+trial-selection-corrections,24,approved_by,
+trial-selection-corrections,25,approved_by,
+trial-selection-corrections,26,approved_by,
+trial-selection-corrections,1,approved_date,2026-11-26
+trial-selection-corrections,2,approved_date,2026-11-26
+trial-selection-corrections,3,approved_date,2026-11-26
+trial-selection-corrections,4,approved_date,2026-11-26
+trial-selection-corrections,5,approved_date,2026-11-26
+trial-selection-corrections,6,approved_date,2026-11-26
+trial-selection-corrections,7,approved_date,2026-11-26
+trial-selection-corrections,8,approved_date,2026-11-26
+trial-selection-corrections,9,approved_date,2026-11-26
+trial-selection-corrections,10,approved_date,2026-11-26
+trial-selection-corrections,11,approved_date,2026-11-26
+trial-selection-corrections,12,approved_date,
+trial-selection-corrections,13,approved_date,
+trial-selection-corrections,14,approved_date,
+trial-selection-corrections,15,approved_date,
+trial-selection-corrections,16,approved_date,
+trial-selection-corrections,17,approved_date,
+trial-selection-corrections,18,approved_date,
+trial-selection-corrections,19,approved_date,
+trial-selection-corrections,20,approved_date,
+trial-selection-corrections,21,approved_date,
+trial-selection-corrections,22,approved_date,
+trial-selection-corrections,23,approved_date,
+trial-selection-corrections,24,approved_date,
+trial-selection-corrections,25,approved_date,
+trial-selection-corrections,26,approved_date,
+trial-selection-corrections,1,reason,The printed result is a time-by-group test across three groups.
+trial-selection-corrections,2,reason,The printed result reports the three doses separately.
+trial-selection-corrections,3,reason,The printed result lists control and four experimental regimens separately.
+trial-selection-corrections,4,reason,The printed result reports all three doses separately.
+trial-selection-corrections,5,reason,The proposed wording specifies that the printed result covers all visits.
+trial-selection-corrections,6,reason,The workbook comparison is blank. The proposal names the arms in the assessed result.
+trial-selection-corrections,7,reason,The printed result covers the full trial population.
+trial-selection-corrections,8,reason,The printed result comes from the 1-year trial and uses its reported regimens.
+trial-selection-corrections,9,reason,The proposed wording specifies the interval covered by the printed result.
+trial-selection-corrections,10,reason,The printed result is for cohort A.
+trial-selection-corrections,11,reason,The printed result lists the three groups at week 16.
+trial-selection-corrections,12,reason,
+trial-selection-corrections,13,reason,
+trial-selection-corrections,14,reason,
+trial-selection-corrections,15,reason,
+trial-selection-corrections,16,reason,
+trial-selection-corrections,17,reason,
+trial-selection-corrections,18,reason,
+trial-selection-corrections,19,reason,
+trial-selection-corrections,20,reason,
+trial-selection-corrections,21,reason,
+trial-selection-corrections,22,reason,
+trial-selection-corrections,23,reason,
+trial-selection-corrections,24,reason,
+trial-selection-corrections,25,reason,
+trial-selection-corrections,26,reason,
 trial-selection,1,Review ID,ajsm-acl-leap
 trial-selection,2,Review ID,ajsm-acl-leap
 trial-selection,3,Review ID,ajsm-acl-leap
@@ -44096,6 +44244,210 @@ trial-selection,99,Comparison in the published label,HFNC vs Facemask; trial arm
 trial-selection,100,Comparison in the published label,HFNC vs Facemask; trial arms HFNC (n=95) vs standard bag-valve mask oxygenation (n=89)
 trial-selection,101,Comparison in the published label,NIPPV vs NIPPV+HFNC; trial arms intervention HFNC+NIV (n=25) vs reference NIV alone (n=24)
 trial-selection,102,Comparison in the published label,"HFNC vs Facemask; trial arms HF group (n=20) vs PEEP group, face mask with PEEP (n=18 analysed)"
+trial-selection,1,Assessed comparison,ACLR + LET vs isolated ACLR
+trial-selection,2,Assessed comparison,BTB ACLR + LET vs isolated BTB ACLR
+trial-selection,3,Assessed comparison,ACLR + LET vs isolated ACLR (hamstring autograft)
+trial-selection,4,Assessed comparison,ACLR + ALL reconstruction vs isolated ACLR
+trial-selection,5,Assessed comparison,ACLR + ALL reconstruction vs isolated ACLR
+trial-selection,6,Assessed comparison,"Preoperative telerehabilitation, patient education, and usual care (time-by-group test)"
+trial-selection,7,Assessed comparison,Home-based prehabilitation vs standard care
+trial-selection,8,Assessed comparison,Multiprofessional rehabilitation incl. preoperative home exercise (50) vs standard (57)
+trial-selection,9,Assessed comparison,"Prehabilitation (66) vs rehabilitation (58), randomised denominators"
+trial-selection,10,Assessed comparison,Trimodal prehabilitation (77) vs standard care (72)
+trial-selection,11,Assessed comparison,Prehabilitation (38) vs rehabilitation (39)
+trial-selection,12,Assessed comparison,Hip arthroscopy prehabilitation vs control
+trial-selection,13,Assessed comparison,"intensified (R 15 mg/kg + levofloxacin, DDR) vs standard (R 10 mg/kg, SDR)"
+trial-selection,14,Assessed comparison,R15 + R20 pooled (DDR) vs R10 (SDR)
+trial-selection,15,Assessed comparison,"Rifampin 600 mg, 900 mg, and 1,200 mg, reported separately"
+trial-selection,16,Assessed comparison,"Control and four experimental regimens, reported separately"
+trial-selection,17,Assessed comparison,"Rifampin 450 mg, 900 mg, and 1,350 mg, reported separately"
+trial-selection,18,Assessed comparison,15 + 20 mg/kg pooled (DDR) vs 10 mg/kg (SDR)
+trial-selection,19,Assessed comparison,immunosuppression including corticosteroids plus supportive care vs supportive care alone (meta writes 'versus placebo')
+trial-selection,20,Assessed comparison,"Methylprednisolone vs placebo, all visits"
+trial-selection,21,Assessed comparison,Nefecon 16 mg/day vs placebo
+trial-selection,22,Assessed comparison,"sibeprenlimab IV 2, 4 and 8 mg/kg monthly, each vs placebo"
+trial-selection,23,Assessed comparison,telitacicept 160 mg vs placebo and telitacicept 240 mg vs placebo (separate rows)
+trial-selection,24,Assessed comparison,Cemdisiran vs placebo
+trial-selection,25,Assessed comparison,ravulizumab vs placebo
+trial-selection,26,Assessed comparison,dulaglutide 1.5 mg (n=279) + 0.75 mg (n=280) = 559 vs placebo (n=141)
+trial-selection,27,Assessed comparison,dulaglutide 1.5 mg (n=142) + 0.75 mg (n=141) = 283 vs placebo (n=140)
+trial-selection,28,Assessed comparison,"dulaglutide 1.5 mg (n=144) vs placebo (n=147), both on insulin glargine"
+trial-selection,29,Assessed comparison,"exenatide QW + dapagliflozin (n=231) vs dapagliflozin + placebo (n=233); identified because totals are 231/233 in every plot and counts match registry group EG001 (e.g. cholelithiasis 2 in EG001 vs 1 in exenatide+placebo EG002, n=230)"
+trial-selection,30,Assessed comparison,tirzepatide 1 mg (52) + 5 mg (55) + 10 mg (51) + 15 mg (53) + dulaglutide (54) = 265 vs placebo (51)
+trial-selection,31,Assessed comparison,lixisenatide (n=223) vs placebo (n=223)
+trial-selection,32,Assessed comparison,lixisenatide combined (one-step 161 + two-step 161 = 322) vs placebo combined (160)
+trial-selection,33,Assessed comparison,"hypocaloric low-glycaemic-index diet vs control (usual diet), women before IVF"
+trial-selection,34,Assessed comparison,sodium-restricted diet (n=8) vs normal sodium diet (n=10) during an IVF cycle
+trial-selection,35,Assessed comparison,"sodium-restricted diet (36 analysed) vs normal sodium diet (33 analysed); 119 randomised, completers analysed"
+trial-selection,36,Assessed comparison,blended preconception lifestyle programme (n=106) vs attention control (n=105)
+trial-selection,37,Assessed comparison,weight reduction programme then IVF vs IVF only
+trial-selection,38,Assessed comparison,12-week diet and exercise programme (n=21) vs IVF without intervention (n=20)
+trial-selection,39,Assessed comparison,Jom Mama pre-conception intervention (n=145) vs standard care (n=160)
+trial-selection,40,Assessed comparison,early SAVR (n = 78) vs conservative treatment (n = 79)
+trial-selection,41,Assessed comparison,early surgical AVR (n = 73) vs conservative care (n = 72)
+trial-selection,42,Assessed comparison,"Canagliflozin vs placebo (eTable 2; eTable 1 lists canagliflozin 100-300mg, CANVAS Program pooled, n=10142)"
+trial-selection,43,Assessed comparison,Dapagliflozin vs placebo
+trial-selection,44,Assessed comparison,"Empagliflozin (10mg or 25mg pooled, per eTable 1) vs placebo"
+trial-selection,45,Assessed comparison,Dapagliflozin vs placebo
+trial-selection,46,Assessed comparison,Dapagliflozin vs placebo
+trial-selection,47,Assessed comparison,Empagliflozin vs placebo
+trial-selection,48,Assessed comparison,Empagliflozin vs placebo
+trial-selection,49,Assessed comparison,ibuprofen vs placebo (active vs expectant)
+trial-selection,50,Assessed comparison,early ibuprofen vs expectant management
+trial-selection,51,Assessed comparison,ibuprofen vs placebo
+trial-selection,52,Assessed comparison,NSAID (ibuprofen or indomethacin) vs placebo
+trial-selection,53,Assessed comparison,early routine treatment (indomethacin/ibuprofen/paracetamol) vs conservative treatment
+trial-selection,54,Assessed comparison,early treatment (rectal ibuprofen or IV paracetamol) vs expectant management
+trial-selection,55,Assessed comparison,oral ibuprofen vs nonintervention
+trial-selection,56,Assessed comparison,"clopidogrel 75 mg vs aspirin 160 mg, whole randomized population (499 vs 502)"
+trial-selection,57,Assessed comparison,clopidogrel vs aspirin after acute MI (94 vs 90)
+trial-selection,58,Assessed comparison,"Clopidogrel 75 mg vs aspirin 325 mg, full trial population"
+trial-selection,59,Assessed comparison,"clopidogrel 75 mg vs aspirin 100 mg (2710 vs 2728, ITT)"
+trial-selection,60,Assessed comparison,"clopidogrel vs aspirin (2752 vs 2754, ITT)"
+trial-selection,61,Assessed comparison,"1-month DAPT followed by clopidogrel vs 12-month DAPT, as reported in the 1-year trial"
+trial-selection,62,Assessed comparison,Clopidogrel vs aspirin from 30 days to 1 year
+trial-selection,63,Assessed comparison,lixisenatide vs placebo
+trial-selection,64,Assessed comparison,liraglutide vs placebo
+trial-selection,65,Assessed comparison,semaglutide (0.5 and 1 mg pooled) vs placebo
+trial-selection,66,Assessed comparison,exenatide once weekly vs placebo
+trial-selection,67,Assessed comparison,albiglutide vs placebo
+trial-selection,68,Assessed comparison,dulaglutide vs placebo
+trial-selection,69,Assessed comparison,oral semaglutide vs placebo
+trial-selection,70,Assessed comparison,"All four desvenlafaxine doses pooled (50, 100, 200, 400 mg; 318 randomised) vs placebo (90 randomised)"
+trial-selection,71,Assessed comparison,CoQ10 + pregabalin vs placebo + pregabalin
+trial-selection,72,Assessed comparison,Botulinum toxin A 100 units vs placebo
+trial-selection,73,Assessed comparison,Pregabalin 600 mg/d (300 mg BID) vs placebo
+trial-selection,74,Assessed comparison,Zonisamide vs placebo
+trial-selection,75,Assessed comparison,"Botulinum toxin A (up to 300 units, two administrations) vs placebo"
+trial-selection,76,Assessed comparison,M1-rTMS vs sham-rTMS only (DLPFC arm not used in Table 1 or Figure 9A)
+trial-selection,77,Assessed comparison,ribociclib plus letrozole vs placebo plus letrozole
+trial-selection,78,Assessed comparison,ribociclib plus fulvestrant vs placebo plus fulvestrant
+trial-selection,79,Assessed comparison,ribociclib plus (tamoxifen or NSAI) plus goserelin vs placebo plus the same; whole trial for PFS
+trial-selection,80,Assessed comparison,abemaciclib plus fulvestrant vs placebo plus fulvestrant
+trial-selection,81,Assessed comparison,abemaciclib plus letrozole or anastrozole vs placebo plus letrozole or anastrozole
+trial-selection,82,Assessed comparison,"Abemaciclib plus NSAI vs placebo plus NSAI, cohort A"
+trial-selection,83,Assessed comparison,palbociclib plus letrozole vs placebo plus letrozole
+trial-selection,84,Assessed comparison,nabiximols vs matching placebo (27 vs 24 randomised)
+trial-selection,85,Assessed comparison,"CBD 400 mg and CBD 800 mg, each vs placebo (three groups at week 16)"
+trial-selection,86,Assessed comparison,nabilone vs placebo (10 vs 8 randomised)
+trial-selection,87,Assessed comparison,dronabinol vs placebo (79 vs 77)
+trial-selection,88,Assessed comparison,dronabinol + lofexidine vs placebo (61 vs 61)
+trial-selection,89,Assessed comparison,SA-MPMP + P-MPMP pooled (n=19) vs SMC (n=10)
+trial-selection,90,Assessed comparison,RF group (30) vs control group (30)
+trial-selection,91,Assessed comparison,Antibiotic (77) vs placebo (67)
+trial-selection,92,Assessed comparison,PRT (50) vs open-label placebo + usual care pooled (101)
+trial-selection,93,Assessed comparison,Intervention vs control (pain 128 vs 129; disability 122 vs 124)
+trial-selection,94,Assessed comparison,Multidisciplinary care (50) vs usual care (49)
+trial-selection,95,Assessed comparison,Functional restoration (48) vs outpatient training (50)
+trial-selection,96,Assessed comparison,HFNC vs NIPPV (meta node labels); trial arms NIV (n=142) vs high-flow nasal cannula oxygen (n=171)
+trial-selection,97,Assessed comparison,NIPPV vs Facemask; trial arms Control (n=26) vs NIV (n=27)
+trial-selection,98,Assessed comparison,NIPPV vs Facemask; trial arms NIV (n=99) vs face mask (n=102)
+trial-selection,99,Assessed comparison,HFNC vs Facemask; trial arms intervention HFNC (n=97) vs control NRM/usual nasal cannula (n=93)
+trial-selection,100,Assessed comparison,HFNC vs Facemask; trial arms HFNC (n=95) vs standard bag-valve mask oxygenation (n=89)
+trial-selection,101,Assessed comparison,NIPPV vs NIPPV+HFNC; trial arms intervention HFNC+NIV (n=25) vs reference NIV alone (n=24)
+trial-selection,102,Assessed comparison,"HFNC vs Facemask; trial arms HF group (n=20) vs PEEP group, face mask with PEEP (n=18 analysed)"
+trial-selection,1,Assessed comparison differs,No
+trial-selection,2,Assessed comparison differs,No
+trial-selection,3,Assessed comparison differs,No
+trial-selection,4,Assessed comparison differs,No
+trial-selection,5,Assessed comparison differs,No
+trial-selection,6,Assessed comparison differs,Yes
+trial-selection,7,Assessed comparison differs,No
+trial-selection,8,Assessed comparison differs,No
+trial-selection,9,Assessed comparison differs,No
+trial-selection,10,Assessed comparison differs,No
+trial-selection,11,Assessed comparison differs,No
+trial-selection,12,Assessed comparison differs,No
+trial-selection,13,Assessed comparison differs,No
+trial-selection,14,Assessed comparison differs,No
+trial-selection,15,Assessed comparison differs,Yes
+trial-selection,16,Assessed comparison differs,Yes
+trial-selection,17,Assessed comparison differs,Yes
+trial-selection,18,Assessed comparison differs,No
+trial-selection,19,Assessed comparison differs,No
+trial-selection,20,Assessed comparison differs,Yes
+trial-selection,21,Assessed comparison differs,No
+trial-selection,22,Assessed comparison differs,No
+trial-selection,23,Assessed comparison differs,No
+trial-selection,24,Assessed comparison differs,Yes
+trial-selection,25,Assessed comparison differs,No
+trial-selection,26,Assessed comparison differs,No
+trial-selection,27,Assessed comparison differs,No
+trial-selection,28,Assessed comparison differs,No
+trial-selection,29,Assessed comparison differs,No
+trial-selection,30,Assessed comparison differs,No
+trial-selection,31,Assessed comparison differs,No
+trial-selection,32,Assessed comparison differs,No
+trial-selection,33,Assessed comparison differs,No
+trial-selection,34,Assessed comparison differs,No
+trial-selection,35,Assessed comparison differs,No
+trial-selection,36,Assessed comparison differs,No
+trial-selection,37,Assessed comparison differs,No
+trial-selection,38,Assessed comparison differs,No
+trial-selection,39,Assessed comparison differs,No
+trial-selection,40,Assessed comparison differs,No
+trial-selection,41,Assessed comparison differs,No
+trial-selection,42,Assessed comparison differs,No
+trial-selection,43,Assessed comparison differs,No
+trial-selection,44,Assessed comparison differs,No
+trial-selection,45,Assessed comparison differs,No
+trial-selection,46,Assessed comparison differs,No
+trial-selection,47,Assessed comparison differs,No
+trial-selection,48,Assessed comparison differs,No
+trial-selection,49,Assessed comparison differs,No
+trial-selection,50,Assessed comparison differs,No
+trial-selection,51,Assessed comparison differs,No
+trial-selection,52,Assessed comparison differs,No
+trial-selection,53,Assessed comparison differs,No
+trial-selection,54,Assessed comparison differs,No
+trial-selection,55,Assessed comparison differs,No
+trial-selection,56,Assessed comparison differs,No
+trial-selection,57,Assessed comparison differs,No
+trial-selection,58,Assessed comparison differs,Yes
+trial-selection,59,Assessed comparison differs,No
+trial-selection,60,Assessed comparison differs,No
+trial-selection,61,Assessed comparison differs,Yes
+trial-selection,62,Assessed comparison differs,Yes
+trial-selection,63,Assessed comparison differs,No
+trial-selection,64,Assessed comparison differs,No
+trial-selection,65,Assessed comparison differs,No
+trial-selection,66,Assessed comparison differs,No
+trial-selection,67,Assessed comparison differs,No
+trial-selection,68,Assessed comparison differs,No
+trial-selection,69,Assessed comparison differs,No
+trial-selection,70,Assessed comparison differs,No
+trial-selection,71,Assessed comparison differs,No
+trial-selection,72,Assessed comparison differs,No
+trial-selection,73,Assessed comparison differs,No
+trial-selection,74,Assessed comparison differs,No
+trial-selection,75,Assessed comparison differs,No
+trial-selection,76,Assessed comparison differs,No
+trial-selection,77,Assessed comparison differs,No
+trial-selection,78,Assessed comparison differs,No
+trial-selection,79,Assessed comparison differs,No
+trial-selection,80,Assessed comparison differs,No
+trial-selection,81,Assessed comparison differs,No
+trial-selection,82,Assessed comparison differs,Yes
+trial-selection,83,Assessed comparison differs,No
+trial-selection,84,Assessed comparison differs,No
+trial-selection,85,Assessed comparison differs,Yes
+trial-selection,86,Assessed comparison differs,No
+trial-selection,87,Assessed comparison differs,No
+trial-selection,88,Assessed comparison differs,No
+trial-selection,89,Assessed comparison differs,No
+trial-selection,90,Assessed comparison differs,No
+trial-selection,91,Assessed comparison differs,No
+trial-selection,92,Assessed comparison differs,No
+trial-selection,93,Assessed comparison differs,No
+trial-selection,94,Assessed comparison differs,No
+trial-selection,95,Assessed comparison differs,No
+trial-selection,96,Assessed comparison differs,No
+trial-selection,97,Assessed comparison differs,No
+trial-selection,98,Assessed comparison differs,No
+trial-selection,99,Assessed comparison differs,No
+trial-selection,100,Assessed comparison differs,No
+trial-selection,101,Assessed comparison differs,No
+trial-selection,102,Assessed comparison differs,No
 trial-selection,1,Time point,
 trial-selection,2,Time point,
 trial-selection,3,Time point,

@@ -19,10 +19,19 @@ load_trial_selection <- function(inputs) {
   for(k in names(crosscheck)) stopifnot(identical(normalize(x[[k]]),normalize(t[[crosscheck[[k]]]])))
   stopifnot(identical(s$meta_id,t$meta_id),identical(s$assess_vs_label,t$assess_vs_label),
     identical(normalize(s$nct),normalize(t$nct)))
+  approved <- readr::read_csv('data-curated/assessed-comparisons.csv',
+    col_types=readr::cols(.default='c'),trim_ws=FALSE)
+  stopifnot(!anyDuplicated(approved$slug),all(approved$slug %in% x[['Trial ID']]),
+    all(vapply(approved,function(column) all(!is.na(column) & nzchar(trimws(column))),logical(1))))
+  approval <- match(x[['Trial ID']],approved$slug)
+  assessed <- coalesce(approved$assessed_comparison[approval],x[['Label comparison']])
+  stopifnot(all(assessed[!is.na(approval)]!=coalesce(x[['Label comparison']][!is.na(approval)],'')))
   result <- x |>
     transmute(`Review ID`=t$meta_id,Review,Trial,`Trial ID`,NCT,`Review field`,`Review DOI`,
       `Position in review RoB table`=`Position in the review's risk-of-bias table`,`How selected`,
       Outcome=`Assessed result`,`Comparison in the published label`=`Label comparison`,
+      `Assessed comparison`=assessed,
+      `Assessed comparison differs`=if_else(is.na(approval),'No','Yes'),
       `Time point`=`Assessed time point`,
       `Numerical result as printed`=`Assessed result as printed`,
       `Source of assessed result`=if_else(t$assess=='meta outcome','Review outcome','Trial primary'),
@@ -30,9 +39,13 @@ load_trial_selection <- function(inputs) {
       `Inferred`=if_else(grepl('[(]inferred[)]',t$assess_vs_label),'Yes','No'),
       `Published rating covers several outcomes`=if_else(grepl('several outcomes',t$assess_vs_label),'Yes','No'),
       `Assessed result moved from trial primary to rated result`=if_else(t$assess=='meta outcome','Yes','No'))
-  corrections <- list()
+  corrections <- list(tibble(slug=approved$slug,field='Assessed comparison',
+    old=x[['Label comparison']][match(approved$slug,x[['Trial ID']])],
+    new=approved$assessed_comparison,correction_type='Author-approved',
+    approved_by=approved$approved_by,approved_date=approved$approved_date,reason=approved$reason))
   fix <- function(rows,column,replacement) {
-    changes <- tibble(slug=result[['Trial ID']][rows],field=column,old=result[[column]][rows],new=replacement) |>
+    changes <- tibble(slug=result[['Trial ID']][rows],field=column,old=result[[column]][rows],
+      new=replacement,correction_type='Clerical') |>
       filter(coalesce(old,'')!=coalesce(new,''))
     corrections[[length(corrections)+1L]] <<- changes
     result[[column]][rows] <<- replacement

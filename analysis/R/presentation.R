@@ -134,7 +134,7 @@ display_frame <- function(x,supplement=TRUE) {
 }
 # Shared native gt presentation. Both exports are made from these objects.
 reader_table <- function(x) {
-  verbatim <- 'Comparison in the published label'
+  verbatim <- c('Comparison in the published label','Assessed comparison')
   if(identical(names(x),c('Review','Trial','Reason'))) verbatim <- 'Reason'
   for(k in setdiff(names(x),verbatim)) {
     if(is.character(x[[k]])) x[[k]] <- reader_label(x[[k]])
@@ -199,7 +199,7 @@ house_table <- function(x,footnote=NULL,width=6.85) {
   else if('Specialty' %in% visible) weights <- c(1.25,1.25,2,.55,1.2,.6)
   else if(all(c('Item','Reporting item','Location','Reporting note') %in% visible)) weights <- c(.4,1.1,2.25,3.1)
   else if(all(c('Trial','Selection','Assessed result','Source and move') %in% visible))
-    weights <- c(.85,1.08,.75,1.75,1.35,.7,.7)
+    weights <- c(.85,1.08,.75,1.75,1.35,1.2,.6,.7,.7)
   else if('Guideline' %in% visible) weights <- c(.75,.45,1,3.1,1.55)
   else {
     # Reserve readable identifier gutters, then distribute the remaining width.
