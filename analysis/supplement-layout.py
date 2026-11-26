@@ -210,8 +210,6 @@ def supplement(path):
     end_toc = toc[-1]
     for i, heading in enumerate(new_titles, 14):
         add_toc_entry(end_toc, toc[1], heading, i)
-    for entry, heading in zip(toc[:-1], [p for p in retained_heads if heading_style(p) == NAV]):
-        set_text(entry.xpath('./w:hyperlink//w:t')[0], text(heading))
     set_text(end_toc.xpath('./w:hyperlink//w:t')[1], '')
 
     end_paragraphs = target.xpath('./w:p')[target.xpath('./w:p').index(landscape) + 1:]
@@ -219,9 +217,21 @@ def supplement(path):
     assert len(end_paragraphs) == len(prompts)
     for dst, src in zip(end_paragraphs, prompts):
         fill_runs(dst, text(src))
+    populate_toc_labels(doc)
     update_fields(doc)
     doc.save(path)
     cache_page_numbers(doc, path)
+
+
+def populate_toc_labels(doc):
+    body = doc.element.body
+    headings = {
+        bookmark.get(qn('w:name')): text(p)
+        for p in body.xpath(f'./w:p[w:pPr/w:pStyle/@w:val="{NAV}"]')
+        for bookmark in p.xpath('./w:bookmarkStart')
+    }
+    for link in body.xpath('./w:p[w:pPr/w:pStyle/@w:val="TOC1"]/w:hyperlink'):
+        set_text(link.xpath('.//w:t')[0], headings[link.get(qn('w:anchor'))])
 
 
 def word_available():

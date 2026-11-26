@@ -1,4 +1,4 @@
-Arm,Run,Measure,n,Median (IQR),Mean (SD)
+Arm,Run,Measure,N,Median (IQR),Mean (SD)
 ARBITER (Sonnet 5.5),Original,API list-price equivalent (USD),102,3.78 (3.46–4.10),3.79 (0.45)
 ARBITER (Sonnet 5.5),Original,Runtime (minutes),102,7.22 (5.89–8.93),7.66 (2.35)
 ARBITER (Sonnet 5.5),Repeat 1,API list-price equivalent (USD),102,3.45 (3.13–3.70),3.43 (0.42)

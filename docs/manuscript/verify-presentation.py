@@ -73,7 +73,7 @@ for name in ['Table1','Table2','Table3','Main-analysis','Supplement','TRIPOD-LLM
    assert '/arbiter-assess' in text
    assert 'Linked source records and reproducibility materials' not in text
    assert 'eTables 1–13 cover' not in text
-   assert paragraphs[-9::2] == [
+   assert [paragraphs[-9],*paragraphs[-8::2]] == [
     'PROMPT TEMPLATES','ARBITER TEMPLATE','ARBITER EXAMPLE',
     'DIRECT PROMPTING TEMPLATE','DIRECT PROMPTING OUTPUT-FORMAT INSTRUCTION']
    toc=doc.xpath('//w:p[w:pPr/w:pStyle/@w:val="TOC1"]/w:hyperlink',namespaces=NS)
