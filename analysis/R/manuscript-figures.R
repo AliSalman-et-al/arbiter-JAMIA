@@ -18,36 +18,46 @@ export_manuscript_figure <- function(plot,name,height_mm,width_mm=174) {
 }
 study_flow_plot <- function(cells) {
   exclusions <- readr::read_csv('output/tables/trial-exclusions.csv',show_col_types=FALSE)
-  unsupported <- sum(grepl('unsupported design',exclusions$Reason,fixed=TRUE))
-  replacements <- sum(grepl('replaced by',exclusions$Reason,fixed=TRUE))
-  duplicates <- sum(grepl('Same RCT',exclusions$Reason,fixed=TRUE))
+  reasons <- exclusions$Reason
+  count <- function(pattern) sum(grepl(pattern,reasons,fixed=TRUE))
+  unsupported <- count('unsupported design')
+  replaced <- count('replaced by')
+  not_replaced <- count('no replacement')
+  skipped <- count('skipped as a replacement')
+  duplicates <- count('Same RCT')
   trials <- n_distinct(cells$slug)
+  obtained <- trials+unsupported
+  removed <- replaced+not_replaced+skipped+duplicates
+  stopifnot(nrow(exclusions)==removed+unsupported)
+  considered <- obtained+removed
   nodes <- tibble(
-    x=c(5,5,1.65,5,8.35,3.325,8.35,2.5,7.5,6.15,8.7),
-    y=c(14,12.6,10.65,10.65,10.65,8.1,8.1,5.75,5.75,2.7,2.7),
-    w=c(9.6,9.6,3.1,3.1,3.1,6.45,3.1,4.6,4.6,2.4,2.4),
-    h=c(1.05,.9,1.7,1.7,1.7,1.3,1.3,1.9,1.9,1.2,1.2),
-    label=c(sprintf('Selection: %d replacements and %d duplicate dropped\n%d trial reports obtained after selection and deduplication',
-      replacements,duplicates,trials+unsupported),
-      sprintf('%d unsupported designs excluded; %d trials from %d reviews; five domains per trial',
-        unsupported,trials,n_distinct(cells$meta_id)),
+    x=c(5,8,5,8,5,1.65,5,8.35,3.325,8.35,2.5,7.5,6.15,8.7),
+    y=c(17.35,15.8,14.25,13.4,12.6,10.65,10.65,10.65,8.05,8.05,5.75,5.75,2.7,2.7),
+    w=c(9.6,3.6,3.7,3.6,6.05,3.1,3.1,3.1,6.45,3.1,4.6,4.6,2.4,2.4),
+    h=c(.9,1.8,.85,.5,.9,1.7,1.7,1.7,1.7,1.3,1.9,1.9,1.2,1.2),
+    label=c(sprintf('%d trial entries considered in review table order',considered),
+      sprintf('Not obtainable and replaced (n = %d)\nNot obtainable and not replaced (n = %d)\nSkipped as replacements (n = %d)\nDuplicate RCT reports dropped (n = %d)',
+        replaced,not_replaced,skipped,duplicates),
+      sprintf('%d trial reports obtained',obtained),
+      sprintf('Unsupported designs excluded (n = %d)',unsupported),
+      sprintf('%d trials from %d reviews, five domains per trial',trials,n_distinct(cells$meta_id)),
       'ARBITER\nComplete workflow\nGuidance, tools and rules',
       'Unassisted\nMinimal task and\nformat prompt',
-      'Human Reviewers\nTwo independent reviews\nRatings and signalling answers\nfrozen before label exposure',
-      'Paired AI outputs: 510 domain cells per arm\nSame reported model identifier; one run per arm\nIdentical supplied trial files',
-      'Human Review 1 and 2\n510 ratings per review\nPlus signalling answers',
-      'Full-cohort comparison\nEach AI arm against each human review\nAll 510 domain cells retained\nSignalling: paired eligible components',
+      'Human Reviewers\nTwo independent reviews\nRatings and signaling answers\nfrozen before label exposure',
+      'Paired AI outputs: 510 domain cells per arm\nSame reported model identifier and supplied trial files\nOne run per arm for the main analysis\nTwo additional runs per arm for repeatability (eTable 20)',
+      'Human Review 1 and 2\n510 ratings per review\nPlus signaling answers',
+      'Full-cohort comparison\nEach AI arm against each human review\nAll 510 domain cells retained\nSignaling: paired eligible components',
       'Later blinded label choice\nHuman reviewers choose among\nthree randomly ordered labels\nRetain 80 arm-discordant cells',
       '60 agreed choices\n53 match ARBITER',
       '20 split choices\nSensitivity analyses'))
   arrows <- tibble(
-    x=c(5,1.65,5,8.35,3.325,8.35,2.5,7.5,6.15,8.7),
-    y=c(13.475,11.75,11.75,11.75,9.2,9.8,6.95,6.95,3.7,3.7),
-    xend=c(5,1.65,5,8.35,3.325,8.35,2.5,7.5,6.15,8.7),
-    yend=c(13.05,11.5,11.5,11.5,8.75,8.75,6.7,6.7,3.3,3.3))
+    x=c(5,5,5,5,1.65,5,8.35,3.325,8.35,2.5,7.5,6.15,8.7),
+    y=c(16.9,15.8,13.825,13.4,11.75,11.75,11.75,9.2,9.8,6.95,6.95,3.7,3.7),
+    xend=c(5,6.2,5,6.2,1.65,5,8.35,3.325,8.35,2.5,7.5,6.15,8.7),
+    yend=c(14.675,15.8,13.05,13.4,11.5,11.5,11.5,8.9,8.7,6.7,6.7,3.3,3.3))
   lines <- tibble(
     x=c(5,1.65,1.65,5,1.65,3.325,8.35,2.5,7.5,6.15),
-    y=c(12.15,11.75,9.8,9.8,9.2,7.45,7.45,6.95,4.8,3.7),
+    y=c(12.15,11.75,9.8,9.8,9.2,7.2,7.4,6.95,4.8,3.7),
     xend=c(5,8.35,1.65,5,5,3.325,8.35,8.35,7.5,8.7),
     yend=c(11.75,11.75,9.2,9.2,9.2,6.95,6.95,6.95,3.7,3.7))
   nodes$label <- reader_label(nodes$label)
@@ -59,8 +69,7 @@ study_flow_plot <- function(cells) {
     ggplot2::geom_rect(ggplot2::aes(xmin=x-w/2,xmax=x+w/2,ymin=y-h/2,ymax=y+h/2),
       fill='#F5F5F3',color='grey30')+
     ggplot2::geom_text(ggplot2::aes(label=label),family='Fira Sans Condensed',size=3)+
-    ggplot2::annotate('text',x=2.5,y=3.5,label='Separate human references\nHuman Review 1 and Human Review 2',size=2.9)+
-    ggplot2::coord_cartesian(xlim=c(0,10),ylim=c(1.9,14.65),expand=FALSE,clip='off')+
+    ggplot2::coord_cartesian(xlim=c(0,10),ylim=c(1.9,17.95),expand=FALSE,clip='off')+
     ggplot2::theme_void()
 }
 
@@ -108,7 +117,7 @@ signalling_difference_plot <- function() {
 }
 build_manuscript_figures <- function(cells) {
   register_figure_fonts()
-  export_manuscript_figure(study_flow_plot(cells),'Figure3',175)
+  export_manuscript_figure(study_flow_plot(cells),'Figure3',208)
   export_manuscript_figure(domain_agreement_plot(),'Figure4',190)
   export_manuscript_figure(signalling_difference_plot(),'Figure5',145)
   dir.create('output/figures',recursive=TRUE,showWarnings=FALSE)

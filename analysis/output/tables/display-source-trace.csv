@@ -42870,11 +42870,12 @@ trial-exclusions,10,Review,ajsm-acl-leap
 trial-exclusions,11,Review,ajsm-acl-leap
 trial-exclusions,12,Review,ajsm-acl-leap
 trial-exclusions,13,Review,ajsm-acl-leap
-trial-exclusions,14,Review,jacc-avr
+trial-exclusions,14,Review,ajsm-acl-leap
 trial-exclusions,15,Review,jacc-avr
-trial-exclusions,16,Review,cid-rifampin
-trial-exclusions,17,Review,lpsych-cannabinoids
+trial-exclusions,16,Review,jacc-avr
+trial-exclusions,17,Review,cid-rifampin
 trial-exclusions,18,Review,lpsych-cannabinoids
+trial-exclusions,19,Review,lpsych-cannabinoids
 trial-exclusions,1,Trial,Roze 2011
 trial-exclusions,2,Trial,Sosenko 2012
 trial-exclusions,3,Trial,PROTECT
@@ -42886,13 +42887,14 @@ trial-exclusions,8,Trial,Ciril 2023
 trial-exclusions,9,Trial,Li 2023
 trial-exclusions,10,Trial,El-Azab 2023
 trial-exclusions,11,Trial,Gibbs 2023
-trial-exclusions,12,Trial,Lee 2023
-trial-exclusions,13,Trial,Mogos 2023
-trial-exclusions,14,Trial,EARLY TAVR (Genereux 2024)
-trial-exclusions,15,Trial,EVOLVED (Loganath 2024)
-trial-exclusions,16,Trial,Atwine 2020
-trial-exclusions,17,Trial,Haney 2004
-trial-exclusions,18,Trial,Herrmann 2016
+trial-exclusions,12,Trial,Heard 2023
+trial-exclusions,13,Trial,Lee 2023
+trial-exclusions,14,Trial,Mogos 2023
+trial-exclusions,15,Trial,EARLY TAVR (Genereux 2024)
+trial-exclusions,16,Trial,EVOLVED (Loganath 2024)
+trial-exclusions,17,Trial,Atwine 2020
+trial-exclusions,18,Trial,Haney 2004
+trial-exclusions,19,Trial,Herrmann 2016
 trial-exclusions,1,Reason,Not obtainable (pre-proof stub only); replaced by Sung 2020
 trial-exclusions,2,Reason,Closed access; skipped as a replacement
 trial-exclusions,3,Reason,Closed access; replaced by Lv 2023
@@ -42904,13 +42906,14 @@ trial-exclusions,8,Reason,Closed access; replaced by Rosen 2021
 trial-exclusions,9,Reason,Identity unresolved (the meta's DOI points to an unrelated trial); skipped as a replacement
 trial-exclusions,10,Reason,Closed access; replaced by Ibrahim 2017
 trial-exclusions,11,Reason,Same RCT as Chiba 2021 (NCT02913404); dropped
-trial-exclusions,12,Reason,Closed access; no replacement (the review has 5 trials)
-trial-exclusions,13,Reason,Closed access; no replacement
-trial-exclusions,14,Reason,"Under embargo; the meta has only 4 trials, so no replacement"
-trial-exclusions,15,Reason,"Closed access; the meta has only 4 trials, so no replacement"
-trial-exclusions,16,Reason,Excluded from the analysis for an unsupported design
+trial-exclusions,12,Reason,Same RCT as Getgood 2020 (STABILITY adverse-event report); dropped
+trial-exclusions,13,Reason,Closed access; no replacement (the review has 5 trials)
+trial-exclusions,14,Reason,Closed access; no replacement
+trial-exclusions,15,Reason,"Under embargo; the meta has only 4 trials, so no replacement"
+trial-exclusions,16,Reason,"Closed access; the meta has only 4 trials, so no replacement"
 trial-exclusions,17,Reason,Excluded from the analysis for an unsupported design
 trial-exclusions,18,Reason,Excluded from the analysis for an unsupported design
+trial-exclusions,19,Reason,Excluded from the analysis for an unsupported design
 trial-selection-corrections,1,slug,kang25-recovery-2020
 trial-selection-corrections,2,slug,canvas-program
 trial-selection-corrections,3,slug,declare-timi-58
@@ -42926,17 +42929,6 @@ trial-selection-corrections,12,slug,dapa-hf
 trial-selection-corrections,13,slug,deliver
 trial-selection-corrections,14,slug,emperor-reduced
 trial-selection-corrections,15,slug,emperor-preserved
-trial-selection-corrections,16,slug,an-2021
-trial-selection-corrections,17,slug,aarnoutse-2017
-trial-selection-corrections,18,slug,boeree-2017
-trial-selection-corrections,19,slug,dian-2018
-trial-selection-corrections,20,slug,testing
-trial-selection-corrections,21,slug,barratt-2024
-trial-selection-corrections,22,slug,caprie
-trial-selection-corrections,23,slug,stopdapt-2
-trial-selection-corrections,24,slug,stopdapt-3
-trial-selection-corrections,25,slug,monarch-plus
-trial-selection-corrections,26,slug,freeman-2020
 trial-selection-corrections,1,field,Trial
 trial-selection-corrections,2,field,Review
 trial-selection-corrections,3,field,Review
@@ -42952,17 +42944,6 @@ trial-selection-corrections,12,field,Review field
 trial-selection-corrections,13,field,Review field
 trial-selection-corrections,14,field,Review field
 trial-selection-corrections,15,field,Review field
-trial-selection-corrections,16,field,Comparison
-trial-selection-corrections,17,field,Comparison
-trial-selection-corrections,18,field,Comparison
-trial-selection-corrections,19,field,Comparison
-trial-selection-corrections,20,field,Comparison
-trial-selection-corrections,21,field,Comparison
-trial-selection-corrections,22,field,Comparison
-trial-selection-corrections,23,field,Comparison
-trial-selection-corrections,24,field,Comparison
-trial-selection-corrections,25,field,Comparison
-trial-selection-corrections,26,field,Comparison
 trial-selection-corrections,1,old,Kang 202025 RECOVERY
 trial-selection-corrections,2,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
 trial-selection-corrections,3,old,": SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
@@ -42978,17 +42959,6 @@ trial-selection-corrections,12,old,
 trial-selection-corrections,13,old,
 trial-selection-corrections,14,old,
 trial-selection-corrections,15,old,
-trial-selection-corrections,16,old,Preoperative telerehabilitation (18) vs usual care (18); patient-education arm not used
-trial-selection-corrections,17,old,"900 mg + 1,200 mg pooled (DDR, 15 and 20 mg/kg) vs 600 mg (SDR)"
-trial-selection-corrections,18,old,"RIF35HZE (TDR) vs control + RIFQHZ pooled (SDR); DDR arms (RIF20QHZ, RIF20MHZ) used only in Supp Fig 4A"
-trial-selection-corrections,19,old,"1,350 mg (30 mg/kg, TDR) vs 450 mg (10 mg/kg, SDR); 900 mg (20 mg/kg, DDR) only in Supp Fig 4"
-trial-selection-corrections,20,old,methylprednisolone vs placebo (pooled; also reduced-dose vs placebo and full-dose vs placebo rows)
-trial-selection-corrections,21,old,
-trial-selection-corrections,22,old,"clopidogrel 75 mg vs aspirin 325 mg, CAPRIE patients with prior MI (4242 vs 4204)"
-trial-selection-corrections,23,old,"clopidogrel monotherapy (after 1-month DAPT) vs aspirin monotherapy (after 12-month DAPT); 1445 vs 1437 = 2882 patients, fewer than the 3009 ITT of the 1-year report"
-trial-selection-corrections,24,old,clopidogrel monotherapy vs aspirin monotherapy after 1 month (2765 vs 2760 = 5525)
-trial-selection-corrections,25,old,cohort A: abemaciclib + NSAI vs placebo + NSAI; cohort B: abemaciclib + fulvestrant vs placebo + fulvestrant (both used)
-trial-selection-corrections,26,old,CBD 400 mg vs placebo and CBD 800 mg vs placebo (placebo split 11/12 for continuous outcomes; arms combined 47 vs 23 for AEs/dropout)
 trial-selection-corrections,1,new,Kang 2020 RECOVERY
 trial-selection-corrections,2,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
 trial-selection-corrections,3,new,"JAMA: SGLT2 inhibitors and kidney outcomes: meta-analysis of large placebo-controlled trials (Neuen et al., JAMA 2025)"
@@ -43004,17 +42974,6 @@ trial-selection-corrections,12,new,General medicine
 trial-selection-corrections,13,new,General medicine
 trial-selection-corrections,14,new,General medicine
 trial-selection-corrections,15,new,General medicine
-trial-selection-corrections,16,new,"Preoperative telerehabilitation, patient education, and usual care (time-by-group test)"
-trial-selection-corrections,17,new,"Rifampin 600 mg, 900 mg, and 1,200 mg, reported separately"
-trial-selection-corrections,18,new,"Control and four experimental regimens, reported separately"
-trial-selection-corrections,19,new,"Rifampin 450 mg, 900 mg, and 1,350 mg, reported separately"
-trial-selection-corrections,20,new,"Methylprednisolone vs placebo, all visits"
-trial-selection-corrections,21,new,Cemdisiran vs placebo
-trial-selection-corrections,22,new,"Clopidogrel 75 mg vs aspirin 325 mg, full trial population"
-trial-selection-corrections,23,new,"1-month DAPT followed by clopidogrel vs 12-month DAPT, as reported in the 1-year trial"
-trial-selection-corrections,24,new,Clopidogrel vs aspirin from 30 days to 1 year
-trial-selection-corrections,25,new,"Abemaciclib plus NSAI vs placebo plus NSAI, cohort A"
-trial-selection-corrections,26,new,"CBD 400 mg and CBD 800 mg, each vs placebo (three groups at week 16)"
 trial-selection,1,Review ID,ajsm-acl-leap
 trial-selection,2,Review ID,ajsm-acl-leap
 trial-selection,3,Review ID,ajsm-acl-leap
@@ -44035,108 +43994,108 @@ trial-selection,99,Outcome,"Mortality on discharge, no. (%) (among 'various post
 trial-selection,100,Outcome,Mortality rate on day 28 (secondary endpoint)
 trial-selection,101,Outcome,"Mortality rate on day 28 (secondary outcome, 'morbidity in ICU'); abstract calls it ICU mortality; Table 2 prints survivors"
 trial-selection,102,Outcome,"Not defined as an outcome; derived from 'Laryngoscopy attempts 1/2/3' in Table 1 (Subject characteristics, experience of the laryngoscopist and number of intubation attempts)"
-trial-selection,1,Comparison,ACLR + LET vs isolated ACLR
-trial-selection,2,Comparison,BTB ACLR + LET vs isolated BTB ACLR
-trial-selection,3,Comparison,ACLR + LET vs isolated ACLR (hamstring autograft)
-trial-selection,4,Comparison,ACLR + ALL reconstruction vs isolated ACLR
-trial-selection,5,Comparison,ACLR + ALL reconstruction vs isolated ACLR
-trial-selection,6,Comparison,"Preoperative telerehabilitation, patient education, and usual care (time-by-group test)"
-trial-selection,7,Comparison,Home-based prehabilitation vs standard care
-trial-selection,8,Comparison,Multiprofessional rehabilitation incl. preoperative home exercise (50) vs standard (57)
-trial-selection,9,Comparison,"Prehabilitation (66) vs rehabilitation (58), randomised denominators"
-trial-selection,10,Comparison,Trimodal prehabilitation (77) vs standard care (72)
-trial-selection,11,Comparison,Prehabilitation (38) vs rehabilitation (39)
-trial-selection,12,Comparison,Hip arthroscopy prehabilitation vs control
-trial-selection,13,Comparison,"intensified (R 15 mg/kg + levofloxacin, DDR) vs standard (R 10 mg/kg, SDR)"
-trial-selection,14,Comparison,R15 + R20 pooled (DDR) vs R10 (SDR)
-trial-selection,15,Comparison,"Rifampin 600 mg, 900 mg, and 1,200 mg, reported separately"
-trial-selection,16,Comparison,"Control and four experimental regimens, reported separately"
-trial-selection,17,Comparison,"Rifampin 450 mg, 900 mg, and 1,350 mg, reported separately"
-trial-selection,18,Comparison,15 + 20 mg/kg pooled (DDR) vs 10 mg/kg (SDR)
-trial-selection,19,Comparison,immunosuppression including corticosteroids plus supportive care vs supportive care alone (meta writes 'versus placebo')
-trial-selection,20,Comparison,"Methylprednisolone vs placebo, all visits"
-trial-selection,21,Comparison,Nefecon 16 mg/day vs placebo
-trial-selection,22,Comparison,"sibeprenlimab IV 2, 4 and 8 mg/kg monthly, each vs placebo"
-trial-selection,23,Comparison,telitacicept 160 mg vs placebo and telitacicept 240 mg vs placebo (separate rows)
-trial-selection,24,Comparison,Cemdisiran vs placebo
-trial-selection,25,Comparison,ravulizumab vs placebo
-trial-selection,26,Comparison,dulaglutide 1.5 mg (n=279) + 0.75 mg (n=280) = 559 vs placebo (n=141)
-trial-selection,27,Comparison,dulaglutide 1.5 mg (n=142) + 0.75 mg (n=141) = 283 vs placebo (n=140)
-trial-selection,28,Comparison,"dulaglutide 1.5 mg (n=144) vs placebo (n=147), both on insulin glargine"
-trial-selection,29,Comparison,"exenatide QW + dapagliflozin (n=231) vs dapagliflozin + placebo (n=233); identified because totals are 231/233 in every plot and counts match registry group EG001 (e.g. cholelithiasis 2 in EG001 vs 1 in exenatide+placebo EG002, n=230)"
-trial-selection,30,Comparison,tirzepatide 1 mg (52) + 5 mg (55) + 10 mg (51) + 15 mg (53) + dulaglutide (54) = 265 vs placebo (51)
-trial-selection,31,Comparison,lixisenatide (n=223) vs placebo (n=223)
-trial-selection,32,Comparison,lixisenatide combined (one-step 161 + two-step 161 = 322) vs placebo combined (160)
-trial-selection,33,Comparison,"hypocaloric low-glycaemic-index diet vs control (usual diet), women before IVF"
-trial-selection,34,Comparison,sodium-restricted diet (n=8) vs normal sodium diet (n=10) during an IVF cycle
-trial-selection,35,Comparison,"sodium-restricted diet (36 analysed) vs normal sodium diet (33 analysed); 119 randomised, completers analysed"
-trial-selection,36,Comparison,blended preconception lifestyle programme (n=106) vs attention control (n=105)
-trial-selection,37,Comparison,weight reduction programme then IVF vs IVF only
-trial-selection,38,Comparison,12-week diet and exercise programme (n=21) vs IVF without intervention (n=20)
-trial-selection,39,Comparison,Jom Mama pre-conception intervention (n=145) vs standard care (n=160)
-trial-selection,40,Comparison,early SAVR (n = 78) vs conservative treatment (n = 79)
-trial-selection,41,Comparison,early surgical AVR (n = 73) vs conservative care (n = 72)
-trial-selection,42,Comparison,"Canagliflozin vs placebo (eTable 2; eTable 1 lists canagliflozin 100-300mg, CANVAS Program pooled, n=10142)"
-trial-selection,43,Comparison,Dapagliflozin vs placebo
-trial-selection,44,Comparison,"Empagliflozin (10mg or 25mg pooled, per eTable 1) vs placebo"
-trial-selection,45,Comparison,Dapagliflozin vs placebo
-trial-selection,46,Comparison,Dapagliflozin vs placebo
-trial-selection,47,Comparison,Empagliflozin vs placebo
-trial-selection,48,Comparison,Empagliflozin vs placebo
-trial-selection,49,Comparison,ibuprofen vs placebo (active vs expectant)
-trial-selection,50,Comparison,early ibuprofen vs expectant management
-trial-selection,51,Comparison,ibuprofen vs placebo
-trial-selection,52,Comparison,NSAID (ibuprofen or indomethacin) vs placebo
-trial-selection,53,Comparison,early routine treatment (indomethacin/ibuprofen/paracetamol) vs conservative treatment
-trial-selection,54,Comparison,early treatment (rectal ibuprofen or IV paracetamol) vs expectant management
-trial-selection,55,Comparison,oral ibuprofen vs nonintervention
-trial-selection,56,Comparison,"clopidogrel 75 mg vs aspirin 160 mg, whole randomized population (499 vs 502)"
-trial-selection,57,Comparison,clopidogrel vs aspirin after acute MI (94 vs 90)
-trial-selection,58,Comparison,"Clopidogrel 75 mg vs aspirin 325 mg, full trial population"
-trial-selection,59,Comparison,"clopidogrel 75 mg vs aspirin 100 mg (2710 vs 2728, ITT)"
-trial-selection,60,Comparison,"clopidogrel vs aspirin (2752 vs 2754, ITT)"
-trial-selection,61,Comparison,"1-month DAPT followed by clopidogrel vs 12-month DAPT, as reported in the 1-year trial"
-trial-selection,62,Comparison,Clopidogrel vs aspirin from 30 days to 1 year
-trial-selection,63,Comparison,lixisenatide vs placebo
-trial-selection,64,Comparison,liraglutide vs placebo
-trial-selection,65,Comparison,semaglutide (0.5 and 1 mg pooled) vs placebo
-trial-selection,66,Comparison,exenatide once weekly vs placebo
-trial-selection,67,Comparison,albiglutide vs placebo
-trial-selection,68,Comparison,dulaglutide vs placebo
-trial-selection,69,Comparison,oral semaglutide vs placebo
-trial-selection,70,Comparison,"All four desvenlafaxine doses pooled (50, 100, 200, 400 mg; 318 randomised) vs placebo (90 randomised)"
-trial-selection,71,Comparison,CoQ10 + pregabalin vs placebo + pregabalin
-trial-selection,72,Comparison,Botulinum toxin A 100 units vs placebo
-trial-selection,73,Comparison,Pregabalin 600 mg/d (300 mg BID) vs placebo
-trial-selection,74,Comparison,Zonisamide vs placebo
-trial-selection,75,Comparison,"Botulinum toxin A (up to 300 units, two administrations) vs placebo"
-trial-selection,76,Comparison,M1-rTMS vs sham-rTMS only (DLPFC arm not used in Table 1 or Figure 9A)
-trial-selection,77,Comparison,ribociclib plus letrozole vs placebo plus letrozole
-trial-selection,78,Comparison,ribociclib plus fulvestrant vs placebo plus fulvestrant
-trial-selection,79,Comparison,ribociclib plus (tamoxifen or NSAI) plus goserelin vs placebo plus the same; whole trial for PFS
-trial-selection,80,Comparison,abemaciclib plus fulvestrant vs placebo plus fulvestrant
-trial-selection,81,Comparison,abemaciclib plus letrozole or anastrozole vs placebo plus letrozole or anastrozole
-trial-selection,82,Comparison,"Abemaciclib plus NSAI vs placebo plus NSAI, cohort A"
-trial-selection,83,Comparison,palbociclib plus letrozole vs placebo plus letrozole
-trial-selection,84,Comparison,nabiximols vs matching placebo (27 vs 24 randomised)
-trial-selection,85,Comparison,"CBD 400 mg and CBD 800 mg, each vs placebo (three groups at week 16)"
-trial-selection,86,Comparison,nabilone vs placebo (10 vs 8 randomised)
-trial-selection,87,Comparison,dronabinol vs placebo (79 vs 77)
-trial-selection,88,Comparison,dronabinol + lofexidine vs placebo (61 vs 61)
-trial-selection,89,Comparison,SA-MPMP + P-MPMP pooled (n=19) vs SMC (n=10)
-trial-selection,90,Comparison,RF group (30) vs control group (30)
-trial-selection,91,Comparison,Antibiotic (77) vs placebo (67)
-trial-selection,92,Comparison,PRT (50) vs open-label placebo + usual care pooled (101)
-trial-selection,93,Comparison,Intervention vs control (pain 128 vs 129; disability 122 vs 124)
-trial-selection,94,Comparison,Multidisciplinary care (50) vs usual care (49)
-trial-selection,95,Comparison,Functional restoration (48) vs outpatient training (50)
-trial-selection,96,Comparison,HFNC vs NIPPV (meta node labels); trial arms NIV (n=142) vs high-flow nasal cannula oxygen (n=171)
-trial-selection,97,Comparison,NIPPV vs Facemask; trial arms Control (n=26) vs NIV (n=27)
-trial-selection,98,Comparison,NIPPV vs Facemask; trial arms NIV (n=99) vs face mask (n=102)
-trial-selection,99,Comparison,HFNC vs Facemask; trial arms intervention HFNC (n=97) vs control NRM/usual nasal cannula (n=93)
-trial-selection,100,Comparison,HFNC vs Facemask; trial arms HFNC (n=95) vs standard bag-valve mask oxygenation (n=89)
-trial-selection,101,Comparison,NIPPV vs NIPPV+HFNC; trial arms intervention HFNC+NIV (n=25) vs reference NIV alone (n=24)
-trial-selection,102,Comparison,"HFNC vs Facemask; trial arms HF group (n=20) vs PEEP group, face mask with PEEP (n=18 analysed)"
+trial-selection,1,Comparison in the published label,ACLR + LET vs isolated ACLR
+trial-selection,2,Comparison in the published label,BTB ACLR + LET vs isolated BTB ACLR
+trial-selection,3,Comparison in the published label,ACLR + LET vs isolated ACLR (hamstring autograft)
+trial-selection,4,Comparison in the published label,ACLR + ALL reconstruction vs isolated ACLR
+trial-selection,5,Comparison in the published label,ACLR + ALL reconstruction vs isolated ACLR
+trial-selection,6,Comparison in the published label,Preoperative telerehabilitation (18) vs usual care (18); patient-education arm not used
+trial-selection,7,Comparison in the published label,Home-based prehabilitation vs standard care
+trial-selection,8,Comparison in the published label,Multiprofessional rehabilitation incl. preoperative home exercise (50) vs standard (57)
+trial-selection,9,Comparison in the published label,"Prehabilitation (66) vs rehabilitation (58), randomised denominators"
+trial-selection,10,Comparison in the published label,Trimodal prehabilitation (77) vs standard care (72)
+trial-selection,11,Comparison in the published label,Prehabilitation (38) vs rehabilitation (39)
+trial-selection,12,Comparison in the published label,Hip arthroscopy prehabilitation vs control
+trial-selection,13,Comparison in the published label,"intensified (R 15 mg/kg + levofloxacin, DDR) vs standard (R 10 mg/kg, SDR)"
+trial-selection,14,Comparison in the published label,R15 + R20 pooled (DDR) vs R10 (SDR)
+trial-selection,15,Comparison in the published label,"900 mg + 1,200 mg pooled (DDR, 15 and 20 mg/kg) vs 600 mg (SDR)"
+trial-selection,16,Comparison in the published label,"RIF35HZE (TDR) vs control + RIFQHZ pooled (SDR); DDR arms (RIF20QHZ, RIF20MHZ) used only in Supp Fig 4A"
+trial-selection,17,Comparison in the published label,"1,350 mg (30 mg/kg, TDR) vs 450 mg (10 mg/kg, SDR); 900 mg (20 mg/kg, DDR) only in Supp Fig 4"
+trial-selection,18,Comparison in the published label,15 + 20 mg/kg pooled (DDR) vs 10 mg/kg (SDR)
+trial-selection,19,Comparison in the published label,immunosuppression including corticosteroids plus supportive care vs supportive care alone (meta writes 'versus placebo')
+trial-selection,20,Comparison in the published label,methylprednisolone vs placebo (pooled; also reduced-dose vs placebo and full-dose vs placebo rows)
+trial-selection,21,Comparison in the published label,Nefecon 16 mg/day vs placebo
+trial-selection,22,Comparison in the published label,"sibeprenlimab IV 2, 4 and 8 mg/kg monthly, each vs placebo"
+trial-selection,23,Comparison in the published label,telitacicept 160 mg vs placebo and telitacicept 240 mg vs placebo (separate rows)
+trial-selection,24,Comparison in the published label,
+trial-selection,25,Comparison in the published label,ravulizumab vs placebo
+trial-selection,26,Comparison in the published label,dulaglutide 1.5 mg (n=279) + 0.75 mg (n=280) = 559 vs placebo (n=141)
+trial-selection,27,Comparison in the published label,dulaglutide 1.5 mg (n=142) + 0.75 mg (n=141) = 283 vs placebo (n=140)
+trial-selection,28,Comparison in the published label,"dulaglutide 1.5 mg (n=144) vs placebo (n=147), both on insulin glargine"
+trial-selection,29,Comparison in the published label,"exenatide QW + dapagliflozin (n=231) vs dapagliflozin + placebo (n=233); identified because totals are 231/233 in every plot and counts match registry group EG001 (e.g. cholelithiasis 2 in EG001 vs 1 in exenatide+placebo EG002, n=230)"
+trial-selection,30,Comparison in the published label,tirzepatide 1 mg (52) + 5 mg (55) + 10 mg (51) + 15 mg (53) + dulaglutide (54) = 265 vs placebo (51)
+trial-selection,31,Comparison in the published label,lixisenatide (n=223) vs placebo (n=223)
+trial-selection,32,Comparison in the published label,lixisenatide combined (one-step 161 + two-step 161 = 322) vs placebo combined (160)
+trial-selection,33,Comparison in the published label,"hypocaloric low-glycaemic-index diet vs control (usual diet), women before IVF"
+trial-selection,34,Comparison in the published label,sodium-restricted diet (n=8) vs normal sodium diet (n=10) during an IVF cycle
+trial-selection,35,Comparison in the published label,"sodium-restricted diet (36 analysed) vs normal sodium diet (33 analysed); 119 randomised, completers analysed"
+trial-selection,36,Comparison in the published label,blended preconception lifestyle programme (n=106) vs attention control (n=105)
+trial-selection,37,Comparison in the published label,weight reduction programme then IVF vs IVF only
+trial-selection,38,Comparison in the published label,12-week diet and exercise programme (n=21) vs IVF without intervention (n=20)
+trial-selection,39,Comparison in the published label,Jom Mama pre-conception intervention (n=145) vs standard care (n=160)
+trial-selection,40,Comparison in the published label,early SAVR (n = 78) vs conservative treatment (n = 79)
+trial-selection,41,Comparison in the published label,early surgical AVR (n = 73) vs conservative care (n = 72)
+trial-selection,42,Comparison in the published label,"Canagliflozin vs placebo (eTable 2; eTable 1 lists canagliflozin 100-300mg, CANVAS Program pooled, n=10142)"
+trial-selection,43,Comparison in the published label,Dapagliflozin vs placebo
+trial-selection,44,Comparison in the published label,"Empagliflozin (10mg or 25mg pooled, per eTable 1) vs placebo"
+trial-selection,45,Comparison in the published label,Dapagliflozin vs placebo
+trial-selection,46,Comparison in the published label,Dapagliflozin vs placebo
+trial-selection,47,Comparison in the published label,Empagliflozin vs placebo
+trial-selection,48,Comparison in the published label,Empagliflozin vs placebo
+trial-selection,49,Comparison in the published label,ibuprofen vs placebo (active vs expectant)
+trial-selection,50,Comparison in the published label,early ibuprofen vs expectant management
+trial-selection,51,Comparison in the published label,ibuprofen vs placebo
+trial-selection,52,Comparison in the published label,NSAID (ibuprofen or indomethacin) vs placebo
+trial-selection,53,Comparison in the published label,early routine treatment (indomethacin/ibuprofen/paracetamol) vs conservative treatment
+trial-selection,54,Comparison in the published label,early treatment (rectal ibuprofen or IV paracetamol) vs expectant management
+trial-selection,55,Comparison in the published label,oral ibuprofen vs nonintervention
+trial-selection,56,Comparison in the published label,"clopidogrel 75 mg vs aspirin 160 mg, whole randomized population (499 vs 502)"
+trial-selection,57,Comparison in the published label,clopidogrel vs aspirin after acute MI (94 vs 90)
+trial-selection,58,Comparison in the published label,"clopidogrel 75 mg vs aspirin 325 mg, CAPRIE patients with prior MI (4242 vs 4204)"
+trial-selection,59,Comparison in the published label,"clopidogrel 75 mg vs aspirin 100 mg (2710 vs 2728, ITT)"
+trial-selection,60,Comparison in the published label,"clopidogrel vs aspirin (2752 vs 2754, ITT)"
+trial-selection,61,Comparison in the published label,"clopidogrel monotherapy (after 1-month DAPT) vs aspirin monotherapy (after 12-month DAPT); 1445 vs 1437 = 2882 patients, fewer than the 3009 ITT of the 1-year report"
+trial-selection,62,Comparison in the published label,clopidogrel monotherapy vs aspirin monotherapy after 1 month (2765 vs 2760 = 5525)
+trial-selection,63,Comparison in the published label,lixisenatide vs placebo
+trial-selection,64,Comparison in the published label,liraglutide vs placebo
+trial-selection,65,Comparison in the published label,semaglutide (0.5 and 1 mg pooled) vs placebo
+trial-selection,66,Comparison in the published label,exenatide once weekly vs placebo
+trial-selection,67,Comparison in the published label,albiglutide vs placebo
+trial-selection,68,Comparison in the published label,dulaglutide vs placebo
+trial-selection,69,Comparison in the published label,oral semaglutide vs placebo
+trial-selection,70,Comparison in the published label,"All four desvenlafaxine doses pooled (50, 100, 200, 400 mg; 318 randomised) vs placebo (90 randomised)"
+trial-selection,71,Comparison in the published label,CoQ10 + pregabalin vs placebo + pregabalin
+trial-selection,72,Comparison in the published label,Botulinum toxin A 100 units vs placebo
+trial-selection,73,Comparison in the published label,Pregabalin 600 mg/d (300 mg BID) vs placebo
+trial-selection,74,Comparison in the published label,Zonisamide vs placebo
+trial-selection,75,Comparison in the published label,"Botulinum toxin A (up to 300 units, two administrations) vs placebo"
+trial-selection,76,Comparison in the published label,M1-rTMS vs sham-rTMS only (DLPFC arm not used in Table 1 or Figure 9A)
+trial-selection,77,Comparison in the published label,ribociclib plus letrozole vs placebo plus letrozole
+trial-selection,78,Comparison in the published label,ribociclib plus fulvestrant vs placebo plus fulvestrant
+trial-selection,79,Comparison in the published label,ribociclib plus (tamoxifen or NSAI) plus goserelin vs placebo plus the same; whole trial for PFS
+trial-selection,80,Comparison in the published label,abemaciclib plus fulvestrant vs placebo plus fulvestrant
+trial-selection,81,Comparison in the published label,abemaciclib plus letrozole or anastrozole vs placebo plus letrozole or anastrozole
+trial-selection,82,Comparison in the published label,cohort A: abemaciclib + NSAI vs placebo + NSAI; cohort B: abemaciclib + fulvestrant vs placebo + fulvestrant (both used)
+trial-selection,83,Comparison in the published label,palbociclib plus letrozole vs placebo plus letrozole
+trial-selection,84,Comparison in the published label,nabiximols vs matching placebo (27 vs 24 randomised)
+trial-selection,85,Comparison in the published label,CBD 400 mg vs placebo and CBD 800 mg vs placebo (placebo split 11/12 for continuous outcomes; arms combined 47 vs 23 for AEs/dropout)
+trial-selection,86,Comparison in the published label,nabilone vs placebo (10 vs 8 randomised)
+trial-selection,87,Comparison in the published label,dronabinol vs placebo (79 vs 77)
+trial-selection,88,Comparison in the published label,dronabinol + lofexidine vs placebo (61 vs 61)
+trial-selection,89,Comparison in the published label,SA-MPMP + P-MPMP pooled (n=19) vs SMC (n=10)
+trial-selection,90,Comparison in the published label,RF group (30) vs control group (30)
+trial-selection,91,Comparison in the published label,Antibiotic (77) vs placebo (67)
+trial-selection,92,Comparison in the published label,PRT (50) vs open-label placebo + usual care pooled (101)
+trial-selection,93,Comparison in the published label,Intervention vs control (pain 128 vs 129; disability 122 vs 124)
+trial-selection,94,Comparison in the published label,Multidisciplinary care (50) vs usual care (49)
+trial-selection,95,Comparison in the published label,Functional restoration (48) vs outpatient training (50)
+trial-selection,96,Comparison in the published label,HFNC vs NIPPV (meta node labels); trial arms NIV (n=142) vs high-flow nasal cannula oxygen (n=171)
+trial-selection,97,Comparison in the published label,NIPPV vs Facemask; trial arms Control (n=26) vs NIV (n=27)
+trial-selection,98,Comparison in the published label,NIPPV vs Facemask; trial arms NIV (n=99) vs face mask (n=102)
+trial-selection,99,Comparison in the published label,HFNC vs Facemask; trial arms intervention HFNC (n=97) vs control NRM/usual nasal cannula (n=93)
+trial-selection,100,Comparison in the published label,HFNC vs Facemask; trial arms HFNC (n=95) vs standard bag-valve mask oxygenation (n=89)
+trial-selection,101,Comparison in the published label,NIPPV vs NIPPV+HFNC; trial arms intervention HFNC+NIV (n=25) vs reference NIV alone (n=24)
+trial-selection,102,Comparison in the published label,"HFNC vs Facemask; trial arms HF group (n=20) vs PEEP group, face mask with PEEP (n=18 analysed)"
 trial-selection,1,Time point,
 trial-selection,2,Time point,
 trial-selection,3,Time point,

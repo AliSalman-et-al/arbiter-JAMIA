@@ -3,13 +3,15 @@ read_revision_table <- function(name) {
 }
 
 trial_selection_display <- function() {
-  x <- read_display('trial-selection')
+  x <- readr::read_csv('output/tables/trial-selection.csv',col_types=readr::cols(.default='c'),
+    trim_ws=FALSE,na='')
   paste_fields <- function(...) apply(cbind(...),1,function(r) paste(r[!is.na(r) & nzchar(r)],collapse=' | '))
   x |> transmute(
     Trial=paste_fields(Trial,`Trial ID`,NCT),
     Review=paste_fields(`Review ID`,Review,`Review field`,`Review DOI`),
     Selection=paste_fields(paste('Position',`Position in review RoB table`),`How selected`),
-    `Assessed result`=paste_fields(Outcome,Comparison,`Time point`,`Numerical result as printed`),
+    `Assessed result`=paste_fields(Outcome,`Time point`,`Numerical result as printed`),
+    `Comparison in the published label`=coalesce(`Comparison in the published label`,''),
     `Source and move`=paste_fields(`Source of assessed result`,
       paste('Moved from trial primary:',`Assessed result moved from trial primary to rated result`)),
     `Match to published label`=paste_fields(`Same result as published label`,

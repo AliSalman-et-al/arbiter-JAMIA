@@ -1,7 +1,11 @@
 load_trial_selection <- function(inputs) {
   workbook <- 'data-curated/trial-selection.xlsx'
-  x <- readxl::read_xlsx(workbook,sheet='Trials (102)',col_types='text')
+  x <- readxl::read_xlsx(workbook,sheet='Trials (102)',col_types='text',trim_ws=FALSE)
   exclusions <- readxl::read_xlsx(workbook,sheet='Not in the 102',col_types='text')
+  # The benchmark README records this selection-stage drop separately from the workbook.
+  exclusions <- add_row(exclusions,Review='ajsm-acl-leap',Trial='Heard 2023',
+    Reason='Same RCT as Getgood 2020 (STABILITY adverse-event report); dropped',
+    .after=match('Gibbs 2023',exclusions$Trial))
   stopifnot(nrow(readxl::read_xlsx(workbook,sheet='Notes',col_names='note'))==5L,
     nrow(x)==102L,!anyDuplicated(x[['Trial ID']]),setequal(x[['Trial ID']],inputs$trials$slug),
     setequal(x[['Trial ID']],inputs$targets$slug))
@@ -18,7 +22,8 @@ load_trial_selection <- function(inputs) {
   result <- x |>
     transmute(`Review ID`=t$meta_id,Review,Trial,`Trial ID`,NCT,`Review field`,`Review DOI`,
       `Position in review RoB table`=`Position in the review's risk-of-bias table`,`How selected`,
-      Outcome=`Assessed result`,Comparison=t$label_contrast,`Time point`=`Assessed time point`,
+      Outcome=`Assessed result`,`Comparison in the published label`=`Label comparison`,
+      `Time point`=`Assessed time point`,
       `Numerical result as printed`=`Assessed result as printed`,
       `Source of assessed result`=if_else(t$assess=='meta outcome','Review outcome','Trial primary'),
       `Same result as published label`=sub(' [(].*','',t$assess_vs_label),
@@ -37,21 +42,6 @@ load_trial_selection <- function(inputs) {
   fix(jama,'Review',sub('^:', 'JAMA:',result$Review[jama]))
   fix(jama,'Review field','General medicine')
   fix(jama,'Review DOI','10.1001/jama.2025.20834')
-  # Use the trial groups in the structured outcome and numerical anchor when
-  # the workbook's label-comparison field describes a different review contrast.
-  assessed_comparisons <- c(
-    'an-2021'='Preoperative telerehabilitation, patient education, and usual care (time-by-group test)',
-    'aarnoutse-2017'='Rifampin 600 mg, 900 mg, and 1,200 mg, reported separately',
-    'boeree-2017'='Control and four experimental regimens, reported separately',
-    'dian-2018'='Rifampin 450 mg, 900 mg, and 1,350 mg, reported separately',
-    'testing'='Methylprednisolone vs placebo, all visits',
-    'barratt-2024'='Cemdisiran vs placebo',
-    'caprie'='Clopidogrel 75 mg vs aspirin 325 mg, full trial population',
-    'stopdapt-2'='1-month DAPT followed by clopidogrel vs 12-month DAPT, as reported in the 1-year trial',
-    'stopdapt-3'='Clopidogrel vs aspirin from 30 days to 1 year',
-    'monarch-plus'='Abemaciclib plus NSAI vs placebo plus NSAI, cohort A',
-    'freeman-2020'='CBD 400 mg and CBD 800 mg, each vs placebo (three groups at week 16)')
-  for(slug in names(assessed_comparisons)) fix(t$slug==slug,'Comparison',assessed_comparisons[[slug]])
   aligned <- t$slug[startsWith(t$assess_vs_label,'same')]
   stopifnot(length(aligned)==76L)
   list(trials=result,exclusions=exclusions,corrections=bind_rows(corrections),aligned=aligned)

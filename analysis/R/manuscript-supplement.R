@@ -147,7 +147,7 @@ supplement_note <- function(e) {
     'category-disagreements'='Rows give human-reference ratings; columns give model predictions, including missing predictions. Counts sum to 510 per review/arm pair. Disagreements are not verified errors.',
     'signalling-eligibility'='Counts are answer components, not trials. Eligibility requires matching trial, domain, question and component. Exclusion reasons are mutually exclusive within each source comparison; paired contrasts use the intersection.',
     'paired-question'=paste('Differences are ARBITER minus Direct prompting percentage points among components evaluable in both arms. Not evaluable indicates no paired components. Five-level coding keeps all answers separate; collapsed coding merges yes/probably yes and no/probably no, retaining no information.',CI_NOTE),
-    'trial-selection'='Moved indicates whether the workbook identifies the assessed result as the review outcome. The numerical result retains the source wording and notation.',
+    'trial-selection'='Moved indicates whether the workbook identifies the assessed result as the review outcome. The numerical result retains the source wording and notation. The published-label comparison is transcribed from the workbook. A blank indicates that the workbook has no comparison recorded.',
     'binary-classification'=paste('Missing model ratings count as incorrect. Differences are percentage points.',CI_NOTE),
     'severity-stratified-agreement'=paste('Net cells gained is the number of exact ARBITER matches minus exact Direct prompting matches.',CI_NOTE),
     'disagreement-direction'='Severity is ordered Low, Some concerns, High. Missing ratings are counted separately.',
@@ -175,7 +175,7 @@ build_supplement <- function(inputs) {
       next
     }
     doc <- officer::body_add_break(doc) |> manuscript_par(paste0('eTable ',e$number,'. ',e$title),style='heading 2')
-    rows <- if(e$source=='trial-selection') Inf else if(e$source %in% c('benchmark-set','tripod-map')) 9L else if(e$source=='category-disagreements' || ncol(e$data)>6L) 12L else 18L
+    rows <- if(e$source %in% c('trial-selection','trial-exclusions')) Inf else if(e$source %in% c('benchmark-set','tripod-map')) 9L else if(e$source=='category-disagreements' || ncol(e$data)>6L) 12L else 18L
     doc <- add_paginated_table(doc,e$data,e$title,supplement_note(e),rows)
   }
   doc <- officer::body_add_break(doc) |> manuscript_par('Prompt templates',style='heading 2')

@@ -158,3 +158,26 @@ retired <- c('agreement-unweighted','answer-changes','derived-overall-validation
   'independent-binary-differences','revised-ratings',
   'rules-only-primary','signalling-paired-estimates','signalling-disagreement-types')
 check(!any(file.exists(paste0('output/tables/',retired,'.csv'))),'retired analytical exports are absent')
+
+comparison_column <- 'Comparison in the published label'
+selection_workbook <- 'data-curated/trial-selection.xlsx'
+source_trials <- readxl::read_xlsx(selection_workbook,sheet='Trials (102)',
+  col_types='text',trim_ws=FALSE)
+read_selection_csv <- function(name) readr::read_csv(paste0('output/tables/',name,'.csv'),
+  col_types=readr::cols(.default='c'),trim_ws=FALSE,na='')
+selected <- read_selection_csv('trial-selection')
+etable14 <- read_selection_csv('display-supplement-trial-selection-and-assessed-results')
+check(identical(selected[['Trial ID']],source_trials[['Trial ID']]) &&
+  identical(selected[[comparison_column]],source_trials[['Label comparison']]) &&
+  identical(etable14[[comparison_column]],source_trials[['Label comparison']]),
+  'eTable 14 preserves published-label comparisons verbatim')
+outside <- read_selection_csv('trial-exclusions')
+etable15 <- read_selection_csv('display-supplement-trials-outside-the-analysis-set-and-replacements')
+source_outside <- readxl::read_xlsx(selection_workbook,sheet='Not in the 102',col_types='text')
+counts <- vapply(c('replaced by','no replacement','skipped as a replacement','Same RCT','unsupported design'),
+  function(pattern) sum(grepl(pattern,outside$Reason,fixed=TRUE)),integer(1))
+check(identical(lapply(outside,identity),lapply(etable15,identity)) &&
+  identical(lapply(outside[outside$Trial!='Heard 2023',],identity),lapply(source_outside,identity)) &&
+  sum(outside$Trial=='Heard 2023' & grepl('Same RCT as Getgood 2020',outside$Reason,fixed=TRUE))==1L &&
+  identical(unname(counts),c(7L,4L,3L,2L,3L)) && nrow(selected)+sum(counts)==121L,
+  'eTable 15 accounts for 121 considered entries, 105 obtained reports and 102 analyzed trials')
