@@ -600,31 +600,39 @@ def write_notes(data,rows,out):
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--data-root',type=Path,default=ROOT);p.add_argument('--logs-root',type=Path,required=True);p.add_argument('--arbiter-root',type=Path,required=True);args=p.parse_args()
-    from relabel_report import main as relabel_report
-    relabel_report()
+    p=argparse.ArgumentParser()
+    p.add_argument('--data-root',type=Path,default=ROOT)
+    p.add_argument('--logs-root',type=Path,required=True)
+    p.add_argument('--arbiter-root',type=Path,required=True)
+    p.add_argument('--figure2-only',action='store_true')
+    args=p.parse_args()
+    if not args.figure2_only:
+        from relabel_report import main as relabel_report
+        relabel_report()
     data=load(args.data_root,args.arbiter_root);rows=trace_data(data,args.data_root,args.logs_root)
     from figure2 import draw_trace, tool_audit
     data['tool_audit']=tool_audit(args.logs_root)
     out=ROOT/'analysis/output/manuscript';(out/'qa').mkdir(parents=True,exist_ok=True)
     from geometry import check
-    workflow=draw_workflow(data)
-    workflow_geometry=check(workflow)
-    assert workflow.height/4<=132
-    assert workflow_geometry['passed'],json.dumps(workflow_geometry,indent=2)
-    scene=draw_trace(data,rows);geometry=check(scene)
+    scene=draw_trace(data,rows,args.arbiter_root);geometry=check(scene)
     if not geometry['passed']:
         raise AssertionError(json.dumps(geometry,indent=2))
     qa=json.loads((HERE/'qa.json').read_text())
     qa.pop('Figure2-without-unassisted',None)
-    qa['Figure1']=export_scene(workflow,out,'Figure1',workflow_geometry)
+    if not args.figure2_only:
+        workflow=draw_workflow(data)
+        workflow_geometry=check(workflow)
+        assert workflow.height/4<=132
+        assert workflow_geometry['passed'],json.dumps(workflow_geometry,indent=2)
+        qa['Figure1']=export_scene(workflow,out,'Figure1',workflow_geometry)
+        qa['Figure1']['raster_report_thumbnail']=workflow.report_image['min_text_pt']
     qa['Figure2']=export_scene(scene,out,'Figure2',geometry)
     qa['Figure2']['bundle_facts']=data['bundle_facts']
     qa['Figure2']['reader_jargon_guard']=True
     qa['Figure2']['all_quotes_answers_labels_asserted']=True
-    qa['Figure1']['raster_report_thumbnail']=workflow.report_image['min_text_pt']
     qa['Figure2']['text_provenance_asserted']=True
-    write_notes(data,rows,out)
+    if not args.figure2_only:
+        write_notes(data,rows,out)
     (HERE/'qa.json').write_text(json.dumps(qa,indent=2)+'\n')
     print(json.dumps(qa['Figure2'],indent=2))
 if __name__=='__main__':main()

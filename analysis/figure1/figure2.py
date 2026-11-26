@@ -1,6 +1,5 @@
 """Reader-first AVATAR storyboard; archived evidence remains build-asserted."""
 import csv,hashlib,json,re
-from pathlib import Path
 from collections import Counter
 from build import (Scene,HERE,SLUG,INK,LLM,LAVENDER,MINT,HILITE,CONTEXT,GREY,DISPLAY,excerpt,lines_for,row,norm,draw_actor_icon,draw_source_icon)
 
@@ -34,7 +33,7 @@ def tool_audit(root):
 
 
 
-def draw_trace(data,rows):
+def draw_trace(data,rows,source_root):
     s=Scene();s.height=920
     provenance=[]
     def record(area,shown,source,value,kind='verbatim excerpt'):
@@ -55,7 +54,7 @@ def draw_trace(data,rows):
         'measurement.low':'Low',
         'selection.some_concerns':'Some concerns',
         'overall.any_concerns':'Any domain with Some concerns → overall Some concerns (no domain High)'}
-    guidance=Path('C:/Users/Ali-Salman/Documents/Code/rob2-kit/src/rob2_kit/skills/rob2-assess/references')
+    guidance=source_root/'src/arbiter/skills/arbiter-assess/references'
     for domain in ('randomization','deviations','missing','measurement','selection'):
         official=(guidance/(domain+'.md')).read_text(encoding='utf8')
         assert '## Algorithm' in official and '**Low:**' in official
@@ -188,8 +187,8 @@ def draw_trace(data,rows):
     text(505,166,'checks quotes + rules, no AI',color=GREY)
     text(371,166,'interprets evidence',color=GREY)
     size=10.6
-    names=['Randomisation process','Deviations from intended interventions','Missing outcome data','Outcome measurement','Selection of the reported result']
-    questions=['Did baseline differences suggest a problem with randomisation?','Did the trial itself cause departures from the intended treatment?','Were outcome data available for nearly all participants?','Did assessors know the treatment? Could that affect how deaths were recorded?','Was the analysis plan fixed before the results were known?']
+    names=['Randomization process','Deviations from intended interventions','Missing outcome data','Outcome measurement','Selection of the reported result']
+    questions=['Did baseline differences suggest a problem with randomization?','Did the trial itself cause departures from the intended treatment?','Were outcome data available for nearly all participants?','Did assessors know the treatment? Could that affect how deaths were recorded?','Was the analysis plan fixed before the results were known?']
     nums=['1.3','2.3','3.1','4.3, 4.4','5.1']
     reason_parts=[
         ['The age difference is 1 year in medians. This is compatible with chance'],
