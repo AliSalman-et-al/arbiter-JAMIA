@@ -1,0 +1,108 @@
+{
+ "slug": "getgoal-duo1-2013",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for GI adverse events; GetGoal-Duo1 contributes to cholecystitis, GI ischemia, GI hemorrhage; lixisenatide vs placebo (both on insulin glargine) defined as Registry serious (placebo / lixisenatide): Cholecystitis acute 1/223, 0/223; Colitis ischaemic 1/223, 0/223; Upper gastrointestinal haemorrhage 1/223, 0/223. Paper: 'One participant in the placebo group had a TEAE of pancreatitis compared with none in the lixisenatide group.' in getgoal-duo1-2013.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for GI adverse events; GetGoal-Duo1 contributes to cholecystitis, GI ischemia, GI hemorrhage; lixisenatide vs placebo (both on insulin glargine) defined as Registry serious (placebo / lixisenatide): Cholecystitis acute 1/223, 0/223; Colitis ischaemic 1/223, 0/223; Upper gastrointestinal haemorrhage 1/223, 0/223. Paper: 'One participant in the placebo group had a TEAE of pancreatitis compared with none in the lixisenatide group.' in getgoal-duo1-2013."
+   ],
+   "exit": 0,
+   "seconds": 59.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 117850,
+    "cache_read_input_tokens": 1158829,
+    "output_tokens": 4736,
+    "output_tokens_details": {
+     "thinking_tokens": 688
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 117850,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 229,
+      "cache_read_input_tokens": 154450,
+      "cache_creation_input_tokens": 521,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 521
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6346869,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 255.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 340143,
+    "cache_read_input_tokens": 3123651,
+    "output_tokens": 13144,
+    "output_tokens_details": {
+     "thinking_tokens": 2844
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 340143,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 744,
+      "cache_read_input_tokens": 106565,
+      "cache_creation_input_tokens": 2725,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2725
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.7333755000000006,
+   "is_error": false,
+   "num_turns": 35
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "26247287f5ddd2159526c897cf0c24136a0527b27fbf0a538bd\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"getgoal-duo1-2013\", \"windows\": [{\"end_line\": 115, \"page\": 1, \"source_id\": \"source_801952211364410214783e78a188cf8415acf8733a5ec7c86adac3ba11292cfb\", \"start_line\": 1}]}, \"source_id\": \"source_801952211364410214783e78a188cf8415acf8733a5ec7c86adac3ba11292cfb\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"getgoal-duo1-2013\"}, {\"end_line\": 115, \"handle\": \"eh_deccf2aef7dd0d97\", \"identity\": \"sha256:deccf2aef7dd0d97cd07180f300c2d43fe80bf14070db330da82b0755638a70d\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"getgoal-duo1-2013\", \"windows\": [{\"end_line\": 115, \"page\": 1, \"source_id\": \"source_801952211364410214783e78a188cf8415acf8733a5ec7c86adac3ba11292cfb\", \"start_line\": 112}]}, \"source_id\": \"source_801952211364410214783e78a188cf8415acf8733a5ec7c86adac3ba11292cfb\", \"start_line\": 112, \"text_status\": \"omitted\", \"trial_id\": \"getgoal-duo1-2013\"}, {\"end_line\": 71, \"handle\": \"eh_e460a606f942496b\", \"identity\": \"sha256:e460a606f942496b8be43d29f0654374d9604a4b50f8176a07ef4d46cfa01c77\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"getgoal-duo1-2013\", \"windows\": [{\"end_line\": 71, \"page\": 4, \"source_id\": \"source_8516bc531b0ae45c8d75a3efded72c98547305d06c7c114730983ceb6e412be7\", \"start_line\": 27}]}, \"source_id\": \"source_8516bc531b0ae45c8d75a3efded72c98547305d06c7c114730983ceb6e412be7\", \"start_line\": 27, \"text_status\": \"omitted\", \"trial_id\": \"getgoal-duo1-2013\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"getgoal-duo1-2013\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"getgoal-duo1-2013\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 13.871584087610245, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"getgoal-duo1-2013\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "e150bc7ec1ecb896d1ab694e1307fb1d4dd45236da1223ff7a0b0785759507cc.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "atwine-2020",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Major TEAEs (Grade 3 or 4), DAIDS v2.0 grading, by MedDRA preferred term (Table 5) defined as Table 5 per-term counts; summed per arm (my arithmetic, not printed): R10EFV600 (N = 33) 23, R20EFV600 (N = 32) 14, R20EFV800 (N = 33) 16. Text: '18 (18.4%) (6 per treatment arm) developed at least one SAE, 15 of them (5 per treatment arm) during the first 8 weeks. Six patients (two per treatment arm) had Grade 3 elevation in transaminases'; 'Three patients died (one per arm)'. in atwine-2020.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Major TEAEs (Grade 3 or 4), DAIDS v2.0 grading, by MedDRA preferred term (Table 5) defined as Table 5 per-term counts; summed per arm (my arithmetic, not printed): R10EFV600 (N = 33) 23, R20EFV600 (N = 32) 14, R20EFV800 (N = 33) 16. Text: '18 (18.4%) (6 per treatment arm) developed at least one SAE, 15 of them (5 per treatment arm) during the first 8 weeks. Six patients (two per treatment arm) had Grade 3 elevation in transaminases'; 'Three patients died (one per arm)'. in atwine-2020."
+   ],
+   "exit": 0,
+   "seconds": 51.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 110998,
+    "cache_read_input_tokens": 1123631,
+    "output_tokens": 5263,
+    "output_tokens_details": {
+     "thinking_tokens": 1206
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 110998,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 219,
+      "cache_read_input_tokens": 147380,
+      "cache_creation_input_tokens": 739,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 739
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6090291,
+   "is_error": false,
+   "num_turns": 13
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 211.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 60,
+    "cache_creation_input_tokens": 273658,
+    "cache_read_input_tokens": 3188637,
+    "output_tokens": 12175,
+    "output_tokens_details": {
+     "thinking_tokens": 2282
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 273658,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 598,
+      "cache_read_input_tokens": 160694,
+      "cache_creation_input_tokens": 3189,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3189
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.3840478,
+   "is_error": false,
+   "num_turns": 32
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "\"eh_9ca60df2056d8c87\", \"identity\": \"sha256:9ca60df2056d8c87066e8a44eafd7469f304aa3035544446dc423532f990bd80\", \"kind\": \"narrative\", \"page\": 8, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"atwine-2020\", \"windows\": [{\"end_line\": 175, \"page\": 8, \"source_id\": \"source_771d7fe3ef133bdf5829b70f2aeb4ca85046a612f59e143ee503c79078eccb26\", \"start_line\": 1}]}, \"source_id\": \"source_771d7fe3ef133bdf5829b70f2aeb4ca85046a612f59e143ee503c79078eccb26\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"atwine-2020\"}, {\"end_line\": 79, \"handle\": \"eh_c6df4deb9386e2f9\", \"identity\": \"sha256:c6df4deb9386e2f964a21f6cfb4939743a00ef89a010347c1aab3f4cef9a8d7b\", \"kind\": \"narrative\", \"page\": 9, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"atwine-2020\", \"windows\": [{\"end_line\": 79, \"page\": 9, \"source_id\": \"source_771d7fe3ef133bdf5829b70f2aeb4ca85046a612f59e143ee503c79078eccb26\", \"start_line\": 1}]}, \"source_id\": \"source_771d7fe3ef133bdf5829b70f2aeb4ca85046a612f59e143ee503c79078eccb26\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"atwine-2020\"}, {\"end_line\": 91, \"handle\": \"eh_cf957d967e8078cc\", \"identity\": \"sha256:cf957d967e8078ccdbafe2a676fbeb899425be1d8065f19e50aead54143172f6\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"atwine-2020\", \"windows\": [{\"end_line\": 91, \"page\": 3, \"source_id\": \"source_771d7fe3ef133bdf5829b70f2aeb4ca85046a612f59e143ee503c79078eccb26\", \"start_line\": 1}]}, \"source_id\": \"source_771d7fe3ef133bdf5829b70f2aeb4ca85046a612f59e143ee503c79078eccb26\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"atwine-2020\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"atwine-2020\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"atwine-2020\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"atwine-2020\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 13.957667164504528, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"atwine-2020\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "d1a0f2f00c26c8f9b847fbba404357c35fba91da409ce8fcfd5b1eb6c2614cb9.rob2.zip"
+ ]
+}

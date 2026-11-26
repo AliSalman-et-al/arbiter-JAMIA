@@ -1,0 +1,108 @@
+{
+ "slug": "stop-igan",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Table 2 'Secondary End Points on the Basis of the Analysis of Available Cases at the End of the Trial Phase': 'Absolute eGFR change at 36 mo \u2014 ml/min/1.73 m2' defined as Supportive care: 71 patients, \u22124.7\u00b112.3; supportive care plus immunosuppression: 72 patients, \u22124.2\u00b114.1; odds ratio Not determined; P 0.32 in stop-igan.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Table 2 'Secondary End Points on the Basis of the Analysis of Available Cases at the End of the Trial Phase': 'Absolute eGFR change at 36 mo \u2014 ml/min/1.73 m2' defined as Supportive care: 71 patients, \u22124.7\u00b112.3; supportive care plus immunosuppression: 72 patients, \u22124.2\u00b114.1; odds ratio Not determined; P 0.32 in stop-igan."
+   ],
+   "exit": 0,
+   "seconds": 56.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 111685,
+    "cache_read_input_tokens": 1296878,
+    "output_tokens": 4466,
+    "output_tokens_details": {
+     "thinking_tokens": 546
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 111685,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 259,
+      "cache_read_input_tokens": 153504,
+      "cache_creation_input_tokens": 507,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 507
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6211358,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 276.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 327243,
+    "cache_read_input_tokens": 2998834,
+    "output_tokens": 17289,
+    "output_tokens_details": {
+     "thinking_tokens": 4328
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 327243,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 640,
+      "cache_read_input_tokens": 105767,
+      "cache_creation_input_tokens": 4872,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4872
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.6730661999999996,
+   "is_error": false,
+   "num_turns": 44
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": ", \"handle\": \"eh_bd6333d1a199c071\", \"identity\": \"sha256:bd6333d1a199c071ab405cfc7bfdbcb2d47a9a4d96f69ac9e970b63ccb645f65\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"stop-igan\", \"windows\": [{\"end_line\": 107, \"page\": 3, \"source_id\": \"source_71269d85e17f954f11bbcc8c5f52b1965fe5975458822e1d128909b495fbc578\", \"start_line\": 1}]}, \"source_id\": \"source_71269d85e17f954f11bbcc8c5f52b1965fe5975458822e1d128909b495fbc578\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"stop-igan\"}, {\"end_line\": 107, \"handle\": \"eh_d52a08e9a23f63f7\", \"identity\": \"sha256:d52a08e9a23f63f737ce1600a5efec148b7aad78d2449d12f9426fd015ea7718\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"stop-igan\", \"windows\": [{\"end_line\": 107, \"page\": 2, \"source_id\": \"source_71269d85e17f954f11bbcc8c5f52b1965fe5975458822e1d128909b495fbc578\", \"start_line\": 1}]}, \"source_id\": \"source_71269d85e17f954f11bbcc8c5f52b1965fe5975458822e1d128909b495fbc578\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"stop-igan\"}, {\"end_line\": 150, \"handle\": \"eh_ec1414860ba40da4\", \"identity\": \"sha256:ec1414860ba40da4bd749f1a748f6677b1488015030136c081a29b25e62773d4\", \"kind\": \"narrative\", \"page\": 8, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"stop-igan\", \"windows\": [{\"end_line\": 150, \"page\": 8, \"source_id\": \"source_71269d85e17f954f11bbcc8c5f52b1965fe5975458822e1d128909b495fbc578\", \"start_line\": 1}]}, \"source_id\": \"source_71269d85e17f954f11bbcc8c5f52b1965fe5975458822e1d128909b495fbc578\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"stop-igan\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"stop-igan\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"stop-igan\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 14.419169165194035, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"stop-igan\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "117af403931229a965a7bd185cd1d525d69d057453f2874b569c1ff4ecdc0c41.rob2.zip"
+ ]
+}

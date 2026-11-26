@@ -1,0 +1,108 @@
+{
+ "slug": "gillis-2014",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Functional walking capacity (6-minute walk test) 8 weeks after surgery, change from baseline defined as The difference between baseline and 8-week 6-min walking test was significantly higher in the prehabilitation compared with the rehabilitation group (+23.7 m [SD, 54.8] vs. -21.8 m [SD, 80.7]; mean difference 45.4 m [95% CI, 13.9 to 77.0]) in gillis-2014.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Functional walking capacity (6-minute walk test) 8 weeks after surgery, change from baseline defined as The difference between baseline and 8-week 6-min walking test was significantly higher in the prehabilitation compared with the rehabilitation group (+23.7 m [SD, 54.8] vs. -21.8 m [SD, 80.7]; mean difference 45.4 m [95% CI, 13.9 to 77.0]) in gillis-2014."
+   ],
+   "exit": 0,
+   "seconds": 45.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 114155,
+    "cache_read_input_tokens": 1276939,
+    "output_tokens": 4776,
+    "output_tokens_details": {
+     "thinking_tokens": 781
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 114155,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 172,
+      "cache_read_input_tokens": 150738,
+      "cache_creation_input_tokens": 538,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 538
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6321219000000001,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 267.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 60,
+    "cache_creation_input_tokens": 321871,
+    "cache_read_input_tokens": 2893798,
+    "output_tokens": 18426,
+    "output_tokens_details": {
+     "thinking_tokens": 3885
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 321871,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 573,
+      "cache_read_input_tokens": 107086,
+      "cache_creation_input_tokens": 2922,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2922
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.6305137000000003,
+   "is_error": false,
+   "num_turns": 37
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "eh_bed9d9fa5d988e76\", \"identity\": \"sha256:bed9d9fa5d988e76e376f104e345e1fb499696065145d42e0c5fa486eebaca38\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"gillis-2014\", \"windows\": [{\"end_line\": 71, \"page\": 1, \"source_id\": \"source_7b8fab5ddfa3853b278b46517ffea4f866b7ad9c5c55dc7915e1604f00ebabd3\", \"start_line\": 1}]}, \"source_id\": \"source_7b8fab5ddfa3853b278b46517ffea4f866b7ad9c5c55dc7915e1604f00ebabd3\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"gillis-2014\"}, {\"end_line\": 101, \"handle\": \"eh_d866cc6517a221b8\", \"identity\": \"sha256:d866cc6517a221b8fd870fa2a193f16cb4a52389230dc6506f9fd5b5df7cd0be\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"gillis-2014\", \"windows\": [{\"end_line\": 101, \"page\": 6, \"source_id\": \"source_7b8fab5ddfa3853b278b46517ffea4f866b7ad9c5c55dc7915e1604f00ebabd3\", \"start_line\": 1}]}, \"source_id\": \"source_7b8fab5ddfa3853b278b46517ffea4f866b7ad9c5c55dc7915e1604f00ebabd3\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"gillis-2014\"}, {\"end_line\": 52, \"handle\": \"eh_ff0966bb13e99fef\", \"identity\": \"sha256:ff0966bb13e99fef6a989e4457960142d075311bbb9f1bc12d7285e95214982e\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"gillis-2014\", \"windows\": [{\"end_line\": 52, \"page\": 4, \"source_id\": \"source_7b8fab5ddfa3853b278b46517ffea4f866b7ad9c5c55dc7915e1604f00ebabd3\", \"start_line\": 1}]}, \"source_id\": \"source_7b8fab5ddfa3853b278b46517ffea4f866b7ad9c5c55dc7915e1604f00ebabd3\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"gillis-2014\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"gillis-2014\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"gillis-2014\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 14.24062391743064, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"gillis-2014\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "cc73ad50f39e0e1c5f74b4abef007fd513a7e86bbd6fdba2f180fb011e30f436.rob2.zip"
+ ]
+}

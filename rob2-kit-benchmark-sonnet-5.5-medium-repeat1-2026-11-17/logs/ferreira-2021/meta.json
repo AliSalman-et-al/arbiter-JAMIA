@@ -1,0 +1,108 @@
+{
+ "slug": "ferreira-2021",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Functional capacity measured by the 6-minute walk test (baseline, before operation, 4 and 8 weeks after operation) defined as There was no difference in FC at any point during the perioperative period between the 2 multimodal programs. By 8 weeks after operation, both groups returned to baseline FC, and a similar proportion of patients (>75%) in both groups had recovered to their baseline in ferreira-2021.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Functional capacity measured by the 6-minute walk test (baseline, before operation, 4 and 8 weeks after operation) defined as There was no difference in FC at any point during the perioperative period between the 2 multimodal programs. By 8 weeks after operation, both groups returned to baseline FC, and a similar proportion of patients (>75%) in both groups had recovered to their baseline in ferreira-2021."
+   ],
+   "exit": 0,
+   "seconds": 38.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 106967,
+    "cache_read_input_tokens": 980479,
+    "output_tokens": 3974,
+    "output_tokens_details": {
+     "thinking_tokens": 455
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 106967,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 261,
+      "cache_read_input_tokens": 143565,
+      "cache_creation_input_tokens": 523,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 523
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5656958999999998,
+   "is_error": false,
+   "num_turns": 13
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 202.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 54,
+    "cache_creation_input_tokens": 275451,
+    "cache_read_input_tokens": 2902739,
+    "output_tokens": 13374,
+    "output_tokens_details": {
+     "thinking_tokens": 3232
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 275451,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 873,
+      "cache_read_input_tokens": 156968,
+      "cache_creation_input_tokens": 6656,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6656
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.3003963,
+   "is_error": false,
+   "num_turns": 32
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "c\", \"identity\": \"sha256:c66b2e23b761e49c8cfd8730ecfc96b5def725d0295cf4fc1f5761a16a1d9def\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"ferreira-2021\", \"windows\": [{\"end_line\": 80, \"page\": 3, \"source_id\": \"source_9f73656e2f785e071cd7812e66da96db0dc9eee8d46cf34f2d985e5a320ff9ab\", \"start_line\": 1}]}, \"source_id\": \"source_9f73656e2f785e071cd7812e66da96db0dc9eee8d46cf34f2d985e5a320ff9ab\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"ferreira-2021\"}, {\"end_line\": 178, \"handle\": \"eh_e2eec89788587df0\", \"identity\": \"sha256:e2eec89788587df083ebdfa6a636124bc8be794e1256be63180e6fc58f71ca31\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"ferreira-2021\", \"windows\": [{\"end_line\": 178, \"page\": 7, \"source_id\": \"source_9f73656e2f785e071cd7812e66da96db0dc9eee8d46cf34f2d985e5a320ff9ab\", \"start_line\": 1}]}, \"source_id\": \"source_9f73656e2f785e071cd7812e66da96db0dc9eee8d46cf34f2d985e5a320ff9ab\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"ferreira-2021\"}, {\"end_line\": 146, \"handle\": \"eh_fffbb930f48bf166\", \"identity\": \"sha256:fffbb930f48bf166f69378dfd9b69e5bd906fd0ec262a7c1c96619572eb74964\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"ferreira-2021\", \"windows\": [{\"end_line\": 146, \"page\": 5, \"source_id\": \"source_9f73656e2f785e071cd7812e66da96db0dc9eee8d46cf34f2d985e5a320ff9ab\", \"start_line\": 1}]}, \"source_id\": \"source_9f73656e2f785e071cd7812e66da96db0dc9eee8d46cf34f2d985e5a320ff9ab\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"ferreira-2021\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"ferreira-2021\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"ferreira-2021\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"ferreira-2021\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 18.607083708047867, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"ferreira-2021\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "78f708afc4b3c671d43852d0389ea47ee79a04e1092b7305acf2652ddd6098f4.rob2.zip"
+ ]
+}

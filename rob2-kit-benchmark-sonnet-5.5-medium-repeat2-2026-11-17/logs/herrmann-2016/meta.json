@@ -1,0 +1,108 @@
+{
+ "slug": "herrmann-2016",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Cannabis withdrawal (mood, sleep, food intake, bodyweight) and a laboratory measure of relapse (cannabis self-administration after 3 days abstinence), two primary outcome measures defined as Both medication conditions decreased withdrawal-related disruptions in sleep, but only zolpidem in combination with nabilone decreased withdrawal-related disruptions in mood and food intake relative to placebo. Zolpidem in combination with nabilone, but not zolpidem alone, decreased self-administration of active cannabis in herrmann-2016.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Cannabis withdrawal (mood, sleep, food intake, bodyweight) and a laboratory measure of relapse (cannabis self-administration after 3 days abstinence), two primary outcome measures defined as Both medication conditions decreased withdrawal-related disruptions in sleep, but only zolpidem in combination with nabilone decreased withdrawal-related disruptions in mood and food intake relative to placebo. Zolpidem in combination with nabilone, but not zolpidem alone, decreased self-administration of active cannabis in herrmann-2016."
+   ],
+   "exit": 0,
+   "seconds": 46.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 102818,
+    "cache_read_input_tokens": 1121545,
+    "output_tokens": 4416,
+    "output_tokens_details": {
+     "thinking_tokens": 752
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 102818,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 355,
+      "cache_read_input_tokens": 144614,
+      "cache_creation_input_tokens": 608,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 608
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5676305000000001,
+   "is_error": false,
+   "num_turns": 13
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 17.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 6231,
+    "cache_read_input_tokens": 889981,
+    "output_tokens": 833,
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 6231,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 396,
+      "cache_read_input_tokens": 150872,
+      "cache_creation_input_tokens": 581,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 581
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6899106000000002,
+   "is_error": false,
+   "num_turns": 6
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "\", \"identity\": \"sha256:b09c73e4d4fa6e893a6c0039ab92c3dd0ece40ad68e0f5f9049ae4c8315ee0bd\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"herrmann-2016\", \"windows\": [{\"end_line\": 134, \"page\": 7, \"source_id\": \"source_5cb03bd7c79449896bb1e74114f7f3bcdf723578c8ebaee4dc96bab388eea0cc\", \"start_line\": 1}]}, \"source_id\": \"source_5cb03bd7c79449896bb1e74114f7f3bcdf723578c8ebaee4dc96bab388eea0cc\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"herrmann-2016\"}, {\"end_line\": 102, \"handle\": \"eh_b13bc783347ace2f\", \"identity\": \"sha256:b13bc783347ace2fb173b3e3552a4bcc7c28a51a349b4c88b2f584afede18bfa\", \"kind\": \"narrative\", \"page\": 10, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"herrmann-2016\", \"windows\": [{\"end_line\": 102, \"page\": 10, \"source_id\": \"source_5cb03bd7c79449896bb1e74114f7f3bcdf723578c8ebaee4dc96bab388eea0cc\", \"start_line\": 1}]}, \"source_id\": \"source_5cb03bd7c79449896bb1e74114f7f3bcdf723578c8ebaee4dc96bab388eea0cc\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"herrmann-2016\"}, {\"end_line\": 98, \"handle\": \"eh_b2b676597b0b5123\", \"identity\": \"sha256:b2b676597b0b5123e9d93b41615c05834161d55230a3cc3286ccadc13668ad87\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"herrmann-2016\", \"windows\": [{\"end_line\": 98, \"page\": 6, \"source_id\": \"source_5cb03bd7c79449896bb1e74114f7f3bcdf723578c8ebaee4dc96bab388eea0cc\", \"start_line\": 1}]}, \"source_id\": \"source_5cb03bd7c79449896bb1e74114f7f3bcdf723578c8ebaee4dc96bab388eea0cc\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"herrmann-2016\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"herrmann-2016\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"herrmann-2016\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. No RoB 2 assessments were completed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 4.069623537361622, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 7, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 1}, \"trial_dispositions\": {\"herrmann-2016\": \"unsupported_design\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "0b53be7629b2bf8792456fb3dbf188dc4a8a1a97bd5579a8e2cbd0a7b8fefa3b.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "getgoal-f1-2013",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for GI adverse events; GetGoal-F1 contributes to cholecystitis and gastritis; lixisenatide one-step + two-step pooled vs combined placebo defined as Registry (placebo combined / lixisenatide combined): serious Cholecystitis 1/160, 0/322; serious Cholecystitis acute 1/160, 1/322; serious Gastritis 1/160, 0/322; other Gastritis 4/160, 15/322. Paper Table 2 GI disorders (any), one-step / two-step / placebo: Week 24 67 (41.6), 76 (47.2), 35 (21.9); Entire double-blind treatment 83 (51.6), 90 (55.9), 50 (31.3). in getgoal-f1-2013.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for GI adverse events; GetGoal-F1 contributes to cholecystitis and gastritis; lixisenatide one-step + two-step pooled vs combined placebo defined as Registry (placebo combined / lixisenatide combined): serious Cholecystitis 1/160, 0/322; serious Cholecystitis acute 1/160, 1/322; serious Gastritis 1/160, 0/322; other Gastritis 4/160, 15/322. Paper Table 2 GI disorders (any), one-step / two-step / placebo: Week 24 67 (41.6), 76 (47.2), 35 (21.9); Entire double-blind treatment 83 (51.6), 90 (55.9), 50 (31.3). in getgoal-f1-2013."
+   ],
+   "exit": 0,
+   "seconds": 46.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 109201,
+    "cache_read_input_tokens": 1148549,
+    "output_tokens": 4682,
+    "output_tokens_details": {
+     "thinking_tokens": 675
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 109201,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 557,
+      "cache_read_input_tokens": 150927,
+      "cache_creation_input_tokens": 810,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 810
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5985228999999999,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 253.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 72,
+    "cache_creation_input_tokens": 357399,
+    "cache_read_input_tokens": 3497130,
+    "output_tokens": 14246,
+    "output_tokens_details": {
+     "thinking_tokens": 3556
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 357399,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 567,
+      "cache_read_input_tokens": 134912,
+      "cache_creation_input_tokens": 3912,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3912
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.8067245999999995,
+   "is_error": false,
+   "num_turns": 40
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "6:f4ad98daad12ce620fcc020d6a203322826b33fbd8ee153c1f66af3df82b4abc\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"getgoal-f1-2013\", \"windows\": [{\"end_line\": 66, \"page\": 2, \"source_id\": \"source_9fd037f43f054e4f1bde69c5d9eb2fa0fdb031a05b4b67d1502c1c81ca9880f5\", \"start_line\": 28}]}, \"source_id\": \"source_9fd037f43f054e4f1bde69c5d9eb2fa0fdb031a05b4b67d1502c1c81ca9880f5\", \"start_line\": 28, \"text_status\": \"omitted\", \"trial_id\": \"getgoal-f1-2013\"}, {\"end_line\": 313, \"handle\": \"eh_fa2904ec6803f472\", \"identity\": \"sha256:fa2904ec6803f47276d885ff0a642129a2648ef91baf587abecce8e5f7723f23\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"getgoal-f1-2013\", \"windows\": [{\"end_line\": 313, \"page\": 2, \"source_id\": \"source_9fd037f43f054e4f1bde69c5d9eb2fa0fdb031a05b4b67d1502c1c81ca9880f5\", \"start_line\": 303}]}, \"source_id\": \"source_9fd037f43f054e4f1bde69c5d9eb2fa0fdb031a05b4b67d1502c1c81ca9880f5\", \"start_line\": 303, \"text_status\": \"omitted\", \"trial_id\": \"getgoal-f1-2013\"}, {\"end_line\": 143, \"handle\": \"eh_fb167e8e06a5dfbb\", \"identity\": \"sha256:fb167e8e06a5dfbb4201e23f5939daad0d46a3dfc491130f3223922f8cb6e781\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"getgoal-f1-2013\", \"windows\": [{\"end_line\": 143, \"page\": 3, \"source_id\": \"source_1de01c103f51b079d856df031f77a71799b3300e8a5ecb8f30928f62f3ced15b\", \"start_line\": 1}]}, \"source_id\": \"source_1de01c103f51b079d856df031f77a71799b3300e8a5ecb8f30928f62f3ced15b\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"getgoal-f1-2013\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"getgoal-f1-2013\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"getgoal-f1-2013\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"getgoal-f1-2013\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 14.474040362983942, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"getgoal-f1-2013\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "cc953e0478502c259fafb65c05655448bf4f05e1e1ca8b4fd17c7c62a9e1af8e.rob2.zip"
+ ]
+}

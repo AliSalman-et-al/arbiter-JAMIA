@@ -1,0 +1,55 @@
+{
+ "slug": "monaleesa-7",
+ "prompt": "Assess risk of bias for Investigator-assessed progression-free survival (RECIST 1.1) defined as Per investigator assessment, median progression-free survival was 23.8 months (95% CI 19.2-not reached) in the ribociclib group compared with 13.0 months (11.0-16.4) in the placebo group (hazard ratio 0.55, 95% CI 0.44-0.69; p<0.0001) in monaleesa-7.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for Investigator-assessed progression-free survival (RECIST 1.1) defined as Per investigator assessment, median progression-free survival was 23.8 months (95% CI 19.2-not reached) in the ribociclib group compared with 13.0 months (11.0-16.4) in the placebo group (hazard ratio 0.55, 95% CI 0.44-0.69; p<0.0001) in monaleesa-7.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 16.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 8331,
+    "cache_read_input_tokens": 25076,
+    "output_tokens": 1710,
+    "output_tokens_details": {
+     "thinking_tokens": 385
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 8331,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1382,
+      "cache_read_input_tokens": 8623,
+      "cache_creation_input_tokens": 7760,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7760
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.0529436,
+   "is_error": false,
+   "num_turns": 4
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

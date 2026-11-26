@@ -1,0 +1,108 @@
+{
+ "slug": "frat-2019",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Severe hypoxaemia (SpO2 <80%) during the intubation procedure defined as Severe hypoxaemia occurred in 33 (23%) of 142 patients with non-invasive ventilation and 47 (27%) of 171 with high-flow oxygen (absolute difference -4.2%, 95% CI -13.7 to 5.5; p=0.39) in frat-2019.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Severe hypoxaemia (SpO2 <80%) during the intubation procedure defined as Severe hypoxaemia occurred in 33 (23%) of 142 patients with non-invasive ventilation and 47 (27%) of 171 with high-flow oxygen (absolute difference -4.2%, 95% CI -13.7 to 5.5; p=0.39) in frat-2019."
+   ],
+   "exit": 0,
+   "seconds": 55.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 121886,
+    "cache_read_input_tokens": 1474837,
+    "output_tokens": 5611,
+    "output_tokens_details": {
+     "thinking_tokens": 393
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 121886,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 192,
+      "cache_read_input_tokens": 158449,
+      "cache_creation_input_tokens": 558,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 558
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6911897,
+   "is_error": false,
+   "num_turns": 15
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 257.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 323233,
+    "cache_read_input_tokens": 3071584,
+    "output_tokens": 15766,
+    "output_tokens_details": {
+     "thinking_tokens": 2655
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 323233,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 379,
+      "cache_read_input_tokens": 104774,
+      "cache_creation_input_tokens": 1957,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1957
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.7382635000000004,
+   "is_error": false,
+   "num_turns": 41
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": ", \"handle\": \"eh_e64cf91b2b29df8c\", \"identity\": \"sha256:e64cf91b2b29df8c79c20fc85380ed2f7ca3e2cdd6a348230ac1cb2c7085ef25\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"frat-2019\", \"windows\": [{\"end_line\": 303, \"page\": 5, \"source_id\": \"source_563018c6cc04ab449ce2b0a06887769a3013d5823a3884574b70a88b28d9fec1\", \"start_line\": 1}]}, \"source_id\": \"source_563018c6cc04ab449ce2b0a06887769a3013d5823a3884574b70a88b28d9fec1\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"frat-2019\"}, {\"end_line\": 226, \"handle\": \"eh_ed594d9f815dccbc\", \"identity\": \"sha256:ed594d9f815dccbc8e00451dae150e2dd9ca7899048af4f535495f3a452e6a0e\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"frat-2019\", \"windows\": [{\"end_line\": 226, \"page\": 6, \"source_id\": \"source_563018c6cc04ab449ce2b0a06887769a3013d5823a3884574b70a88b28d9fec1\", \"start_line\": 1}]}, \"source_id\": \"source_563018c6cc04ab449ce2b0a06887769a3013d5823a3884574b70a88b28d9fec1\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"frat-2019\"}, {\"end_line\": 146, \"handle\": \"eh_ee469111398b36f3\", \"identity\": \"sha256:ee469111398b36f386f576bb7e35c0eee1ed23d16ee9bce194559e312133c3de\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"frat-2019\", \"windows\": [{\"end_line\": 146, \"page\": 3, \"source_id\": \"source_563018c6cc04ab449ce2b0a06887769a3013d5823a3884574b70a88b28d9fec1\", \"start_line\": 1}]}, \"source_id\": \"source_563018c6cc04ab449ce2b0a06887769a3013d5823a3884574b70a88b28d9fec1\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"frat-2019\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"frat-2019\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"frat-2019\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 12.862208765000105, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"frat-2019\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "86b7c12f8e8b19472def7ff38b7c408927defc9518c3afbd4a64883728533029.rob2.zip"
+ ]
+}

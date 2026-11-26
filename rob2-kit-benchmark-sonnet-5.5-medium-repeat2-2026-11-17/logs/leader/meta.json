@@ -1,0 +1,108 @@
+{
+ "slug": "leader",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Composite of cardiovascular death, nonfatal MI, or nonfatal stroke (time to first event) defined as The primary outcome occurred in significantly fewer patients in the liraglutide group (608 of 4668 patients [13.0%]) than in the placebo group (694 of 4672 [14.9%]) (hazard ratio, 0.87; 95% confidence interval [CI], 0.78 to 0.97; P<0.001 for noninferiority; P = 0.01 for superiority) in leader.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Composite of cardiovascular death, nonfatal MI, or nonfatal stroke (time to first event) defined as The primary outcome occurred in significantly fewer patients in the liraglutide group (608 of 4668 patients [13.0%]) than in the placebo group (694 of 4672 [14.9%]) (hazard ratio, 0.87; 95% confidence interval [CI], 0.78 to 0.97; P<0.001 for noninferiority; P = 0.01 for superiority) in leader."
+   ],
+   "exit": 0,
+   "seconds": 80.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 113587,
+    "cache_read_input_tokens": 1558462,
+    "output_tokens": 5932,
+    "output_tokens_details": {
+     "thinking_tokens": 386
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 113587,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 194,
+      "cache_read_input_tokens": 155494,
+      "cache_creation_input_tokens": 461,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 461
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6695702,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 267.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 84,
+    "cache_creation_input_tokens": 342143,
+    "cache_read_input_tokens": 3905813,
+    "output_tokens": 18165,
+    "output_tokens_details": {
+     "thinking_tokens": 2193
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 342143,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 743,
+      "cache_read_input_tokens": 122312,
+      "cache_creation_input_tokens": 2089,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2089
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.8473544000000004,
+   "is_error": false,
+   "num_turns": 65
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "leader\"}, {\"end_line\": 85, \"handle\": \"eh_d96b5ed5bf04fd5e\", \"identity\": \"sha256:d96b5ed5bf04fd5e0721b74f5197b24baf50a457b64b6af50227e9f3c8b9e350\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"leader\", \"windows\": [{\"end_line\": 85, \"page\": 1, \"source_id\": \"source_ed78c1fe7ebf2cbbe4434c6a58621a8cd56feef31fa95a5848ef5e5d020710c0\", \"start_line\": 1}]}, \"source_id\": \"source_ed78c1fe7ebf2cbbe4434c6a58621a8cd56feef31fa95a5848ef5e5d020710c0\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"leader\"}, {\"end_line\": 101, \"handle\": \"eh_f1c5b26260ee5768\", \"identity\": \"sha256:f1c5b26260ee5768ff651ee04980374c530ade42b44a683942f1350349cb0a3f\", \"kind\": \"narrative\", \"page\": 9, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"leader\", \"windows\": [{\"end_line\": 101, \"page\": 9, \"source_id\": \"source_ed78c1fe7ebf2cbbe4434c6a58621a8cd56feef31fa95a5848ef5e5d020710c0\", \"start_line\": 1}]}, \"source_id\": \"source_ed78c1fe7ebf2cbbe4434c6a58621a8cd56feef31fa95a5848ef5e5d020710c0\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"leader\"}, {\"end_line\": 52, \"handle\": \"eh_fb5a0a82c7444984\", \"identity\": \"sha256:fb5a0a82c744498431304dccd7ba88548d00599234ed14ce591b8a8d29636a02\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"leader\", \"windows\": [{\"end_line\": 52, \"page\": 4, \"source_id\": \"source_ed78c1fe7ebf2cbbe4434c6a58621a8cd56feef31fa95a5848ef5e5d020710c0\", \"start_line\": 46}]}, \"source_id\": \"source_ed78c1fe7ebf2cbbe4434c6a58621a8cd56feef31fa95a5848ef5e5d020710c0\", \"start_line\": 46, \"text_status\": \"omitted\", \"trial_id\": \"leader\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"leader\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"leader\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 8.047248236835003, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"leader\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "5cb8b7b4d5d93e922f5f4d7b72b3694a6b3b9c1dc489bc26fb4c2ec7dd23e855.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "canvas-program",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Composite of cardiovascular death, nonfatal MI, or nonfatal stroke defined as The rate of the primary outcome was lower with canagliflozin than with placebo (occurring in 26.9 vs. 31.5 participants per 1000 patient-years; hazard ratio, 0.86; 95% confidence interval [CI], 0.75 to 0.97; P<0.001 for noninferiority; P = 0.02 for superiority) in canvas-program.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Composite of cardiovascular death, nonfatal MI, or nonfatal stroke defined as The rate of the primary outcome was lower with canagliflozin than with placebo (occurring in 26.9 vs. 31.5 participants per 1000 patient-years; hazard ratio, 0.86; 95% confidence interval [CI], 0.75 to 0.97; P<0.001 for noninferiority; P = 0.02 for superiority) in canvas-program."
+   ],
+   "exit": 0,
+   "seconds": 88.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 30,
+    "cache_creation_input_tokens": 73010,
+    "cache_read_input_tokens": 1112058,
+    "output_tokens": 5085,
+    "output_tokens_details": {
+     "thinking_tokens": 448
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 73010,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 168,
+      "cache_read_input_tokens": 114845,
+      "cache_creation_input_tokens": 505,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 505
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.45415580000000005,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 214.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 78,
+    "cache_creation_input_tokens": 296418,
+    "cache_read_input_tokens": 3723568,
+    "output_tokens": 13384,
+    "output_tokens_details": {
+     "thinking_tokens": 1685
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 296418,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 618,
+      "cache_read_input_tokens": 137605,
+      "cache_creation_input_tokens": 1796,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1796
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.6137570000000006,
+   "is_error": false,
+   "num_turns": 46
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "entity\": \"sha256:e538b2c5a506b7066130c5db85a9788d84bbc3a3ea0b57e744fad109ea8ebfb5\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"canvas-program\", \"windows\": [{\"end_line\": 267, \"page\": 7, \"source_id\": \"source_f95586913658f2593dea3b15bf9c9a938e9e80fcf3d2618a8fa20c3e6cafd071\", \"start_line\": 1}]}, \"source_id\": \"source_f95586913658f2593dea3b15bf9c9a938e9e80fcf3d2618a8fa20c3e6cafd071\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"canvas-program\"}, {\"end_line\": 211, \"handle\": \"eh_edbf7903f2f29635\", \"identity\": \"sha256:edbf7903f2f296359e9c92c2eedfd54d6b1a8c43529527d6b89de8ddabfcb186\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"canvas-program\", \"windows\": [{\"end_line\": 211, \"page\": 5, \"source_id\": \"source_f95586913658f2593dea3b15bf9c9a938e9e80fcf3d2618a8fa20c3e6cafd071\", \"start_line\": 1}]}, \"source_id\": \"source_f95586913658f2593dea3b15bf9c9a938e9e80fcf3d2618a8fa20c3e6cafd071\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"canvas-program\"}, {\"end_line\": 83, \"handle\": \"eh_f3f4b1760a8611bd\", \"identity\": \"sha256:f3f4b1760a8611bd44816da5dadb4e0fa4b2dff1ac02b2523687e207ec91a8d7\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"canvas-program\", \"windows\": [{\"end_line\": 83, \"page\": 1, \"source_id\": \"source_f95586913658f2593dea3b15bf9c9a938e9e80fcf3d2618a8fa20c3e6cafd071\", \"start_line\": 1}]}, \"source_id\": \"source_f95586913658f2593dea3b15bf9c9a938e9e80fcf3d2618a8fa20c3e6cafd071\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"canvas-program\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"canvas-program\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"canvas-program\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 9.823375381529331, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"canvas-program\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "4352ffb2c8185cb856166c08c6cb4948e29fefbb9ddd2b4448537c1397af9112.rob2.zip"
+ ]
+}

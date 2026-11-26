@@ -1,0 +1,108 @@
+{
+ "slug": "clyman-2019",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Need for PDA ligation or PDA cardiology follow-up after discharge defined as There were no differences between the groups in either our primary outcome of ligation or presence of a PDA at discharge (early routine treatment [ERT], 32%; conservative treatment [CT], 39%) in clyman-2019.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Need for PDA ligation or PDA cardiology follow-up after discharge defined as There were no differences between the groups in either our primary outcome of ligation or presence of a PDA at discharge (early routine treatment [ERT], 32%; conservative treatment [CT], 39%) in clyman-2019."
+   ],
+   "exit": 0,
+   "seconds": 47.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 125563,
+    "cache_read_input_tokens": 1466958,
+    "output_tokens": 4333,
+    "output_tokens_details": {
+     "thinking_tokens": 451
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 125563,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 229,
+      "cache_read_input_tokens": 162152,
+      "cache_creation_input_tokens": 532,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 532
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6923297999999999,
+   "is_error": false,
+   "num_turns": 15
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 302.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 66,
+    "cache_creation_input_tokens": 385777,
+    "cache_read_input_tokens": 3352099,
+    "output_tokens": 18984,
+    "output_tokens_details": {
+     "thinking_tokens": 6157
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 385777,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 822,
+      "cache_read_input_tokens": 153338,
+      "cache_creation_input_tokens": 2902,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2902
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.0669857000000005,
+   "is_error": false,
+   "num_turns": 39
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "1d7bd23e05\", \"identity\": \"sha256:cb2c4b1d7bd23e051b81e01022dd9713125386138f6d8cabd6804fa6f08eaf02\", \"kind\": \"narrative\", \"page\": 13, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"clyman-2019\", \"windows\": [{\"end_line\": 120, \"page\": 13, \"source_id\": \"source_498b9550ba8571c7614a1b2cd5d00ae54faef1eaec834e3d4b95330e17a57474\", \"start_line\": 1}]}, \"source_id\": \"source_498b9550ba8571c7614a1b2cd5d00ae54faef1eaec834e3d4b95330e17a57474\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"clyman-2019\"}, {\"end_line\": 157, \"handle\": \"eh_d116328dba6f4777\", \"identity\": \"sha256:d116328dba6f4777ae9e67b1463293cd40fcd754a820cffb5065ef227fc96136\", \"kind\": \"narrative\", \"page\": 12, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"clyman-2019\", \"windows\": [{\"end_line\": 157, \"page\": 12, \"source_id\": \"source_498b9550ba8571c7614a1b2cd5d00ae54faef1eaec834e3d4b95330e17a57474\", \"start_line\": 1}]}, \"source_id\": \"source_498b9550ba8571c7614a1b2cd5d00ae54faef1eaec834e3d4b95330e17a57474\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"clyman-2019\"}, {\"end_line\": 191, \"handle\": \"eh_f9c5ce33c4afe2c3\", \"identity\": \"sha256:f9c5ce33c4afe2c3dcef569959c6450a136c146e1014d62ca264d6df3ca8d142\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"clyman-2019\", \"windows\": [{\"end_line\": 191, \"page\": 4, \"source_id\": \"source_498b9550ba8571c7614a1b2cd5d00ae54faef1eaec834e3d4b95330e17a57474\", \"start_line\": 12}]}, \"source_id\": \"source_498b9550ba8571c7614a1b2cd5d00ae54faef1eaec834e3d4b95330e17a57474\", \"start_line\": 12, \"text_status\": \"omitted\", \"trial_id\": \"clyman-2019\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"clyman-2019\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"clyman-2019\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"clyman-2019\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 16.694793477654457, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"clyman-2019\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "39842bf2c8477617651a92e2b5385bdc8fce718fc10c9583308a61b761cc89da.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "bausys-2023",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Proportion of patients with at least one postoperative complication within 90 days after surgery defined as a 60 per cent reduction in the number of patients with postoperative complications at 90 days after surgery (RR 0.40, 0.24 to 0.66) in bausys-2023.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Proportion of patients with at least one postoperative complication within 90 days after surgery defined as a 60 per cent reduction in the number of patients with postoperative complications at 90 days after surgery (RR 0.40, 0.24 to 0.66) in bausys-2023."
+   ],
+   "exit": 0,
+   "seconds": 51.8,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 110077,
+    "cache_read_input_tokens": 1510045,
+    "output_tokens": 5433,
+    "output_tokens_details": {
+     "thinking_tokens": 367
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 110077,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 248,
+      "cache_read_input_tokens": 146526,
+      "cache_creation_input_tokens": 672,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 672
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6456945,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 226.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 66,
+    "cache_creation_input_tokens": 331652,
+    "cache_read_input_tokens": 3020308,
+    "output_tokens": 11859,
+    "output_tokens_details": {
+     "thinking_tokens": 2362
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 331652,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 574,
+      "cache_read_input_tokens": 102199,
+      "cache_creation_input_tokens": 1743,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1743
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.6777572,
+   "is_error": false,
+   "num_turns": 34
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "57472c8c4122\", \"identity\": \"sha256:bdde57472c8c41226a36df18dcd97a088151c749e8a5b15d3ebc89e6607fdbf9\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"bausys-2023\", \"windows\": [{\"end_line\": 131, \"page\": 2, \"source_id\": \"source_24bee97a4ee5b8827a882ba744586752192675f9a48454e9cbd33e14eb6bde69\", \"start_line\": 1}]}, \"source_id\": \"source_24bee97a4ee5b8827a882ba744586752192675f9a48454e9cbd33e14eb6bde69\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"bausys-2023\"}, {\"end_line\": 128, \"handle\": \"eh_c12e85cdeee5d045\", \"identity\": \"sha256:c12e85cdeee5d045365db4909bea441685c18f482b527f7a48aafef7b4162395\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"bausys-2023\", \"windows\": [{\"end_line\": 128, \"page\": 6, \"source_id\": \"source_24bee97a4ee5b8827a882ba744586752192675f9a48454e9cbd33e14eb6bde69\", \"start_line\": 1}]}, \"source_id\": \"source_24bee97a4ee5b8827a882ba744586752192675f9a48454e9cbd33e14eb6bde69\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"bausys-2023\"}, {\"end_line\": 111, \"handle\": \"eh_c73a9946d4a381fd\", \"identity\": \"sha256:c73a9946d4a381fd7adbf62f0a30e2ea3a0ea3293d0ca41ec50c4986c03ac327\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"bausys-2023\", \"windows\": [{\"end_line\": 111, \"page\": 2, \"source_id\": \"source_24bee97a4ee5b8827a882ba744586752192675f9a48454e9cbd33e14eb6bde69\", \"start_line\": 107}]}, \"source_id\": \"source_24bee97a4ee5b8827a882ba744586752192675f9a48454e9cbd33e14eb6bde69\", \"start_line\": 107, \"text_status\": \"omitted\", \"trial_id\": \"bausys-2023\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"bausys-2023\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"bausys-2023\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"bausys-2023\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 8.394711185246706, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"bausys-2023\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "672312c213fd65b3c9579dccda143f56170db41f02192d0d29be9336aa81376d.rob2.zip"
+ ]
+}

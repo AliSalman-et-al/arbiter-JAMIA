@@ -1,0 +1,108 @@
+{
+ "slug": "duration-8-2016",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for GI adverse events; DURATION-8 contributes to cholecystitis, cholelithiasis, cholestasis, pancreatitis, GERD, gastritis; exenatide + dapagliflozin vs dapagliflozin + placebo (exenatide + placebo arm not used) defined as Paper Table 3 (exenatide+dapagliflozin n=231 / exenatide n=230 / dapagliflozin n=233): Pancreatitis 1 (<1%), 1 (<1%), 0. Registry serious (dapa+placebo / exe+dapa / exe+placebo): Cholecystitis 0/233, 1/231, 0/230; Cholelithiasis 0/233, 2/231, 1/230; Biliary dyskinesia 0/233, 1/231, 0/230; Pancreatic necrosis 0/233, 1/231, 0/230; Gastrooesophageal reflux disease 0/233, 1/231, 0/230; Gastritis 1/233, 0/231, 0/230 in duration-8-2016.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for GI adverse events; DURATION-8 contributes to cholecystitis, cholelithiasis, cholestasis, pancreatitis, GERD, gastritis; exenatide + dapagliflozin vs dapagliflozin + placebo (exenatide + placebo arm not used) defined as Paper Table 3 (exenatide+dapagliflozin n=231 / exenatide n=230 / dapagliflozin n=233): Pancreatitis 1 (<1%), 1 (<1%), 0. Registry serious (dapa+placebo / exe+dapa / exe+placebo): Cholecystitis 0/233, 1/231, 0/230; Cholelithiasis 0/233, 2/231, 1/230; Biliary dyskinesia 0/233, 1/231, 0/230; Pancreatic necrosis 0/233, 1/231, 0/230; Gastrooesophageal reflux disease 0/233, 1/231, 0/230; Gastritis 1/233, 0/231, 0/230 in duration-8-2016."
+   ],
+   "exit": 0,
+   "seconds": 132.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 34,
+    "cache_creation_input_tokens": 169466,
+    "cache_read_input_tokens": 1379087,
+    "output_tokens": 9577,
+    "output_tokens_details": {
+     "thinking_tokens": 1155
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 169466,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 263,
+      "cache_read_input_tokens": 75813,
+      "cache_creation_input_tokens": 519,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 519
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 1.0470189000000003,
+   "is_error": false,
+   "num_turns": 21
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 205.3,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 298284,
+    "cache_read_input_tokens": 3192135,
+    "output_tokens": 14550,
+    "output_tokens_details": {
+     "thinking_tokens": 2413
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 298284,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 542,
+      "cache_read_input_tokens": 126858,
+      "cache_creation_input_tokens": 3598,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3598
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.8753112999999995,
+   "is_error": false,
+   "num_turns": 38
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "ha256:e241574f2e69e431d7f8d542607ac6999fda4dd1c6b505a256a504103e381b82\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"duration-8-2016\", \"windows\": [{\"end_line\": 58, \"page\": 4, \"source_id\": \"source_eef727efa6a9481ca359b8690d59baa2e63759fec34bb28c03ee2b1897d2f95f\", \"start_line\": 1}]}, \"source_id\": \"source_eef727efa6a9481ca359b8690d59baa2e63759fec34bb28c03ee2b1897d2f95f\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"duration-8-2016\"}, {\"end_line\": 133, \"handle\": \"eh_ef273055e8ad805c\", \"identity\": \"sha256:ef273055e8ad805c937196bd7303b9e9f5a47f0c990dc8502c01d26d9cff38f9\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"duration-8-2016\", \"windows\": [{\"end_line\": 133, \"page\": 4, \"source_id\": \"source_eef727efa6a9481ca359b8690d59baa2e63759fec34bb28c03ee2b1897d2f95f\", \"start_line\": 60}]}, \"source_id\": \"source_eef727efa6a9481ca359b8690d59baa2e63759fec34bb28c03ee2b1897d2f95f\", \"start_line\": 60, \"text_status\": \"omitted\", \"trial_id\": \"duration-8-2016\"}, {\"end_line\": 102, \"handle\": \"eh_f022a1416a21f0c0\", \"identity\": \"sha256:f022a1416a21f0c0a4a10c940df13f90e531e5d5ba42494b00547419ea66036f\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"duration-8-2016\", \"windows\": [{\"end_line\": 102, \"page\": 1, \"source_id\": \"source_eef727efa6a9481ca359b8690d59baa2e63759fec34bb28c03ee2b1897d2f95f\", \"start_line\": 1}]}, \"source_id\": \"source_eef727efa6a9481ca359b8690d59baa2e63759fec34bb28c03ee2b1897d2f95f\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"duration-8-2016\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"duration-8-2016\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"duration-8-2016\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 10.90250164270401, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"duration-8-2016\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "7a2ac836280db0c13875b2d62094dfbe5e715ee5389ff8bacf2a15c4db753886.rob2.zip"
+ ]
+}

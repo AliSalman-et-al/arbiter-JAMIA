@@ -1,0 +1,108 @@
+{
+ "slug": "levin-2011",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Two consecutive weeks of abstinence from cannabis (self-report, TLFB) in weeks 7 and 8 of the medication phase defined as There was no significant difference between treatment groups in the proportion of participants who achieved 2 weeks of abstinence at the end of the maintenance phase (dronabinol: 17.7%; placebo: 15.6%) in levin-2011.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Two consecutive weeks of abstinence from cannabis (self-report, TLFB) in weeks 7 and 8 of the medication phase defined as There was no significant difference between treatment groups in the proportion of participants who achieved 2 weeks of abstinence at the end of the maintenance phase (dronabinol: 17.7%; placebo: 15.6%) in levin-2011."
+   ],
+   "exit": 0,
+   "seconds": 47.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 117352,
+    "cache_read_input_tokens": 1312300,
+    "output_tokens": 4283,
+    "output_tokens_details": {
+     "thinking_tokens": 590
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 117352,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 164,
+      "cache_read_input_tokens": 159190,
+      "cache_creation_input_tokens": 446,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 446
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.643516,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 226.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 60,
+    "cache_creation_input_tokens": 292949,
+    "cache_read_input_tokens": 2828499,
+    "output_tokens": 12183,
+    "output_tokens_details": {
+     "thinking_tokens": 2265
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 292949,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 575,
+      "cache_read_input_tokens": 82847,
+      "cache_creation_input_tokens": 2651,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2651
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.4926272000000003,
+   "is_error": false,
+   "num_turns": 35
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "le\": \"eh_b8282764f623e2c7\", \"identity\": \"sha256:b8282764f623e2c706551a9b6fa40c6633f5c0fb1d1d8092b7595b6256f70095\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"levin-2011\", \"windows\": [{\"end_line\": 82, \"page\": 1, \"source_id\": \"source_25507af8ccf02a50b31799086c9b6d65ff19fca1d7f14aa79ac3982b8fb807cb\", \"start_line\": 1}]}, \"source_id\": \"source_25507af8ccf02a50b31799086c9b6d65ff19fca1d7f14aa79ac3982b8fb807cb\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"levin-2011\"}, {\"end_line\": 245, \"handle\": \"eh_d95b42c5559e226a\", \"identity\": \"sha256:d95b42c5559e226a1e70570379cf8d4a6933c4d56f755a30a697d7e8a61ae461\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"levin-2011\", \"windows\": [{\"end_line\": 245, \"page\": 5, \"source_id\": \"source_25507af8ccf02a50b31799086c9b6d65ff19fca1d7f14aa79ac3982b8fb807cb\", \"start_line\": 1}]}, \"source_id\": \"source_25507af8ccf02a50b31799086c9b6d65ff19fca1d7f14aa79ac3982b8fb807cb\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"levin-2011\"}, {\"end_line\": 129, \"handle\": \"eh_f79109d3c91caab4\", \"identity\": \"sha256:f79109d3c91caab45e6e9b54ac2a211ec7762442e3962b3b85556d25d35029bf\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"levin-2011\", \"windows\": [{\"end_line\": 129, \"page\": 7, \"source_id\": \"source_25507af8ccf02a50b31799086c9b6d65ff19fca1d7f14aa79ac3982b8fb807cb\", \"start_line\": 1}]}, \"source_id\": \"source_25507af8ccf02a50b31799086c9b6d65ff19fca1d7f14aa79ac3982b8fb807cb\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"levin-2011\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"levin-2011\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"levin-2011\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 16.686165239661932, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"levin-2011\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "80635873911367af2c18fe5b9ffcfb6705d9dcce1d6e88fc4c8b932f0b663f3b.rob2.zip"
+ ]
+}

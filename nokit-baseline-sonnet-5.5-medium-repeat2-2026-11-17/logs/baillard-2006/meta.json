@@ -1,0 +1,55 @@
+{
+ "slug": "baillard-2006",
+ "prompt": "Assess risk of bias for ICU mortality, n (not a stated endpoint; the paper names only the primary, mean drop in SpO2 during ETI, and secondary PaO2 at 5 and 30 min) defined as Table 4 (Endotracheal intubation-related complications and outcome): ICU mortality, n | Control (n = 26) 13 (50) | NIV (n = 27) 8 (30) | p 0.21 in baillard-2006.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for ICU mortality, n (not a stated endpoint; the paper names only the primary, mean drop in SpO2 during ETI, and secondary PaO2 at 5 and 30 min) defined as Table 4 (Endotracheal intubation-related complications and outcome): ICU mortality, n | Control (n = 26) 13 (50) | NIV (n = 27) 8 (30) | p 0.21 in baillard-2006.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 24.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 7990,
+    "cache_read_input_tokens": 24996,
+    "output_tokens": 2294,
+    "output_tokens_details": {
+     "thinking_tokens": 1144
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 7990,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1979,
+      "cache_read_input_tokens": 8532,
+      "cache_creation_input_tokens": 7514,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7514
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.05741159999999999,
+   "is_error": false,
+   "num_turns": 4
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

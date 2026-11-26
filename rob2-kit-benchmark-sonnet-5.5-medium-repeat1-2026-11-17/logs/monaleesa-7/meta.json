@@ -1,0 +1,108 @@
+{
+ "slug": "monaleesa-7",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Investigator-assessed progression-free survival (RECIST 1.1) defined as Per investigator assessment, median progression-free survival was 23.8 months (95% CI 19.2-not reached) in the ribociclib group compared with 13.0 months (11.0-16.4) in the placebo group (hazard ratio 0.55, 95% CI 0.44-0.69; p<0.0001) in monaleesa-7.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Investigator-assessed progression-free survival (RECIST 1.1) defined as Per investigator assessment, median progression-free survival was 23.8 months (95% CI 19.2-not reached) in the ribociclib group compared with 13.0 months (11.0-16.4) in the placebo group (hazard ratio 0.55, 95% CI 0.44-0.69; p<0.0001) in monaleesa-7."
+   ],
+   "exit": 0,
+   "seconds": 71.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 129391,
+    "cache_read_input_tokens": 1644168,
+    "output_tokens": 4618,
+    "output_tokens_details": {
+     "thinking_tokens": 445
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 129391,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 482,
+      "cache_read_input_tokens": 166232,
+      "cache_creation_input_tokens": 280,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 280
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.7282168000000001,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 229.7,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 343099,
+    "cache_read_input_tokens": 3117299,
+    "output_tokens": 13540,
+    "output_tokens_details": {
+     "thinking_tokens": 2076
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 343099,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 459,
+      "cache_read_input_tokens": 147791,
+      "cache_creation_input_tokens": 1757,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1757
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.8072483999999998,
+   "is_error": false,
+   "num_turns": 41
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "d8b3c4a86fb5\", \"identity\": \"sha256:cdb1d8b3c4a86fb5f7a879ce2507d768269cb8537f64edc43378288016617aca\", \"kind\": \"narrative\", \"page\": 11, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"monaleesa-7\", \"windows\": [{\"end_line\": 131, \"page\": 11, \"source_id\": \"source_693326da46251292d9cca02570b8ed1aebc6506769b4c7c8144cd54ed80aa642\", \"start_line\": 1}]}, \"source_id\": \"source_693326da46251292d9cca02570b8ed1aebc6506769b4c7c8144cd54ed80aa642\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"monaleesa-7\"}, {\"end_line\": 110, \"handle\": \"eh_db846cbf30386cbf\", \"identity\": \"sha256:db846cbf30386cbf0fbd3ce5fd3b11a74af7645db4042a3cbc7740dce34452f4\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"monaleesa-7\", \"windows\": [{\"end_line\": 110, \"page\": 1, \"source_id\": \"source_693326da46251292d9cca02570b8ed1aebc6506769b4c7c8144cd54ed80aa642\", \"start_line\": 1}]}, \"source_id\": \"source_693326da46251292d9cca02570b8ed1aebc6506769b4c7c8144cd54ed80aa642\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"monaleesa-7\"}, {\"end_line\": 135, \"handle\": \"eh_dd02979f1f1b724d\", \"identity\": \"sha256:dd02979f1f1b724d08f377507944c90005955a3f8b43c035cfdbec5047ad8d8c\", \"kind\": \"narrative\", \"page\": 12, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"monaleesa-7\", \"windows\": [{\"end_line\": 135, \"page\": 12, \"source_id\": \"source_693326da46251292d9cca02570b8ed1aebc6506769b4c7c8144cd54ed80aa642\", \"start_line\": 1}]}, \"source_id\": \"source_693326da46251292d9cca02570b8ed1aebc6506769b4c7c8144cd54ed80aa642\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"monaleesa-7\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"monaleesa-7\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"monaleesa-7\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 14.65887576341629, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"monaleesa-7\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "d754ca5346fb8dae5d7a46496f849e8061c56c245c21fa498686616ea4781c5b.rob2.zip"
+ ]
+}

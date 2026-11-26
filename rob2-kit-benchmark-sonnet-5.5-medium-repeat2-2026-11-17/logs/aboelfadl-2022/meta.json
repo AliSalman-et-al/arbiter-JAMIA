@@ -1,0 +1,108 @@
+{
+ "slug": "aboelfadl-2022",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for NRS (primary); ODI (secondary) defined as Table 2, median (IQR) [the bracketed values look like ranges], Control (n = 30) vs RF (n = 30): NRS After 12 months 4 (0-10)^ vs 2.5 (0-7)^, p 0.025*; ODI After 12 months 34 (20-70)^ vs 20 (20-69)^, p 0.010* in aboelfadl-2022.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for NRS (primary); ODI (secondary) defined as Table 2, median (IQR) [the bracketed values look like ranges], Control (n = 30) vs RF (n = 30): NRS After 12 months 4 (0-10)^ vs 2.5 (0-7)^, p 0.025*; ODI After 12 months 34 (20-70)^ vs 20 (20-69)^, p 0.010* in aboelfadl-2022."
+   ],
+   "exit": 0,
+   "seconds": 45.7,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 106800,
+    "cache_read_input_tokens": 1133470,
+    "output_tokens": 4222,
+    "output_tokens_details": {
+     "thinking_tokens": 776
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 106800,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 222,
+      "cache_read_input_tokens": 148523,
+      "cache_creation_input_tokens": 601,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 601
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.582807,
+   "is_error": false,
+   "num_turns": 13
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 256.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 399979,
+    "cache_read_input_tokens": 3190754,
+    "output_tokens": 15848,
+    "output_tokens_details": {
+     "thinking_tokens": 3631
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 399979,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 488,
+      "cache_read_input_tokens": 117382,
+      "cache_creation_input_tokens": 4147,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4147
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.026708600000001,
+   "is_error": false,
+   "num_turns": 36
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "tity\": \"sha256:e781e339516db20a21c2da867724fbd5d483ecabbe3d91fcfe9102356636e859\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"aboelfadl-2022\", \"windows\": [{\"end_line\": 200, \"page\": 1, \"source_id\": \"source_f318b697c89ab242e59590316f340fa541f46518c6892e576df73d37910e1b7a\", \"start_line\": 1}]}, \"source_id\": \"source_f318b697c89ab242e59590316f340fa541f46518c6892e576df73d37910e1b7a\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"aboelfadl-2022\"}, {\"end_line\": 150, \"handle\": \"eh_f45e433a764b5ab1\", \"identity\": \"sha256:f45e433a764b5ab10bb6c61d4c0a5fed84e17879c6f2d3bdf5010bc219a371bc\", \"kind\": \"narrative\", \"page\": 9, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"aboelfadl-2022\", \"windows\": [{\"end_line\": 150, \"page\": 9, \"source_id\": \"source_49d1dfebb7a22f0f34b72b7a11c38b4af85f2de2b1c229d7c33589aaa90a4f6c\", \"start_line\": 1}]}, \"source_id\": \"source_49d1dfebb7a22f0f34b72b7a11c38b4af85f2de2b1c229d7c33589aaa90a4f6c\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"aboelfadl-2022\"}, {\"end_line\": 23, \"handle\": \"eh_fb04df99e3905d27\", \"identity\": \"sha256:fb04df99e3905d271af9eb98813a1d0d108175eb49d2f0e2fee3b3bbf131b46c\", \"kind\": \"narrative\", \"page\": 10, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"aboelfadl-2022\", \"windows\": [{\"end_line\": 23, \"page\": 10, \"source_id\": \"source_49d1dfebb7a22f0f34b72b7a11c38b4af85f2de2b1c229d7c33589aaa90a4f6c\", \"start_line\": 1}]}, \"source_id\": \"source_49d1dfebb7a22f0f34b72b7a11c38b4af85f2de2b1c229d7c33589aaa90a4f6c\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"aboelfadl-2022\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"aboelfadl-2022\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"aboelfadl-2022\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.37591665610671, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"aboelfadl-2022\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "e99c85421646340911f508ad6e3a7e45f9fe9f81b9e72dc0a619640e0126a651.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "getgood-2020",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for ACL reconstruction clinical failure at 2 years: composite of persistent rotatory laxity or graft rupture defined as In the ACLR group, 120/298 (40%) patients sustained the primary outcome of clinical failure, compared with 72/291 (25%) in the ACLR+LET group (relative risk reduction [RRR], 0.38; 95% CI, 0.21-0.52; P < .0001) in getgood-2020.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for ACL reconstruction clinical failure at 2 years: composite of persistent rotatory laxity or graft rupture defined as In the ACLR group, 120/298 (40%) patients sustained the primary outcome of clinical failure, compared with 72/291 (25%) in the ACLR+LET group (relative risk reduction [RRR], 0.38; 95% CI, 0.21-0.52; P < .0001) in getgood-2020."
+   ],
+   "exit": 0,
+   "seconds": 91.3,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 153955,
+    "cache_read_input_tokens": 1082022,
+    "output_tokens": 6317,
+    "output_tokens_details": {
+     "thinking_tokens": 966
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 153955,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 209,
+      "cache_read_input_tokens": 67067,
+      "cache_creation_input_tokens": 519,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 519
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.8766540999999999,
+   "is_error": false,
+   "num_turns": 18
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 223.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 66,
+    "cache_creation_input_tokens": 296868,
+    "cache_read_input_tokens": 3214644,
+    "output_tokens": 14096,
+    "output_tokens_details": {
+     "thinking_tokens": 2200
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 296868,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 736,
+      "cache_read_input_tokens": 102649,
+      "cache_creation_input_tokens": 1599,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1599
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.711581399999999,
+   "is_error": false,
+   "num_turns": 40
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "8be6b54\", \"identity\": \"sha256:eb1760b5a8be6b5452ddd4d711d6004f4007d3f7779cd4ad37823fe058358a65\", \"kind\": \"narrative\", \"page\": 9, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"getgood-2020\", \"windows\": [{\"end_line\": 46, \"page\": 9, \"source_id\": \"source_fd898bc185363b3ac442822fe05767d98398a97fe46829f57e3cff8065be173c\", \"start_line\": 1}]}, \"source_id\": \"source_fd898bc185363b3ac442822fe05767d98398a97fe46829f57e3cff8065be173c\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"getgood-2020\"}, {\"end_line\": 107, \"handle\": \"eh_eec5697479e787ba\", \"identity\": \"sha256:eec5697479e787ba2ebe4eadc1b35ba465677462e15e612b70d226dd6c96f561\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"getgood-2020\", \"windows\": [{\"end_line\": 107, \"page\": 4, \"source_id\": \"source_fd898bc185363b3ac442822fe05767d98398a97fe46829f57e3cff8065be173c\", \"start_line\": 1}]}, \"source_id\": \"source_fd898bc185363b3ac442822fe05767d98398a97fe46829f57e3cff8065be173c\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"getgood-2020\"}, {\"end_line\": 110, \"handle\": \"eh_f321d8dd5f635b2b\", \"identity\": \"sha256:f321d8dd5f635b2bb39b113f22b2bff266ea62113aa93538cc7a08fe89c585b4\", \"kind\": \"narrative\", \"page\": 10, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"getgood-2020\", \"windows\": [{\"end_line\": 110, \"page\": 10, \"source_id\": \"source_fd898bc185363b3ac442822fe05767d98398a97fe46829f57e3cff8065be173c\", \"start_line\": 1}]}, \"source_id\": \"source_fd898bc185363b3ac442822fe05767d98398a97fe46829f57e3cff8065be173c\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"getgood-2020\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"getgood-2020\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"getgood-2020\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 12.508333195000887, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"getgood-2020\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "aba22476978ba49cfe14f5a5cb62ebada85b3308b380431aaa07337d5fa670b4.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "atli-2005",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for A post hoc responder analysis was performed using as the criterion for response a \u226550% reduction in pain from baseline to the final week of study participation. defined as In the ITT-E there were 3 of 11 responders in the zonisamide group (27%; 95% CI, 6\u201361%) and 0 of 12 responders in the placebo group (0%; 95% CI, 0\u201326%) (P = 0.09). Among those patients who entered the maintenance phase of the study 3 of 7 in the zonisamide group were responders (43%; 95% CI, 10\u201382%) and 0 of 11 in the placebo group were responders (0%; 95% CI, 0\u201328%) (P = 0.04) (Figure 3). in atli-2005.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for A post hoc responder analysis was performed using as the criterion for response a \u226550% reduction in pain from baseline to the final week of study participation. defined as In the ITT-E there were 3 of 11 responders in the zonisamide group (27%; 95% CI, 6\u201361%) and 0 of 12 responders in the placebo group (0%; 95% CI, 0\u201326%) (P = 0.09). Among those patients who entered the maintenance phase of the study 3 of 7 in the zonisamide group were responders (43%; 95% CI, 10\u201382%) and 0 of 11 in the placebo group were responders (0%; 95% CI, 0\u201328%) (P = 0.04) (Figure 3). in atli-2005."
+   ],
+   "exit": 0,
+   "seconds": 52.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 112464,
+    "cache_read_input_tokens": 1280085,
+    "output_tokens": 5268,
+    "output_tokens_details": {
+     "thinking_tokens": 465
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 112464,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 226,
+      "cache_read_input_tokens": 148986,
+      "cache_creation_input_tokens": 599,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 599
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6305925,
+   "is_error": false,
+   "num_turns": 17
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 223.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 50,
+    "cache_creation_input_tokens": 241318,
+    "cache_read_input_tokens": 2575935,
+    "output_tokens": 16620,
+    "output_tokens_details": {
+     "thinking_tokens": 4041
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 241318,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 598,
+      "cache_read_input_tokens": 129403,
+      "cache_creation_input_tokens": 4292,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4292
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.2114654,
+   "is_error": false,
+   "num_turns": 30
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": ", \"handle\": \"eh_e45ccd0123b38935\", \"identity\": \"sha256:e45ccd0123b389351df4df3ffcae9e66580ade0ef037561e804bad0cf386f02a\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"atli-2005\", \"windows\": [{\"end_line\": 124, \"page\": 6, \"source_id\": \"source_10442af9988f1e4cada0b33e18f2524e254be057e6a01553dafe677bd1d1d377\", \"start_line\": 1}]}, \"source_id\": \"source_10442af9988f1e4cada0b33e18f2524e254be057e6a01553dafe677bd1d1d377\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"atli-2005\"}, {\"end_line\": 149, \"handle\": \"eh_f599b2e857a22227\", \"identity\": \"sha256:f599b2e857a222270b9a934b9103cf7719057f2e18ba32af9349b173752960b8\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"atli-2005\", \"windows\": [{\"end_line\": 149, \"page\": 7, \"source_id\": \"source_10442af9988f1e4cada0b33e18f2524e254be057e6a01553dafe677bd1d1d377\", \"start_line\": 1}]}, \"source_id\": \"source_10442af9988f1e4cada0b33e18f2524e254be057e6a01553dafe677bd1d1d377\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"atli-2005\"}, {\"end_line\": 153, \"handle\": \"eh_f7d2698c818baf63\", \"identity\": \"sha256:f7d2698c818baf63c578d397f803767cde354c92726acdf419534df0ef7d63ef\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"atli-2005\", \"windows\": [{\"end_line\": 153, \"page\": 3, \"source_id\": \"source_10442af9988f1e4cada0b33e18f2524e254be057e6a01553dafe677bd1d1d377\", \"start_line\": 1}]}, \"source_id\": \"source_10442af9988f1e4cada0b33e18f2524e254be057e6a01553dafe677bd1d1d377\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"atli-2005\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"atli-2005\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"atli-2005\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 9.009876288473606, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"atli-2005\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "ee0723d3c8a0103aaf208fa04c4187a926bc50852c1d4a89e55033a8a28b4cf5.rob2.zip"
+ ]
+}

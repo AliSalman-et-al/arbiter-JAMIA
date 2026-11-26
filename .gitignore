@@ -28,5 +28,21 @@ kit-*/
 no-kit-*/
 
 # Run logs: ~1.1 GB stream-json with trial text; kept local, summarised by the analysis
-*/logs/
+**/logs/**
+!**/*repeat[12]-2026-11-17/logs/
+**/*repeat[12]-2026-11-17/logs/**
+!**/*repeat[12]-2026-11-17/logs/*/
+!**/*repeat[12]-2026-11-17/logs/*/meta.json
+bundles/
+registry-markdown/
+desktop.ini
+.pytest_cache/
+*.rob2.zip
+*.jsonl
+*.pdf
 *.ini
+
+# Repeat-run local runner state
+**/*repeat[12]-2026-11-17/continues.csv
+**/*repeat[12]-2026-11-17/nokit-format.txt
+**/*repeat[12]-2026-11-17/claude-home-settings.json

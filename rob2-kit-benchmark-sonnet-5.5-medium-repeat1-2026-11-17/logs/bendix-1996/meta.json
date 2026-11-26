@@ -1,0 +1,108 @@
+{
+ "slug": "bendix-1996",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Ability to work at 4-month follow-up (first-named outcome in the abstract; no primary outcome is designated) defined as 29 (64%) of the 45 treated patients were able to work, compared with 14 of 49 (29%) in the control group in bendix-1996.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Ability to work at 4-month follow-up (first-named outcome in the abstract; no primary outcome is designated) defined as 29 (64%) of the 45 treated patients were able to work, compared with 14 of 49 (29%) in the control group in bendix-1996."
+   ],
+   "exit": 0,
+   "seconds": 41.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 98450,
+    "cache_read_input_tokens": 1178504,
+    "output_tokens": 4500,
+    "output_tokens_details": {
+     "thinking_tokens": 437
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 98450,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 173,
+      "cache_read_input_tokens": 135060,
+      "cache_creation_input_tokens": 511,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 511
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5566944,
+   "is_error": false,
+   "num_turns": 11
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 191.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 58,
+    "cache_creation_input_tokens": 274834,
+    "cache_read_input_tokens": 2835596,
+    "output_tokens": 12772,
+    "output_tokens_details": {
+     "thinking_tokens": 2162
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 274834,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 574,
+      "cache_read_input_tokens": 153887,
+      "cache_creation_input_tokens": 3105,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3105
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.2547619,
+   "is_error": false,
+   "num_turns": 31
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "_8f671582af63e02f\", \"identity\": \"sha256:8f671582af63e02fe44648fde186218f95cffaca9b8498aea1a9ee17f87adbfc\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"bendix-1996\", \"windows\": [{\"end_line\": 97, \"page\": 6, \"source_id\": \"source_36194f1aa06ed76fc394d17936ca93eb47f7147cf2ba18f83ad0e9ca659dcb6a\", \"start_line\": 1}]}, \"source_id\": \"source_36194f1aa06ed76fc394d17936ca93eb47f7147cf2ba18f83ad0e9ca659dcb6a\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"bendix-1996\"}, {\"end_line\": 139, \"handle\": \"eh_a14ed0bca2aa2c3a\", \"identity\": \"sha256:a14ed0bca2aa2c3ad47fda368ac7f46c5e74db04af3038b5ff1d5251c2aae7df\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"bendix-1996\", \"windows\": [{\"end_line\": 139, \"page\": 2, \"source_id\": \"source_36194f1aa06ed76fc394d17936ca93eb47f7147cf2ba18f83ad0e9ca659dcb6a\", \"start_line\": 1}]}, \"source_id\": \"source_36194f1aa06ed76fc394d17936ca93eb47f7147cf2ba18f83ad0e9ca659dcb6a\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"bendix-1996\"}, {\"end_line\": 112, \"handle\": \"eh_de9032d210375a4a\", \"identity\": \"sha256:de9032d210375a4a15715b9deb96ba897d2773b25142ffe59bfe34eae0f870b7\", \"kind\": \"narrative\", \"page\": 8, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"bendix-1996\", \"windows\": [{\"end_line\": 112, \"page\": 8, \"source_id\": \"source_36194f1aa06ed76fc394d17936ca93eb47f7147cf2ba18f83ad0e9ca659dcb6a\", \"start_line\": 1}]}, \"source_id\": \"source_36194f1aa06ed76fc394d17936ca93eb47f7147cf2ba18f83ad0e9ca659dcb6a\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"bendix-1996\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"bendix-1996\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"bendix-1996\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 12.504038866609335, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"bendix-1996\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "ff9549203be9953c45b84702459cde3b5acd32d3faa60efb40432753f0a3ec4a.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "allsop-2014",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Cannabis withdrawal severity, Cannabis Withdrawal Scale (19-item, 0-10 per item), during the 6-day treatment defined as Nabiximols treatment significantly reduced the overall severity of cannabis withdrawal relative to placebo (F8,377.97 = 2.39; P = .01), including effects on withdrawal-related irritability, depression, and cannabis cravings in allsop-2014.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Cannabis withdrawal severity, Cannabis Withdrawal Scale (19-item, 0-10 per item), during the 6-day treatment defined as Nabiximols treatment significantly reduced the overall severity of cannabis withdrawal relative to placebo (F8,377.97 = 2.39; P = .01), including effects on withdrawal-related irritability, depression, and cannabis cravings in allsop-2014."
+   ],
+   "exit": 0,
+   "seconds": 81.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 157902,
+    "cache_read_input_tokens": 1353775,
+    "output_tokens": 4765,
+    "output_tokens_details": {
+     "thinking_tokens": 696
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 157902,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 566,
+      "cache_read_input_tokens": 56272,
+      "cache_creation_input_tokens": 9838,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9838
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.878323,
+   "is_error": false,
+   "num_turns": 22
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 221.7,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 84,
+    "cache_creation_input_tokens": 326998,
+    "cache_read_input_tokens": 4055669,
+    "output_tokens": 16539,
+    "output_tokens_details": {
+     "thinking_tokens": 2056
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 326998,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 517,
+      "cache_read_input_tokens": 132614,
+      "cache_creation_input_tokens": 3510,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3510
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.931045,
+   "is_error": false,
+   "num_turns": 55
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "eh_dabec7873b2e6705\", \"identity\": \"sha256:dabec7873b2e670550f211c0b2ff627a3669d1933ee3dcce3ab690bdad5f82d4\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"allsop-2014\", \"windows\": [{\"end_line\": 12, \"page\": 5, \"source_id\": \"source_3140a8f4c2b6371805efa037032fa89b9dff1e19a67b9fc4310c72864235fdc6\", \"start_line\": 1}]}, \"source_id\": \"source_3140a8f4c2b6371805efa037032fa89b9dff1e19a67b9fc4310c72864235fdc6\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"allsop-2014\"}, {\"end_line\": 58, \"handle\": \"eh_e24b079ecfa26f22\", \"identity\": \"sha256:e24b079ecfa26f22a302a00c36184266671b455f2885d0b0dd04feecc09c4ad2\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"allsop-2014\", \"windows\": [{\"end_line\": 58, \"page\": 7, \"source_id\": \"source_8e86ff570947392411bcd829079f402b2e43cc0580be41233465a42516a7a375\", \"start_line\": 47}]}, \"source_id\": \"source_8e86ff570947392411bcd829079f402b2e43cc0580be41233465a42516a7a375\", \"start_line\": 47, \"text_status\": \"omitted\", \"trial_id\": \"allsop-2014\"}, {\"end_line\": 62, \"handle\": \"eh_e4f9a0a74c284123\", \"identity\": \"sha256:e4f9a0a74c2841230230a47e8f5e81e17a965506cf65c74ea0c5d8c08f9611bf\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"allsop-2014\", \"windows\": [{\"end_line\": 62, \"page\": 1, \"source_id\": \"source_8e86ff570947392411bcd829079f402b2e43cc0580be41233465a42516a7a375\", \"start_line\": 1}]}, \"source_id\": \"source_8e86ff570947392411bcd829079f402b2e43cc0580be41233465a42516a7a375\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"allsop-2014\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"allsop-2014\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"allsop-2014\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 7.405709940940142, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"allsop-2014\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "222f455f7d774aa27340a90f43fb7131ff27f75365e5aa87e41ce120e8120b18.rob2.zip"
+ ]
+}

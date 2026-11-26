@@ -1,0 +1,108 @@
+{
+ "slug": "albert-2013",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Disease-specific disability RMDQ (0-23) and lumbar pain LBP Rating Scale (0-10), co-primary defined as Table 3, median [lower; upper quartile], antibiotic 1-year n = 77 vs placebo 1-year n = 67: RMDQ 7.0 [4; 11] vs 14.0 [8; 18], p 0.0001; Back pain (0-10) 3.7 [1.3; 5.8] vs 6.3 [4; 7.7], p 0.0001 in albert-2013.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Disease-specific disability RMDQ (0-23) and lumbar pain LBP Rating Scale (0-10), co-primary defined as Table 3, median [lower; upper quartile], antibiotic 1-year n = 77 vs placebo 1-year n = 67: RMDQ 7.0 [4; 11] vs 14.0 [8; 18], p 0.0001; Back pain (0-10) 3.7 [1.3; 5.8] vs 6.3 [4; 7.7], p 0.0001 in albert-2013."
+   ],
+   "exit": 0,
+   "seconds": 40.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 110382,
+    "cache_read_input_tokens": 969961,
+    "output_tokens": 3646,
+    "output_tokens_details": {
+     "thinking_tokens": 539
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 110382,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 539,
+      "cache_read_input_tokens": 146838,
+      "cache_creation_input_tokens": 665,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 665
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5750200999999999,
+   "is_error": false,
+   "num_turns": 12
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 277.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 72,
+    "cache_creation_input_tokens": 411230,
+    "cache_read_input_tokens": 3503997,
+    "output_tokens": 14078,
+    "output_tokens_details": {
+     "thinking_tokens": 2409
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 411230,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 645,
+      "cache_read_input_tokens": 133586,
+      "cache_creation_input_tokens": 2957,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2957
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.1229405999999997,
+   "is_error": false,
+   "num_turns": 40
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "_c6a6273e53cebd16\", \"identity\": \"sha256:c6a6273e53cebd1668f18473e87f4ca5da936a0222f6d7ea964aa0c6d158eb57\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"albert-2013\", \"windows\": [{\"end_line\": 74, \"page\": 5, \"source_id\": \"source_99261d402821f95acd9bfda127804ae49e69a4779521a5ad985134007252041c\", \"start_line\": 1}]}, \"source_id\": \"source_99261d402821f95acd9bfda127804ae49e69a4779521a5ad985134007252041c\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"albert-2013\"}, {\"end_line\": 147, \"handle\": \"eh_da065b49b6d10a34\", \"identity\": \"sha256:da065b49b6d10a34c94dd6cee3b89e49e26aa5e8ac8f5f1afada38c5b4a0d1ba\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"albert-2013\", \"windows\": [{\"end_line\": 147, \"page\": 7, \"source_id\": \"source_99261d402821f95acd9bfda127804ae49e69a4779521a5ad985134007252041c\", \"start_line\": 1}]}, \"source_id\": \"source_99261d402821f95acd9bfda127804ae49e69a4779521a5ad985134007252041c\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"albert-2013\"}, {\"end_line\": 106, \"handle\": \"eh_ef2825a3434d7e4e\", \"identity\": \"sha256:ef2825a3434d7e4edda259c046cfadbc2862a9a4ba57c5ce102fd8e5f56aafe3\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"albert-2013\", \"windows\": [{\"end_line\": 106, \"page\": 2, \"source_id\": \"source_99261d402821f95acd9bfda127804ae49e69a4779521a5ad985134007252041c\", \"start_line\": 1}]}, \"source_id\": \"source_99261d402821f95acd9bfda127804ae49e69a4779521a5ad985134007252041c\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"albert-2013\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"albert-2013\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"albert-2013\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 10.966334957629442, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"albert-2013\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "568713fe7d0ac7b457fc3ab46e7e0c689cf32dccf0d07b0ffdb3103f66c65880.rob2.zip"
+ ]
+}

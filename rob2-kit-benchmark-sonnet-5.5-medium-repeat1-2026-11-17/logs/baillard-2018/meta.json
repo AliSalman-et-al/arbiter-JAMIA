@@ -1,0 +1,108 @@
+{
+ "slug": "baillard-2018",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Secondary endpoint 6: 'percentage of death in the ICU within 28 days' defined as Table 4 Outcome: Death (Percentage of death in intensive care unit within 28 days) | NIV n=99: 31 (31.3%) | face mask n=102: 38 (37.3%) | P 0.76 in baillard-2018.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Secondary endpoint 6: 'percentage of death in the ICU within 28 days' defined as Table 4 Outcome: Death (Percentage of death in intensive care unit within 28 days) | NIV n=99: 31 (31.3%) | face mask n=102: 38 (37.3%) | P 0.76 in baillard-2018."
+   ],
+   "exit": 0,
+   "seconds": 41.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 104790,
+    "cache_read_input_tokens": 972989,
+    "output_tokens": 3775,
+    "output_tokens_details": {
+     "thinking_tokens": 726
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 104790,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 428,
+      "cache_read_input_tokens": 141527,
+      "cache_creation_input_tokens": 384,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 384
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5542448999999999,
+   "is_error": false,
+   "num_turns": 12
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 236.8,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 299201,
+    "cache_read_input_tokens": 3011048,
+    "output_tokens": 13845,
+    "output_tokens_details": {
+     "thinking_tokens": 3520
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 299201,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 776,
+      "cache_read_input_tokens": 68149,
+      "cache_creation_input_tokens": 1801,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1801
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.4563223999999995,
+   "is_error": false,
+   "num_turns": 37
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "0638\", \"identity\": \"sha256:7b616a5ab53706384c6135e9c01214bdf7000357aa6444c23442c6b7a3cd4408\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"baillard-2018\", \"windows\": [{\"end_line\": 125, \"page\": 2, \"source_id\": \"source_a6641be7c6f5b465542c37240b16c2909327cbb69d4a2418b4132f04278f4583\", \"start_line\": 1}]}, \"source_id\": \"source_a6641be7c6f5b465542c37240b16c2909327cbb69d4a2418b4132f04278f4583\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"baillard-2018\"}, {\"end_line\": 89, \"handle\": \"eh_9f8efd248cd5ec72\", \"identity\": \"sha256:9f8efd248cd5ec7258ddf008eeaad05e6788bfae8b53d1b2cc72774b097b2892\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"baillard-2018\", \"windows\": [{\"end_line\": 89, \"page\": 3, \"source_id\": \"source_a6641be7c6f5b465542c37240b16c2909327cbb69d4a2418b4132f04278f4583\", \"start_line\": 1}]}, \"source_id\": \"source_a6641be7c6f5b465542c37240b16c2909327cbb69d4a2418b4132f04278f4583\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"baillard-2018\"}, {\"end_line\": 90, \"handle\": \"eh_b7129efbd0606917\", \"identity\": \"sha256:b7129efbd06069173686ad7d217e262811071b9578df2be8ecea9aea484b9898\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"baillard-2018\", \"windows\": [{\"end_line\": 90, \"page\": 5, \"source_id\": \"source_a6641be7c6f5b465542c37240b16c2909327cbb69d4a2418b4132f04278f4583\", \"start_line\": 1}]}, \"source_id\": \"source_a6641be7c6f5b465542c37240b16c2909327cbb69d4a2418b4132f04278f4583\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"baillard-2018\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"baillard-2018\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"baillard-2018\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.779789812862873, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"baillard-2018\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "5957ac0eecfdb3efb82a05c22751a2d273d0aada0c7e6eaba751ea405b281251.rob2.zip"
+ ]
+}

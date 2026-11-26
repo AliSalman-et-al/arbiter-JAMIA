@@ -1,0 +1,55 @@
+{
+ "slug": "boeree-2017",
+ "prompt": "Assess risk of bias for AEs registered by CTCAE 4.03; 'Patients with at least one grade 3, 4, or 5 AE' (Table 4); SOC-level grade >=3 counts in appendix Table S3 defined as Table 4 patients with >=1 grade 3, 4, or 5 AE: Control 13 (11%), RIF35HZE 9 (14%), RIFQHZ 7 (12%), RIF20QHZ 7 (12%), RIF20MHZ 9 (14%), total 45 (12%). Serious AE: 6 (5%), 4 (6%), 4 (7%), 5 (9%), 4 (6%). Deaths 0, 1, 0, 0, 0. Appendix Table S3 'Overall' row by grade: Control 3: 11(9%) 4: 2(2%); RIF35HZE 3: 3(5%) 4: 5(8%) 5: 1(2%); RIFQHZ 3: 5(8%) 4: 2(3%); RIF20QHZ 3: 6(11%) 4: 1(2%); RIF20MHZ 3: 6(10%) 4: 3(5%). in boeree-2017.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for AEs registered by CTCAE 4.03; 'Patients with at least one grade 3, 4, or 5 AE' (Table 4); SOC-level grade >=3 counts in appendix Table S3 defined as Table 4 patients with >=1 grade 3, 4, or 5 AE: Control 13 (11%), RIF35HZE 9 (14%), RIFQHZ 7 (12%), RIF20QHZ 7 (12%), RIF20MHZ 9 (14%), total 45 (12%). Serious AE: 6 (5%), 4 (6%), 4 (7%), 5 (9%), 4 (6%). Deaths 0, 1, 0, 0, 0. Appendix Table S3 'Overall' row by grade: Control 3: 11(9%) 4: 2(2%); RIF35HZE 3: 3(5%) 4: 5(8%) 5: 1(2%); RIFQHZ 3: 5(8%) 4: 2(3%); RIF20QHZ 3: 6(11%) 4: 1(2%); RIF20MHZ 3: 6(10%) 4: 3(5%). in boeree-2017.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 34.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 26895,
+    "cache_read_input_tokens": 25811,
+    "output_tokens": 3710,
+    "output_tokens_details": {
+     "thinking_tokens": 2175
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 26895,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3348,
+      "cache_read_input_tokens": 8855,
+      "cache_creation_input_tokens": 26345,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 26345
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.1472731,
+   "is_error": false,
+   "num_turns": 4
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

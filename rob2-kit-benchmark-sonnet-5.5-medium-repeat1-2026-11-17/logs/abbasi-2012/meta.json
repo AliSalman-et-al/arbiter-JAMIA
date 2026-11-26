@@ -1,0 +1,108 @@
+{
+ "slug": "abbasi-2012",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for RDQ (0-24) and VAS (0-10; 'Current week VAS'), co-primary outcome measures defined as Table 1, Follow-up column: RDQ P-MPMP 8.8 (5.9), SA-MPMP 8.2 (5.4), SMC 10.4 (6.2), ANCOVA (post, follow) 0.13 (2,28), p = 0.87; Current week VAS P-MPMP 3.7 (2.5), SA-MPMP 2.8 (2.7), SMC 4.3 (1.4), 2.16 (2, 28), p = 0.13 in abbasi-2012.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for RDQ (0-24) and VAS (0-10; 'Current week VAS'), co-primary outcome measures defined as Table 1, Follow-up column: RDQ P-MPMP 8.8 (5.9), SA-MPMP 8.2 (5.4), SMC 10.4 (6.2), ANCOVA (post, follow) 0.13 (2,28), p = 0.87; Current week VAS P-MPMP 3.7 (2.5), SA-MPMP 2.8 (2.7), SMC 4.3 (1.4), 2.16 (2, 28), p = 0.13 in abbasi-2012."
+   ],
+   "exit": 0,
+   "seconds": 64.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 121292,
+    "cache_read_input_tokens": 1735375,
+    "output_tokens": 6908,
+    "output_tokens_details": {
+     "thinking_tokens": 898
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 121292,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 269,
+      "cache_read_input_tokens": 157802,
+      "cache_creation_input_tokens": 611,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 611
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.7278414999999999,
+   "is_error": false,
+   "num_turns": 19
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 213.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 58,
+    "cache_creation_input_tokens": 325035,
+    "cache_read_input_tokens": 2571822,
+    "output_tokens": 14466,
+    "output_tokens_details": {
+     "thinking_tokens": 3162
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 325035,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 484,
+      "cache_read_input_tokens": 106782,
+      "cache_creation_input_tokens": 4693,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4693
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.6538143999999995,
+   "is_error": false,
+   "num_turns": 33
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "261a770dbe60\", \"identity\": \"sha256:d907261a770dbe60bf1794a8096576b62b42357d0d1fe157fe41c17f9f1a3a1e\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"abbasi-2012\", \"windows\": [{\"end_line\": 103, \"page\": 7, \"source_id\": \"source_b47285d2917033db7ea0eefb9f433387f5c84296953efffa686526e66df8643d\", \"start_line\": 67}]}, \"source_id\": \"source_b47285d2917033db7ea0eefb9f433387f5c84296953efffa686526e66df8643d\", \"start_line\": 67, \"text_status\": \"omitted\", \"trial_id\": \"abbasi-2012\"}, {\"end_line\": 116, \"handle\": \"eh_e53046060892a0c7\", \"identity\": \"sha256:e53046060892a0c7948c17f9545ee46a7ca5fc7cae378aadac9f5de47ad3b732\", \"kind\": \"narrative\", \"page\": 10, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"abbasi-2012\", \"windows\": [{\"end_line\": 116, \"page\": 10, \"source_id\": \"source_b47285d2917033db7ea0eefb9f433387f5c84296953efffa686526e66df8643d\", \"start_line\": 1}]}, \"source_id\": \"source_b47285d2917033db7ea0eefb9f433387f5c84296953efffa686526e66df8643d\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"abbasi-2012\"}, {\"end_line\": 64, \"handle\": \"eh_f38df38d3c07af65\", \"identity\": \"sha256:f38df38d3c07af6530d030d6949bfdfc5eeca293101512cc3c3459f63058b63c\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"abbasi-2012\", \"windows\": [{\"end_line\": 64, \"page\": 6, \"source_id\": \"source_b47285d2917033db7ea0eefb9f433387f5c84296953efffa686526e66df8643d\", \"start_line\": 58}]}, \"source_id\": \"source_b47285d2917033db7ea0eefb9f433387f5c84296953efffa686526e66df8643d\", \"start_line\": 58, \"text_status\": \"omitted\", \"trial_id\": \"abbasi-2012\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"abbasi-2012\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"abbasi-2012\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 15.412415843456984, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"abbasi-2012\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "c41d5e81a079ade9e981d2d41cbb2afc474987e8eaa6e257da0a84ec5522b6ab.rob2.zip"
+ ]
+}

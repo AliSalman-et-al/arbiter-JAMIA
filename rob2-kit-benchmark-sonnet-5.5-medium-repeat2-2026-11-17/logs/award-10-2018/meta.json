@@ -1,0 +1,108 @@
+{
+ "slug": "award-10-2018",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for GI adverse events; AWARD-10 contributes only to GI hemorrhage; dulaglutide 1.5 mg + 0.75 mg pooled vs placebo defined as ClinicalTrials.gov serious AE 'Gastrointestinal haemorrhage': 1.5 mg 0/142, 0.75 mg 1/141, placebo 0/140. Paper: 'There were no reports of pancreatic cancer, C-cell hyperplasia, medullary thyroid carcinoma, or cholelithiasis during the study.' in award-10-2018.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for GI adverse events; AWARD-10 contributes only to GI hemorrhage; dulaglutide 1.5 mg + 0.75 mg pooled vs placebo defined as ClinicalTrials.gov serious AE 'Gastrointestinal haemorrhage': 1.5 mg 0/142, 0.75 mg 1/141, placebo 0/140. Paper: 'There were no reports of pancreatic cancer, C-cell hyperplasia, medullary thyroid carcinoma, or cholelithiasis during the study.' in award-10-2018."
+   ],
+   "exit": 0,
+   "seconds": 115.8,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 32,
+    "cache_creation_input_tokens": 145464,
+    "cache_read_input_tokens": 1526625,
+    "output_tokens": 6457,
+    "output_tokens_details": {
+     "thinking_tokens": 518
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 145464,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 648,
+      "cache_read_input_tokens": 61177,
+      "cache_creation_input_tokens": 262,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 262
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.8876401,
+   "is_error": false,
+   "num_turns": 20
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 408.3,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 110,
+    "cache_creation_input_tokens": 545265,
+    "cache_read_input_tokens": 5406486,
+    "output_tokens": 28098,
+    "output_tokens_details": {
+     "thinking_tokens": 4451
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 545265,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 534,
+      "cache_read_input_tokens": 108415,
+      "cache_creation_input_tokens": 2172,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2172
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 4.218055000000001,
+   "is_error": false,
+   "num_turns": 67
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "\", \"identity\": \"sha256:de607059651d695c2a448e4edcab0efec1c25cac2d5582ee7a282a5fd6319e17\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"award-10-2018\", \"windows\": [{\"end_line\": 182, \"page\": 5, \"source_id\": \"source_206be9da635545b5862fa4653c15765aaef2286af25fa10cee7d8c1f13adc788\", \"start_line\": 1}]}, \"source_id\": \"source_206be9da635545b5862fa4653c15765aaef2286af25fa10cee7d8c1f13adc788\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"award-10-2018\"}, {\"end_line\": 114, \"handle\": \"eh_f0acd03861dedab1\", \"identity\": \"sha256:f0acd03861dedab1b2262a713fb376cc3d91a2c9ae8a146e86587996802998ec\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"award-10-2018\", \"windows\": [{\"end_line\": 114, \"page\": 3, \"source_id\": \"source_206be9da635545b5862fa4653c15765aaef2286af25fa10cee7d8c1f13adc788\", \"start_line\": 1}]}, \"source_id\": \"source_206be9da635545b5862fa4653c15765aaef2286af25fa10cee7d8c1f13adc788\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"award-10-2018\"}, {\"end_line\": 88, \"handle\": \"eh_f5211c480174e422\", \"identity\": \"sha256:f5211c480174e4220fd740158c5cd4cc46a3729e0fad04003bf833d855717963\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"award-10-2018\", \"windows\": [{\"end_line\": 88, \"page\": 1, \"source_id\": \"source_3e0a8b67f2a98ba0f6e4eecf995b1c9a4fdd97f48378ccb8e322c757e16e91f9\", \"start_line\": 50}]}, \"source_id\": \"source_3e0a8b67f2a98ba0f6e4eecf995b1c9a4fdd97f48378ccb8e322c757e16e91f9\", \"start_line\": 50, \"text_status\": \"omitted\", \"trial_id\": \"award-10-2018\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"award-10-2018\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"award-10-2018\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 25.95204161480069, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 14, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"award-10-2018\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "309e469efc0d23c0c4fcbe08c18225a7da54d3c08ba1e9d1990af094d698db6b.rob2.zip"
+ ]
+}

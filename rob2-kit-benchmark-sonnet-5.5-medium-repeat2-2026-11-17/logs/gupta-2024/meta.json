@@ -1,0 +1,108 @@
+{
+ "slug": "gupta-2024",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Composite of death or moderate or severe bronchopulmonary dysplasia at 36 weeks postmenstrual age defined as A primary-outcome event occurred in 220 of 318 infants (69.2%) in the ibuprofen group and 202 of 318 infants (63.5%) in the placebo group (adjusted risk ratio, 1.09; 95% confidence interval [CI], 0.98 to 1.20; P = 0.10) in gupta-2024.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Composite of death or moderate or severe bronchopulmonary dysplasia at 36 weeks postmenstrual age defined as A primary-outcome event occurred in 220 of 318 infants (69.2%) in the ibuprofen group and 202 of 318 infants (63.5%) in the placebo group (adjusted risk ratio, 1.09; 95% confidence interval [CI], 0.98 to 1.20; P = 0.10) in gupta-2024."
+   ],
+   "exit": 0,
+   "seconds": 50.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 111938,
+    "cache_read_input_tokens": 1165601,
+    "output_tokens": 4552,
+    "output_tokens_details": {
+     "thinking_tokens": 465
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 111938,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 379,
+      "cache_read_input_tokens": 153697,
+      "cache_creation_input_tokens": 581,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 581
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6098760999999998,
+   "is_error": false,
+   "num_turns": 13
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 239.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 74,
+    "cache_creation_input_tokens": 326854,
+    "cache_read_input_tokens": 3594914,
+    "output_tokens": 13719,
+    "output_tokens_details": {
+     "thinking_tokens": 2665
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 326854,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 414,
+      "cache_read_input_tokens": 92431,
+      "cache_creation_input_tokens": 1863,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1863
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.6600188,
+   "is_error": false,
+   "num_turns": 41
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": ": \"eh_b264854aae9c8eeb\", \"identity\": \"sha256:b264854aae9c8eeb33486ce8cc723655dcd59c9dd3bce4075d2c2b04f4062074\", \"kind\": \"narrative\", \"page\": 10, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"gupta-2024\", \"windows\": [{\"end_line\": 105, \"page\": 10, \"source_id\": \"source_ec3fcba1a06e0ddceecbdc3cf37557a1a3b533e200d263de481c228cc373d510\", \"start_line\": 1}]}, \"source_id\": \"source_ec3fcba1a06e0ddceecbdc3cf37557a1a3b533e200d263de481c228cc373d510\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"gupta-2024\"}, {\"end_line\": 147, \"handle\": \"eh_b34fbbf0c8c682a8\", \"identity\": \"sha256:b34fbbf0c8c682a81c5b1fcbe770ae645f9e565af278c325973bef4eef6262fb\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"gupta-2024\", \"windows\": [{\"end_line\": 147, \"page\": 5, \"source_id\": \"source_ec3fcba1a06e0ddceecbdc3cf37557a1a3b533e200d263de481c228cc373d510\", \"start_line\": 1}]}, \"source_id\": \"source_ec3fcba1a06e0ddceecbdc3cf37557a1a3b533e200d263de481c228cc373d510\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"gupta-2024\"}, {\"end_line\": 125, \"handle\": \"eh_d6d5b2bf301983ce\", \"identity\": \"sha256:d6d5b2bf301983ceb56979492c656d6f80d3d2806a5edff73eca2ced2e363a6b\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"gupta-2024\", \"windows\": [{\"end_line\": 125, \"page\": 6, \"source_id\": \"source_ec3fcba1a06e0ddceecbdc3cf37557a1a3b533e200d263de481c228cc373d510\", \"start_line\": 1}]}, \"source_id\": \"source_ec3fcba1a06e0ddceecbdc3cf37557a1a3b533e200d263de481c228cc373d510\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"gupta-2024\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"gupta-2024\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"gupta-2024\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 14.843834564089775, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"gupta-2024\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "36b5d347b9809e4927d239d3fbdb3cf695941f563d87faffa6ff5542ebb11ed9.rob2.zip"
+ ]
+}

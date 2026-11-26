@@ -1,0 +1,108 @@
+{
+ "slug": "cadet",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Thrombotic variables (fibrinogen, D-dimer, von Willebrand factor, factor VIII, tPA antigen) and C-reactive protein over 6 months, clopidogrel vs aspirin (no single primary is designated) defined as At 6 months, there were no differences between treatment groups (P > 0.05) for any of the variables, whether or not potential confounding variables were adjusted for in cadet.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Thrombotic variables (fibrinogen, D-dimer, von Willebrand factor, factor VIII, tPA antigen) and C-reactive protein over 6 months, clopidogrel vs aspirin (no single primary is designated) defined as At 6 months, there were no differences between treatment groups (P > 0.05) for any of the variables, whether or not potential confounding variables were adjusted for in cadet."
+   ],
+   "exit": 0,
+   "seconds": 38.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 103241,
+    "cache_read_input_tokens": 975112,
+    "output_tokens": 4056,
+    "output_tokens_details": {
+     "thinking_tokens": 421
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 103241,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 624,
+      "cache_read_input_tokens": 140081,
+      "cache_creation_input_tokens": 281,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 281
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5510752000000001,
+   "is_error": false,
+   "num_turns": 12
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 185.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 56,
+    "cache_creation_input_tokens": 277377,
+    "cache_read_input_tokens": 2916344,
+    "output_tokens": 13023,
+    "output_tokens_details": {
+     "thinking_tokens": 2928
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 277377,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 681,
+      "cache_read_input_tokens": 161635,
+      "cache_creation_input_tokens": 4699,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4699
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.262127,
+   "is_error": false,
+   "num_turns": 32
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "_id\": \"cadet\"}, {\"end_line\": 110, \"handle\": \"eh_f173d20a01257bef\", \"identity\": \"sha256:f173d20a01257bef3529e107979e575f6f8ae8af0cd134e57e4ebc7e2baef9fa\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"cadet\", \"windows\": [{\"end_line\": 110, \"page\": 2, \"source_id\": \"source_8c84cb445d7674ab25129a1e0043b06d7edad529c38dfaaaeb904c1252f3955b\", \"start_line\": 1}]}, \"source_id\": \"source_8c84cb445d7674ab25129a1e0043b06d7edad529c38dfaaaeb904c1252f3955b\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"cadet\"}, {\"end_line\": 192, \"handle\": \"eh_f3f9127865381793\", \"identity\": \"sha256:f3f9127865381793ebc5a67a4be07b764ae03e4bcbee9d0b1a9d6d63cea639f7\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"cadet\", \"windows\": [{\"end_line\": 192, \"page\": 4, \"source_id\": \"source_8c84cb445d7674ab25129a1e0043b06d7edad529c38dfaaaeb904c1252f3955b\", \"start_line\": 1}]}, \"source_id\": \"source_8c84cb445d7674ab25129a1e0043b06d7edad529c38dfaaaeb904c1252f3955b\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"cadet\"}, {\"end_line\": 181, \"handle\": \"eh_f5e680a23fe80d56\", \"identity\": \"sha256:f5e680a23fe80d564764642127556a38b63f82d145032756565b0344049c8bf6\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"cadet\", \"windows\": [{\"end_line\": 181, \"page\": 3, \"source_id\": \"source_8c84cb445d7674ab25129a1e0043b06d7edad529c38dfaaaeb904c1252f3955b\", \"start_line\": 1}]}, \"source_id\": \"source_8c84cb445d7674ab25129a1e0043b06d7edad529c38dfaaaeb904c1252f3955b\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"cadet\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"cadet\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"cadet\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 12.632750906050205, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"cadet\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "6a4303f52edc57bb4912899e6b01f5af9134e394bcc6f258a7b52189f7cae8fa.rob2.zip"
+ ]
+}

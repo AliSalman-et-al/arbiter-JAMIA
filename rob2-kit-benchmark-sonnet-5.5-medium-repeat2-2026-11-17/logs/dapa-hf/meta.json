@@ -1,0 +1,108 @@
+{
+ "slug": "dapa-hf",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Composite of worsening heart failure (hospitalization or urgent visit with IV therapy) or cardiovascular death defined as the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001) in dapa-hf.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Composite of worsening heart failure (hospitalization or urgent visit with IV therapy) or cardiovascular death defined as the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001) in dapa-hf."
+   ],
+   "exit": 0,
+   "seconds": 129.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 34,
+    "cache_creation_input_tokens": 153587,
+    "cache_read_input_tokens": 1585615,
+    "output_tokens": 7261,
+    "output_tokens_details": {
+     "thinking_tokens": 718
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 153587,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 272,
+      "cache_read_input_tokens": 63499,
+      "cache_creation_input_tokens": 433,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 433
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.9264794,
+   "is_error": false,
+   "num_turns": 20
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 199.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 320085,
+    "cache_read_input_tokens": 3096677,
+    "output_tokens": 14537,
+    "output_tokens_details": {
+     "thinking_tokens": 1846
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 320085,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 560,
+      "cache_read_input_tokens": 135375,
+      "cache_creation_input_tokens": 1849,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1849
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.8515973999999993,
+   "is_error": false,
+   "num_turns": 40
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "end_line\": 104, \"handle\": \"eh_e22408cf1caca277\", \"identity\": \"sha256:e22408cf1caca27716b7214f52fbd7f8471970b96dc96dc1ff9332efca15ef81\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"dapa-hf\", \"windows\": [{\"end_line\": 104, \"page\": 4, \"source_id\": \"source_10d0513bfdb11138b28357d50537100b884d70373b95c0e6ca39c130f4807ad5\", \"start_line\": 1}]}, \"source_id\": \"source_10d0513bfdb11138b28357d50537100b884d70373b95c0e6ca39c130f4807ad5\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"dapa-hf\"}, {\"end_line\": 222, \"handle\": \"eh_e7a41bc6050887b2\", \"identity\": \"sha256:e7a41bc6050887b2e3ce5066e05911a1e8dee2f5d5ed993c54a32f125481c3cd\", \"kind\": \"narrative\", \"page\": 11, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"dapa-hf\", \"windows\": [{\"end_line\": 222, \"page\": 11, \"source_id\": \"source_10d0513bfdb11138b28357d50537100b884d70373b95c0e6ca39c130f4807ad5\", \"start_line\": 1}]}, \"source_id\": \"source_10d0513bfdb11138b28357d50537100b884d70373b95c0e6ca39c130f4807ad5\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"dapa-hf\"}, {\"end_line\": 105, \"handle\": \"eh_f0d6152e46ebeadb\", \"identity\": \"sha256:f0d6152e46ebeadbb6aede575b5b2e130809507e8523f45b4c08330098ad357e\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"dapa-hf\", \"windows\": [{\"end_line\": 105, \"page\": 5, \"source_id\": \"source_10d0513bfdb11138b28357d50537100b884d70373b95c0e6ca39c130f4807ad5\", \"start_line\": 1}]}, \"source_id\": \"source_10d0513bfdb11138b28357d50537100b884d70373b95c0e6ca39c130f4807ad5\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"dapa-hf\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"dapa-hf\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"dapa-hf\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 12.51191459596157, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"dapa-hf\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "042e46cde00024235002945beb4a312b563e9829500f6a0e30af6a09bc7734af.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "monarch-plus",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Investigator-assessed progression-free survival in cohort A (abemaciclib plus NSAI) defined as Abemaciclib significantly improved PFS versus placebo (median: not reached versus 14.7 months; hazard ratio 0.499; 95% confidence intervals (CI) 0.346-0.719; p = 0.0001) in monarch-plus.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Investigator-assessed progression-free survival in cohort A (abemaciclib plus NSAI) defined as Abemaciclib significantly improved PFS versus placebo (median: not reached versus 14.7 months; hazard ratio 0.499; 95% confidence intervals (CI) 0.346-0.719; p = 0.0001) in monarch-plus."
+   ],
+   "exit": 0,
+   "seconds": 50.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 124371,
+    "cache_read_input_tokens": 1478164,
+    "output_tokens": 4077,
+    "output_tokens_details": {
+     "thinking_tokens": 241
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 124371,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 203,
+      "cache_read_input_tokens": 161001,
+      "cache_creation_input_tokens": 491,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 491
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6861224,
+   "is_error": false,
+   "num_turns": 15
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 251.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 60,
+    "cache_creation_input_tokens": 338775,
+    "cache_read_input_tokens": 3037956,
+    "output_tokens": 14878,
+    "output_tokens_details": {
+     "thinking_tokens": 3526
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 338775,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 573,
+      "cache_read_input_tokens": 138967,
+      "cache_creation_input_tokens": 2111,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2111
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.7665687999999995,
+   "is_error": false,
+   "num_turns": 40
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "b366455d\", \"identity\": \"sha256:d25cd78bb366455d07b0bdae81d25425ffc70ac80d3c33a71cfdeb6dc845977e\", \"kind\": \"narrative\", \"page\": 12, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"monarch-plus\", \"windows\": [{\"end_line\": 109, \"page\": 12, \"source_id\": \"source_47103491fa1bd48352af4535eff74248e2bea2d748e4ebcbe6ca6474c59057ad\", \"start_line\": 1}]}, \"source_id\": \"source_47103491fa1bd48352af4535eff74248e2bea2d748e4ebcbe6ca6474c59057ad\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"monarch-plus\"}, {\"end_line\": 101, \"handle\": \"eh_f973ed209b013915\", \"identity\": \"sha256:f973ed209b01391594bc2f0f58ecabba7c6b752e77db4a779d0d4db4eb9b5c90\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"monarch-plus\", \"windows\": [{\"end_line\": 101, \"page\": 5, \"source_id\": \"source_47103491fa1bd48352af4535eff74248e2bea2d748e4ebcbe6ca6474c59057ad\", \"start_line\": 1}]}, \"source_id\": \"source_47103491fa1bd48352af4535eff74248e2bea2d748e4ebcbe6ca6474c59057ad\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"monarch-plus\"}, {\"end_line\": 60, \"handle\": \"eh_ff625dcd82177566\", \"identity\": \"sha256:ff625dcd82177566b890fa23d7facca5d4a8b7ece0488a2d720e7e20cb0e4168\", \"kind\": \"narrative\", \"page\": 9, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"monarch-plus\", \"windows\": [{\"end_line\": 60, \"page\": 9, \"source_id\": \"source_47103491fa1bd48352af4535eff74248e2bea2d748e4ebcbe6ca6474c59057ad\", \"start_line\": 1}]}, \"source_id\": \"source_47103491fa1bd48352af4535eff74248e2bea2d748e4ebcbe6ca6474c59057ad\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"monarch-plus\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"monarch-plus\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"monarch-plus\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.134124360978603, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"monarch-plus\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "f8b1ec4c8784f916965b80697f29ee9adb54c3c85be099ef5c4bde623c518b86.rob2.zip"
+ ]
+}

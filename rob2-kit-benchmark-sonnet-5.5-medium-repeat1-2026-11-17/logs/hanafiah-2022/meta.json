@@ -1,0 +1,108 @@
+{
+ "slug": "hanafiah-2022",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Change in the woman's waist circumference from baseline to 33 weeks defined as There were no significant differences of change in the woman's waist circumference between intervention and control groups at the start and end of the intervention in hanafiah-2022.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Change in the woman's waist circumference from baseline to 33 weeks defined as There were no significant differences of change in the woman's waist circumference between intervention and control groups at the start and end of the intervention in hanafiah-2022."
+   ],
+   "exit": 0,
+   "seconds": 38.8,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 105906,
+    "cache_read_input_tokens": 965821,
+    "output_tokens": 3686,
+    "output_tokens_details": {
+     "thinking_tokens": 275
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 105906,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 498,
+      "cache_read_input_tokens": 142356,
+      "cache_creation_input_tokens": 671,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 671
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5571061,
+   "is_error": false,
+   "num_turns": 13
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 255.8,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 66,
+    "cache_creation_input_tokens": 315821,
+    "cache_read_input_tokens": 3061654,
+    "output_tokens": 16565,
+    "output_tokens_details": {
+     "thinking_tokens": 3739
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 315821,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 672,
+      "cache_read_input_tokens": 86678,
+      "cache_creation_input_tokens": 3478,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3478
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.5580484,
+   "is_error": false,
+   "num_turns": 40
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "f4\", \"identity\": \"sha256:a9ba754b31d3f4f48f0b54a2f7df416fa524270cc50b6efcf6a731af0b27fdf7\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"hanafiah-2022\", \"windows\": [{\"end_line\": 135, \"page\": 7, \"source_id\": \"source_129a6cfd89897cb8b97919b7e258f8fb61bef16f208f81eea48b000c99aa0b12\", \"start_line\": 1}]}, \"source_id\": \"source_129a6cfd89897cb8b97919b7e258f8fb61bef16f208f81eea48b000c99aa0b12\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"hanafiah-2022\"}, {\"end_line\": 143, \"handle\": \"eh_b223a1370e65dede\", \"identity\": \"sha256:b223a1370e65dede21d371e687259a609163099bed0eed474d8ea8e706146820\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"hanafiah-2022\", \"windows\": [{\"end_line\": 143, \"page\": 5, \"source_id\": \"source_129a6cfd89897cb8b97919b7e258f8fb61bef16f208f81eea48b000c99aa0b12\", \"start_line\": 1}]}, \"source_id\": \"source_129a6cfd89897cb8b97919b7e258f8fb61bef16f208f81eea48b000c99aa0b12\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"hanafiah-2022\"}, {\"end_line\": 57, \"handle\": \"eh_d503a49cf3cee332\", \"identity\": \"sha256:d503a49cf3cee332e192309434fe18735a3ca03c78f797e5356b6cc1d1c5363e\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"hanafiah-2022\", \"windows\": [{\"end_line\": 57, \"page\": 4, \"source_id\": \"source_129a6cfd89897cb8b97919b7e258f8fb61bef16f208f81eea48b000c99aa0b12\", \"start_line\": 1}]}, \"source_id\": \"source_129a6cfd89897cb8b97919b7e258f8fb61bef16f208f81eea48b000c99aa0b12\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"hanafiah-2022\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"hanafiah-2022\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"hanafiah-2022\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 15.1247913017869, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"hanafiah-2022\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "cce1cc71bc15a81d8e2434dff87f942b6afc485feccc49736ec2a33df7d00baa.rob2.zip"
+ ]
+}

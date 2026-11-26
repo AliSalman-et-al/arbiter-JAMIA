@@ -1,0 +1,108 @@
+{
+ "slug": "de-waal-2021",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Secondary clinical outcome: death or CLD, CLD defined as oxygen dependency, determined with an oxygen challenge test at 36 weeks postconceptual age defined as CLD or death, n (%) 23 (66) [NSAID, n=35] 26 (70) [placebo, n=37] P .678; Death 4 (11) 8 (22); CLD 19 (54) 18 (49) in de-waal-2021.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Secondary clinical outcome: death or CLD, CLD defined as oxygen dependency, determined with an oxygen challenge test at 36 weeks postconceptual age defined as CLD or death, n (%) 23 (66) [NSAID, n=35] 26 (70) [placebo, n=37] P .678; Death 4 (11) 8 (22); CLD 19 (54) 18 (49) in de-waal-2021."
+   ],
+   "exit": 0,
+   "seconds": 36.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 97305,
+    "cache_read_input_tokens": 973747,
+    "output_tokens": 3601,
+    "output_tokens_details": {
+     "thinking_tokens": 450
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 97305,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 197,
+      "cache_read_input_tokens": 139083,
+      "cache_creation_input_tokens": 538,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 538
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5226447000000001,
+   "is_error": false,
+   "num_turns": 12
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 225.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 76,
+    "cache_creation_input_tokens": 305232,
+    "cache_read_input_tokens": 3617303,
+    "output_tokens": 12116,
+    "output_tokens_details": {
+     "thinking_tokens": 1803
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 305232,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 513,
+      "cache_read_input_tokens": 63154,
+      "cache_creation_input_tokens": 2578,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2578
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.4900161,
+   "is_error": false,
+   "num_turns": 39
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "c4e19f3e\", \"identity\": \"sha256:ae3cece1c4e19f3e61e4dd0b5d90205d8e426fae0ce594d731bde59780698761\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"de-waal-2021\", \"windows\": [{\"end_line\": 141, \"page\": 5, \"source_id\": \"source_a6a247186b7c262e442ae46e8c20d0e743ea0763188e9a2f45d0fc530f6127d9\", \"start_line\": 1}]}, \"source_id\": \"source_a6a247186b7c262e442ae46e8c20d0e743ea0763188e9a2f45d0fc530f6127d9\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"de-waal-2021\"}, {\"end_line\": 123, \"handle\": \"eh_ca3e91f8dda39a35\", \"identity\": \"sha256:ca3e91f8dda39a3539a0ddeea7dcf60ca57f0db32f27986deac0662b4564e2d3\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"de-waal-2021\", \"windows\": [{\"end_line\": 123, \"page\": 4, \"source_id\": \"source_a6a247186b7c262e442ae46e8c20d0e743ea0763188e9a2f45d0fc530f6127d9\", \"start_line\": 1}]}, \"source_id\": \"source_a6a247186b7c262e442ae46e8c20d0e743ea0763188e9a2f45d0fc530f6127d9\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"de-waal-2021\"}, {\"end_line\": 117, \"handle\": \"eh_d012c80cecc1495f\", \"identity\": \"sha256:d012c80cecc1495f129d15fae3f58f2f8afc62181e698d995c7695959393c65c\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"de-waal-2021\", \"windows\": [{\"end_line\": 117, \"page\": 2, \"source_id\": \"source_a6a247186b7c262e442ae46e8c20d0e743ea0763188e9a2f45d0fc530f6127d9\", \"start_line\": 1}]}, \"source_id\": \"source_a6a247186b7c262e442ae46e8c20d0e743ea0763188e9a2f45d0fc530f6127d9\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"de-waal-2021\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"de-waal-2021\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"de-waal-2021\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"de-waal-2021\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.448168195784092, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"de-waal-2021\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "d3cda6e3514e96a952e89fe573a97a34e284313f7e59fca9220022cca9ad44d4.rob2.zip"
+ ]
+}

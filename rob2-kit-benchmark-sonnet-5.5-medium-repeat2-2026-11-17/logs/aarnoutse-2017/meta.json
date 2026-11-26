@@ -1,0 +1,108 @@
+{
+ "slug": "aarnoutse-2017",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Adverse events graded by CTCAE v4.0; 'Grade 3 (severe AEs)' row of Table 3; patients with grade 3 events in Table 4 defined as Table 3 Grade 3 (severe AEs) number of AEs: 600 mg 6, 900 mg 5, 1,200 mg 9 (all subjects 20); Grade 4: 0; Grade 5 (death): 1 per arm. Table 4 total no. of patients with grade 3 events: 2, 4, 5. Abstract: 'Grade 3 adverse events occurred in only 2 patients in the 600-mg arm, 4 patients in the 900-mg arm, and 5 patients in the 1,200-mg arm.' in aarnoutse-2017.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Adverse events graded by CTCAE v4.0; 'Grade 3 (severe AEs)' row of Table 3; patients with grade 3 events in Table 4 defined as Table 3 Grade 3 (severe AEs) number of AEs: 600 mg 6, 900 mg 5, 1,200 mg 9 (all subjects 20); Grade 4: 0; Grade 5 (death): 1 per arm. Table 4 total no. of patients with grade 3 events: 2, 4, 5. Abstract: 'Grade 3 adverse events occurred in only 2 patients in the 600-mg arm, 4 patients in the 900-mg arm, and 5 patients in the 1,200-mg arm.' in aarnoutse-2017."
+   ],
+   "exit": 0,
+   "seconds": 61.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 117424,
+    "cache_read_input_tokens": 1488064,
+    "output_tokens": 6896,
+    "output_tokens_details": {
+     "thinking_tokens": 971
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 117424,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 196,
+      "cache_read_input_tokens": 159367,
+      "cache_creation_input_tokens": 593,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 593
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6875144000000001,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 244.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 68,
+    "cache_creation_input_tokens": 348246,
+    "cache_read_input_tokens": 3345945,
+    "output_tokens": 13018,
+    "output_tokens_details": {
+     "thinking_tokens": 2780
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 348246,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 516,
+      "cache_read_input_tokens": 125061,
+      "cache_creation_input_tokens": 2484,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2484
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.8304867999999996,
+   "is_error": false,
+   "num_turns": 37
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "dentity\": \"sha256:c83d6373861aabb5d60f3fbc388a89b419b36d77a30fa8537c53db5d6aec2248\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"aarnoutse-2017\", \"windows\": [{\"end_line\": 62, \"page\": 5, \"source_id\": \"source_721304c7340d7a1d1c26232421b62b37f884d9edb9deccfba0622889c91886fe\", \"start_line\": 1}]}, \"source_id\": \"source_721304c7340d7a1d1c26232421b62b37f884d9edb9deccfba0622889c91886fe\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"aarnoutse-2017\"}, {\"end_line\": 76, \"handle\": \"eh_ee388225ca84194a\", \"identity\": \"sha256:ee388225ca84194a47b434f40eef8546f03427d7a3202205c04a6083996ad704\", \"kind\": \"narrative\", \"page\": 10, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"aarnoutse-2017\", \"windows\": [{\"end_line\": 76, \"page\": 10, \"source_id\": \"source_721304c7340d7a1d1c26232421b62b37f884d9edb9deccfba0622889c91886fe\", \"start_line\": 1}]}, \"source_id\": \"source_721304c7340d7a1d1c26232421b62b37f884d9edb9deccfba0622889c91886fe\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"aarnoutse-2017\"}, {\"end_line\": 65, \"handle\": \"eh_f74f26ba22a22c1a\", \"identity\": \"sha256:f74f26ba22a22c1a968912eca3c8b89070752b5692ee193a5d7bfab55840be13\", \"kind\": \"narrative\", \"page\": 8, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"aarnoutse-2017\", \"windows\": [{\"end_line\": 65, \"page\": 8, \"source_id\": \"source_721304c7340d7a1d1c26232421b62b37f884d9edb9deccfba0622889c91886fe\", \"start_line\": 1}]}, \"source_id\": \"source_721304c7340d7a1d1c26232421b62b37f884d9edb9deccfba0622889c91886fe\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"aarnoutse-2017\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"aarnoutse-2017\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"aarnoutse-2017\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 34.39387399703264, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"aarnoutse-2017\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "f8be491a8a57a2598076966bf52918de8abf41ab7be57e7a3c7be10c231021a6.rob2.zip"
+ ]
+}

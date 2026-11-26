@@ -1,0 +1,108 @@
+{
+ "slug": "grant-2017",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Muscle strength by hand-held dynamometry (first-named outcome measure; no primary outcome is designated) defined as A statistically significant difference was found between the treatment groups for knee extension strength on both operative (P = 0.05) and non-operative sides (P = 0.002), hip flexor strength operative side (P = 0.02) and for EQ-5D-5L health (P = 0.03), in favour of the intervention group in grant-2017.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Muscle strength by hand-held dynamometry (first-named outcome measure; no primary outcome is designated) defined as A statistically significant difference was found between the treatment groups for knee extension strength on both operative (P = 0.05) and non-operative sides (P = 0.002), hip flexor strength operative side (P = 0.02) and for EQ-5D-5L health (P = 0.03), in favour of the intervention group in grant-2017."
+   ],
+   "exit": 0,
+   "seconds": 40.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 101416,
+    "cache_read_input_tokens": 828357,
+    "output_tokens": 4179,
+    "output_tokens_details": {
+     "thinking_tokens": 514
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 101416,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 582,
+      "cache_read_input_tokens": 137854,
+      "cache_creation_input_tokens": 683,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 683
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5303256999999999,
+   "is_error": false,
+   "num_turns": 13
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 210.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 270909,
+    "cache_read_input_tokens": 3315019,
+    "output_tokens": 14323,
+    "output_tokens_details": {
+     "thinking_tokens": 3747
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 270909,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 667,
+      "cache_read_input_tokens": 155732,
+      "cache_creation_input_tokens": 6107,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 6107
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.2802835000000004,
+   "is_error": false,
+   "num_turns": 32
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "ndle\": \"eh_cc5fd2986e6846dd\", \"identity\": \"sha256:cc5fd2986e6846dd94513226cc6f7a78253ff7d3e406309c9f06793e3b683e70\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"grant-2017\", \"windows\": [{\"end_line\": 69, \"page\": 1, \"source_id\": \"source_b656b9fcf2090ba05779d071a38bf84f550aa23fcd03b6efb87cabbc45ad636b\", \"start_line\": 1}]}, \"source_id\": \"source_b656b9fcf2090ba05779d071a38bf84f550aa23fcd03b6efb87cabbc45ad636b\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"grant-2017\"}, {\"end_line\": 96, \"handle\": \"eh_cd0344e55dcc63bb\", \"identity\": \"sha256:cd0344e55dcc63bbf15973f0cad09c411691fa318974589591cfd91cf4014038\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"grant-2017\", \"windows\": [{\"end_line\": 96, \"page\": 4, \"source_id\": \"source_b656b9fcf2090ba05779d071a38bf84f550aa23fcd03b6efb87cabbc45ad636b\", \"start_line\": 1}]}, \"source_id\": \"source_b656b9fcf2090ba05779d071a38bf84f550aa23fcd03b6efb87cabbc45ad636b\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"grant-2017\"}, {\"end_line\": 105, \"handle\": \"eh_d505d95b5c813438\", \"identity\": \"sha256:d505d95b5c813438f0d0cdf9a51cf43a28041acbd83b5bfd93cfb09f30566420\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"grant-2017\", \"windows\": [{\"end_line\": 105, \"page\": 2, \"source_id\": \"source_b656b9fcf2090ba05779d071a38bf84f550aa23fcd03b6efb87cabbc45ad636b\", \"start_line\": 1}]}, \"source_id\": \"source_b656b9fcf2090ba05779d071a38bf84f550aa23fcd03b6efb87cabbc45ad636b\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"grant-2017\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"grant-2017\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"grant-2017\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.895000003278255, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"grant-2017\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "e2c2b09a06b042127f6a3a86984c10e4511df9e99bbaaeacc969a5b5147bc88a.rob2.zip"
+ ]
+}

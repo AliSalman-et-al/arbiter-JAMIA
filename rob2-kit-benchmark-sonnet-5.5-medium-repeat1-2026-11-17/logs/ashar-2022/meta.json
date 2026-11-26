@@ -1,0 +1,108 @@
+{
+ "slug": "ashar-2022",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Pain intensity (0-10), BPI average pain over last week (primary); Oswestry Disability Index (0-100) (secondary) defined as Table 2, mean (SD), PRT / Placebo / Usual care: Pain At 12 mo 1.51 (1.59) / 2.79 (1.78) / 3.00 (1.77), PRT vs placebo g \u22120.70 (0.21) P .001, PRT vs usual care \u22121.05 (0.24) P <.001; ODI At 12 mo 11.16 (13.13) / 18.52 (12.60) / 18.78 (12.59), \u22120.23 P <.001, \u22120.83 (0.24) P <.001 in ashar-2022.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Pain intensity (0-10), BPI average pain over last week (primary); Oswestry Disability Index (0-100) (secondary) defined as Table 2, mean (SD), PRT / Placebo / Usual care: Pain At 12 mo 1.51 (1.59) / 2.79 (1.78) / 3.00 (1.77), PRT vs placebo g \u22120.70 (0.21) P .001, PRT vs usual care \u22121.05 (0.24) P <.001; ODI At 12 mo 11.16 (13.13) / 18.52 (12.60) / 18.78 (12.59), \u22120.23 P <.001, \u22120.83 (0.24) P <.001 in ashar-2022."
+   ],
+   "exit": 0,
+   "seconds": 74.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 129025,
+    "cache_read_input_tokens": 1635005,
+    "output_tokens": 6247,
+    "output_tokens_details": {
+     "thinking_tokens": 1109
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 129025,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 340,
+      "cache_read_input_tokens": 165563,
+      "cache_creation_input_tokens": 583,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 583
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.7421265000000001,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 313.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 88,
+    "cache_creation_input_tokens": 469565,
+    "cache_read_input_tokens": 4096528,
+    "output_tokens": 19680,
+    "output_tokens_details": {
+     "thinking_tokens": 3901
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 469565,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 570,
+      "cache_read_input_tokens": 129578,
+      "cache_creation_input_tokens": 4828,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4828
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.5087077000000004,
+   "is_error": false,
+   "num_turns": 51
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": ": \"eh_ea2b09319561fd8b\", \"identity\": \"sha256:ea2b09319561fd8b8a6fb2038be3054a88f4fb12a7e2a7fc9b4d5fb2a70eae52\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"ashar-2022\", \"windows\": [{\"end_line\": 114, \"page\": 3, \"source_id\": \"source_8db8064af966a4527f177387c3dd606806d38cc06522569dbee95a4411356411\", \"start_line\": 1}]}, \"source_id\": \"source_8db8064af966a4527f177387c3dd606806d38cc06522569dbee95a4411356411\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"ashar-2022\"}, {\"end_line\": 373, \"handle\": \"eh_f24454b75032b9ea\", \"identity\": \"sha256:f24454b75032b9ea8267f45efdca1fb6c09c03c0c64b62aba324f78bd5a75604\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"ashar-2022\", \"windows\": [{\"end_line\": 373, \"page\": 7, \"source_id\": \"source_8db8064af966a4527f177387c3dd606806d38cc06522569dbee95a4411356411\", \"start_line\": 1}]}, \"source_id\": \"source_8db8064af966a4527f177387c3dd606806d38cc06522569dbee95a4411356411\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"ashar-2022\"}, {\"end_line\": 100, \"handle\": \"eh_f2db43a6979f86d9\", \"identity\": \"sha256:f2db43a6979f86d98f51e2109cb7be18a33e1e809c0df1015caf29c4bef33daf\", \"kind\": \"narrative\", \"page\": 11, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"ashar-2022\", \"windows\": [{\"end_line\": 100, \"page\": 11, \"source_id\": \"source_8db8064af966a4527f177387c3dd606806d38cc06522569dbee95a4411356411\", \"start_line\": 1}]}, \"source_id\": \"source_8db8064af966a4527f177387c3dd606806d38cc06522569dbee95a4411356411\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"ashar-2022\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"ashar-2022\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"ashar-2022\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 14.951749704778194, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"ashar-2022\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "56a149deb97f86c790bf6b0030e837e1da5fd422cdc1b24f61bfb81015980ab7.rob2.zip"
+ ]
+}

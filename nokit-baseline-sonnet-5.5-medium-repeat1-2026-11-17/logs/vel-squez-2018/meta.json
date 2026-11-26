@@ -1,0 +1,55 @@
+{
+ "slug": "vel-squez-2018",
+ "prompt": "Assess risk of bias for Serious adverse events (Table 5; listed individually in Table E7). Trial's own primary safety endpoint is different: grade 2 or higher rifampin-related AEs (DMID table) during the safety period. defined as Table 5 '>1 SAE during entire study' (patients): 10 mg/kg 2 (3.3), 15 mg/kg 1 (1.7), 20 mg/kg 5 (8.3), P 0.0919; '>1 SAE during safety period' 1 (1.7), 1 (1.7), 3 (5.0). Table E7: 9 SAEs, by arm 10 mg/kg SAE 1-2, 15 mg/kg SAE 3, 20 mg/kg SAE 4-9 (2 / 1 / 6 events). Primary safety endpoint (Table 4): >1 grade 2+ RIF-related AE 26 (43.3), 31 (51.7), 23 (38.3), P 0.7092. in vel-squez-2018.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for Serious adverse events (Table 5; listed individually in Table E7). Trial's own primary safety endpoint is different: grade 2 or higher rifampin-related AEs (DMID table) during the safety period. defined as Table 5 '>1 SAE during entire study' (patients): 10 mg/kg 2 (3.3), 15 mg/kg 1 (1.7), 20 mg/kg 5 (8.3), P 0.0919; '>1 SAE during safety period' 1 (1.7), 1 (1.7), 3 (5.0). Table E7: 9 SAEs, by arm 10 mg/kg SAE 1-2, 15 mg/kg SAE 3, 20 mg/kg SAE 4-9 (2 / 1 / 6 events). Primary safety endpoint (Table 4): >1 grade 2+ RIF-related AE 26 (43.3), 31 (51.7), 23 (38.3), P 0.7092. in vel-squez-2018.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 26.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 20473,
+    "cache_read_input_tokens": 24980,
+    "output_tokens": 2926,
+    "output_tokens_details": {
+     "thinking_tokens": 1679
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 20473,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2535,
+      "cache_read_input_tokens": 8865,
+      "cache_creation_input_tokens": 19129,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 19129
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.113662,
+   "is_error": false,
+   "num_turns": 4
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "award-chn3-2023",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for GI adverse events; AWARD-CHN3 contributes to cholecystitis, cholelithiasis, GERD, gastritis, GI hemorrhage; dulaglutide 1.5 mg/glargine vs placebo/glargine defined as Registry (dulaglutide / placebo): serious Cholecystitis acute 1/144, 0/147; serious Cholelithiasis 1/144, 0/147; serious Duodenal ulcer haemorrhage 1/144, 0/147; serious Chronic gastritis 0/144, 2/147; other Gastrooesophageal reflux disease 3/144, 0/147; other Gastritis 2/144, 1/147; other Chronic gastritis 3/144, 0/147; other Cholelithiasis 0/144, 2/147. Paper Table 2: Discontinuation due to AE, Gastritis 1 (0.7) vs 0. in award-chn3-2023.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for GI adverse events; AWARD-CHN3 contributes to cholecystitis, cholelithiasis, GERD, gastritis, GI hemorrhage; dulaglutide 1.5 mg/glargine vs placebo/glargine defined as Registry (dulaglutide / placebo): serious Cholecystitis acute 1/144, 0/147; serious Cholelithiasis 1/144, 0/147; serious Duodenal ulcer haemorrhage 1/144, 0/147; serious Chronic gastritis 0/144, 2/147; other Gastrooesophageal reflux disease 3/144, 0/147; other Gastritis 2/144, 1/147; other Chronic gastritis 3/144, 0/147; other Cholelithiasis 0/144, 2/147. Paper Table 2: Discontinuation due to AE, Gastritis 1 (0.7) vs 0. in award-chn3-2023."
+   ],
+   "exit": 0,
+   "seconds": 55.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 122206,
+    "cache_read_input_tokens": 1190083,
+    "output_tokens": 4491,
+    "output_tokens_details": {
+     "thinking_tokens": 811
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 122206,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 461,
+      "cache_read_input_tokens": 164019,
+      "cache_creation_input_tokens": 843,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 843
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6527823,
+   "is_error": false,
+   "num_turns": 15
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 275.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 74,
+    "cache_creation_input_tokens": 426186,
+    "cache_read_input_tokens": 3375593,
+    "output_tokens": 14885,
+    "output_tokens_details": {
+     "thinking_tokens": 2428
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 426186,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 557,
+      "cache_read_input_tokens": 103544,
+      "cache_creation_input_tokens": 3206,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3206
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.1668129000000005,
+   "is_error": false,
+   "num_turns": 44
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "56:fa5bf0f6f7c5a35701f2e71887f319deda0fe5e553925ec43e3e88cb401ab82a\", \"kind\": \"narrative\", \"page\": 8, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"award-chn3-2023\", \"windows\": [{\"end_line\": 119, \"page\": 8, \"source_id\": \"source_759899671c84a27df0f0d1651b2bdd4d04e596810cebc06023b52afc4e411be6\", \"start_line\": 1}]}, \"source_id\": \"source_759899671c84a27df0f0d1651b2bdd4d04e596810cebc06023b52afc4e411be6\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"award-chn3-2023\"}, {\"end_line\": 153, \"handle\": \"eh_fa917747a1d2ef19\", \"identity\": \"sha256:fa917747a1d2ef19235d02ebe19055bfac5b32d52d39b8be5a2b29c7c98d7c6f\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"award-chn3-2023\", \"windows\": [{\"end_line\": 153, \"page\": 3, \"source_id\": \"source_2522d952357e95143401a52d781d09fab93d1382e0791c8ee3f3747d42d794b9\", \"start_line\": 129}]}, \"source_id\": \"source_2522d952357e95143401a52d781d09fab93d1382e0791c8ee3f3747d42d794b9\", \"start_line\": 129, \"text_status\": \"omitted\", \"trial_id\": \"award-chn3-2023\"}, {\"end_line\": 136, \"handle\": \"eh_fd933183d514d90a\", \"identity\": \"sha256:fd933183d514d90a3d6d9a131fac0828a87f6a11e1c7d39685ed031a0e78c487\", \"kind\": \"narrative\", \"page\": 9, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"award-chn3-2023\", \"windows\": [{\"end_line\": 136, \"page\": 9, \"source_id\": \"source_759899671c84a27df0f0d1651b2bdd4d04e596810cebc06023b52afc4e411be6\", \"start_line\": 1}]}, \"source_id\": \"source_759899671c84a27df0f0d1651b2bdd4d04e596810cebc06023b52afc4e411be6\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"award-chn3-2023\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"award-chn3-2023\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"award-chn3-2023\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"award-chn3-2023\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.738418601453304, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"award-chn3-2023\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "97cf0d99170c2a8f9d9b0f8a47980e80640a3ea013a001b9c9d1de41e82fb0d6.rob2.zip"
+ ]
+}

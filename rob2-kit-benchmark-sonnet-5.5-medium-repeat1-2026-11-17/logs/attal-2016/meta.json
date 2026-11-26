@@ -1,0 +1,108 @@
+{
+ "slug": "attal-2016",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for the proportion of participants responding to botulinum toxin A treatment at 24 weeks, in terms of a decrease of 50% or more and 30% or more in self-reported pain intensity score, relative to placebo-treated participants defined as The proportion of responders to botulinum toxin A (\u226550% reduction in pain intensity) did not differ from placebo 24 weeks after the first treatment administration (ten [29%] of 34 vs five [16%] of 32; NNT 7\u00b73, 95% CI \u20133\u00b70 to 16\u00b76; p=0\u00b72; appendix p 9). Appendix Web Extra file 6: 50 % pain relief 10 (29.4) vs 5 (15.6), P 0.2 (ITT, N = 34 vs 32). in attal-2016.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for the proportion of participants responding to botulinum toxin A treatment at 24 weeks, in terms of a decrease of 50% or more and 30% or more in self-reported pain intensity score, relative to placebo-treated participants defined as The proportion of responders to botulinum toxin A (\u226550% reduction in pain intensity) did not differ from placebo 24 weeks after the first treatment administration (ten [29%] of 34 vs five [16%] of 32; NNT 7\u00b73, 95% CI \u20133\u00b70 to 16\u00b76; p=0\u00b72; appendix p 9). Appendix Web Extra file 6: 50 % pain relief 10 (29.4) vs 5 (15.6), P 0.2 (ITT, N = 34 vs 32). in attal-2016."
+   ],
+   "exit": 0,
+   "seconds": 60.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 127915,
+    "cache_read_input_tokens": 1633481,
+    "output_tokens": 6309,
+    "output_tokens_details": {
+     "thinking_tokens": 748
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 127915,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 558,
+      "cache_read_input_tokens": 164755,
+      "cache_creation_input_tokens": 281,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 281
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.7381541,
+   "is_error": false,
+   "num_turns": 18
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 290.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 74,
+    "cache_creation_input_tokens": 331757,
+    "cache_read_input_tokens": 3408391,
+    "output_tokens": 18039,
+    "output_tokens_details": {
+     "thinking_tokens": 3583
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 331757,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 557,
+      "cache_read_input_tokens": 118369,
+      "cache_creation_input_tokens": 3718,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3718
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.8601472999999995,
+   "is_error": false,
+   "num_turns": 42
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "e\": \"eh_d7d0bf0eaa490856\", \"identity\": \"sha256:d7d0bf0eaa490856147b1f2ec1cc74f302a36d14f723e11656c63a610070de27\", \"kind\": \"narrative\", \"page\": 8, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"attal-2016\", \"windows\": [{\"end_line\": 125, \"page\": 8, \"source_id\": \"source_9892c963d307f34aa2f5bec6ed81c45f61f4a598d484df45aaf5d3240f5e2574\", \"start_line\": 1}]}, \"source_id\": \"source_9892c963d307f34aa2f5bec6ed81c45f61f4a598d484df45aaf5d3240f5e2574\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"attal-2016\"}, {\"end_line\": 108, \"handle\": \"eh_ee6bf0e77f4b84d9\", \"identity\": \"sha256:ee6bf0e77f4b84d9f7fa7e0ce53d4837e2439f5eca21c37e068820308f36b99c\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"attal-2016\", \"windows\": [{\"end_line\": 108, \"page\": 2, \"source_id\": \"source_9892c963d307f34aa2f5bec6ed81c45f61f4a598d484df45aaf5d3240f5e2574\", \"start_line\": 1}]}, \"source_id\": \"source_9892c963d307f34aa2f5bec6ed81c45f61f4a598d484df45aaf5d3240f5e2574\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"attal-2016\"}, {\"end_line\": 158, \"handle\": \"eh_f407139207524de2\", \"identity\": \"sha256:f407139207524de25261b5cc0ae0cd92dfb0db849d1639a35a766dbc4f06fe49\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"attal-2016\", \"windows\": [{\"end_line\": 158, \"page\": 5, \"source_id\": \"source_9892c963d307f34aa2f5bec6ed81c45f61f4a598d484df45aaf5d3240f5e2574\", \"start_line\": 1}]}, \"source_id\": \"source_9892c963d307f34aa2f5bec6ed81c45f61f4a598d484df45aaf5d3240f5e2574\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"attal-2016\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"attal-2016\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"attal-2016\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 10.289459954947233, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"attal-2016\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "24d38e648f7f28ba751ad761fc20b0549ab4c13aeb962e23daac968ef1cbdefc.rob2.zip"
+ ]
+}

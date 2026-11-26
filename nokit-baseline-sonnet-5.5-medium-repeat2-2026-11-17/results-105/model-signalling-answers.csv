@@ -1,0 +1,2305 @@
+slug,field,domain,question_id,answer,active,justification
+aarnoutse-2017,09 ID,D1,1.1,yes,yes,Y
+aarnoutse-2017,09 ID,D1,1.2,probably_yes,yes,PY
+aarnoutse-2017,09 ID,D1,1.3,no,yes,N
+aarnoutse-2017,09 ID,D2,2.1,no,yes,N
+aarnoutse-2017,09 ID,D2,2.2,no,yes,N
+aarnoutse-2017,09 ID,D2,2.3,not_applicable,no,NA
+aarnoutse-2017,09 ID,D2,2.4,not_applicable,no,NA
+aarnoutse-2017,09 ID,D2,2.5,not_applicable,no,NA
+aarnoutse-2017,09 ID,D2,2.6,yes,yes,Y
+aarnoutse-2017,09 ID,D2,2.7,not_applicable,no,NA
+aarnoutse-2017,09 ID,D3,3.1,yes,yes,Y
+aarnoutse-2017,09 ID,D3,3.2,not_applicable,no,NA
+aarnoutse-2017,09 ID,D3,3.3,not_applicable,no,NA
+aarnoutse-2017,09 ID,D3,3.4,not_applicable,no,NA
+aarnoutse-2017,09 ID,D4,4.1,no,yes,N
+aarnoutse-2017,09 ID,D4,4.2,no,yes,N
+aarnoutse-2017,09 ID,D4,4.3,no,yes,N
+aarnoutse-2017,09 ID,D4,4.4,not_applicable,no,NA
+aarnoutse-2017,09 ID,D4,4.5,not_applicable,no,NA
+aarnoutse-2017,09 ID,D5,5.1,no_information,yes,NI
+aarnoutse-2017,09 ID,D5,5.2,probably_no,yes,PN
+aarnoutse-2017,09 ID,D5,5.3,probably_no,yes,PN
+abbasi-2012,10 Rheum,D1,1.1,probably_no,yes,PN
+abbasi-2012,10 Rheum,D1,1.2,no,yes,N
+abbasi-2012,10 Rheum,D1,1.3,probably_yes,yes,PY
+abbasi-2012,10 Rheum,D2,2.1,yes,yes,Y
+abbasi-2012,10 Rheum,D2,2.2,yes,yes,Y
+abbasi-2012,10 Rheum,D2,2.3,no_information,yes,NI
+abbasi-2012,10 Rheum,D2,2.4,not_applicable,no,NA
+abbasi-2012,10 Rheum,D2,2.5,not_applicable,no,NA
+abbasi-2012,10 Rheum,D2,2.6,probably_no,yes,PN
+abbasi-2012,10 Rheum,D2,2.7,probably_no,yes,PN
+abbasi-2012,10 Rheum,D3,3.1,no,yes,N
+abbasi-2012,10 Rheum,D3,3.2,no,yes,N
+abbasi-2012,10 Rheum,D3,3.3,probably_yes,yes,PY
+abbasi-2012,10 Rheum,D3,3.4,no_information,yes,NI
+abbasi-2012,10 Rheum,D4,4.1,no,yes,N
+abbasi-2012,10 Rheum,D4,4.2,no,yes,N
+abbasi-2012,10 Rheum,D4,4.3,yes,yes,Y
+abbasi-2012,10 Rheum,D4,4.4,yes,yes,Y
+abbasi-2012,10 Rheum,D4,4.5,probably_yes,yes,PY
+abbasi-2012,10 Rheum,D5,5.1,probably_no,yes,PN
+abbasi-2012,10 Rheum,D5,5.2,probably_yes,yes,PY
+abbasi-2012,10 Rheum,D5,5.3,probably_no,yes,PN
+aboelfadl-2022,10 Rheum,D1,1.1,yes,yes,Y
+aboelfadl-2022,10 Rheum,D1,1.2,probably_yes,yes,PY
+aboelfadl-2022,10 Rheum,D1,1.3,no,yes,N
+aboelfadl-2022,10 Rheum,D2,2.1,no,yes,N
+aboelfadl-2022,10 Rheum,D2,2.2,probably_no,yes,PN
+aboelfadl-2022,10 Rheum,D2,2.3,not_applicable,no,NA
+aboelfadl-2022,10 Rheum,D2,2.4,not_applicable,no,NA
+aboelfadl-2022,10 Rheum,D2,2.5,not_applicable,no,NA
+aboelfadl-2022,10 Rheum,D2,2.6,probably_no,yes,PN
+aboelfadl-2022,10 Rheum,D2,2.7,probably_no,yes,PN
+aboelfadl-2022,10 Rheum,D3,3.1,no,yes,N
+aboelfadl-2022,10 Rheum,D3,3.2,no,yes,N
+aboelfadl-2022,10 Rheum,D3,3.3,no_information,yes,NI
+aboelfadl-2022,10 Rheum,D3,3.4,probably_no,yes,PN
+aboelfadl-2022,10 Rheum,D4,4.1,no,yes,N
+aboelfadl-2022,10 Rheum,D4,4.2,no,yes,N
+aboelfadl-2022,10 Rheum,D4,4.3,no,yes,N
+aboelfadl-2022,10 Rheum,D4,4.4,not_applicable,no,NA
+aboelfadl-2022,10 Rheum,D4,4.5,not_applicable,no,NA
+aboelfadl-2022,10 Rheum,D5,5.1,probably_no,yes,PN
+aboelfadl-2022,10 Rheum,D5,5.2,probably_yes,yes,PY
+aboelfadl-2022,10 Rheum,D5,5.3,no,yes,N
+albert-2013,10 Rheum,D1,1.1,yes,yes,Y
+albert-2013,10 Rheum,D1,1.2,yes,yes,Y
+albert-2013,10 Rheum,D1,1.3,probably_no,yes,PN
+albert-2013,10 Rheum,D2,2.1,probably_no,yes,PN
+albert-2013,10 Rheum,D2,2.2,probably_no,yes,PN
+albert-2013,10 Rheum,D2,2.3,not_applicable,no,NA
+albert-2013,10 Rheum,D2,2.4,not_applicable,no,NA
+albert-2013,10 Rheum,D2,2.5,not_applicable,no,NA
+albert-2013,10 Rheum,D2,2.6,probably_yes,yes,PY
+albert-2013,10 Rheum,D2,2.7,not_applicable,no,NA
+albert-2013,10 Rheum,D3,3.1,no,yes,N
+albert-2013,10 Rheum,D3,3.2,no,yes,N
+albert-2013,10 Rheum,D3,3.3,probably_yes,yes,PY
+albert-2013,10 Rheum,D3,3.4,probably_yes,yes,PY
+albert-2013,10 Rheum,D4,4.1,no,yes,N
+albert-2013,10 Rheum,D4,4.2,no,yes,N
+albert-2013,10 Rheum,D4,4.3,probably_no,yes,PN
+albert-2013,10 Rheum,D4,4.4,not_applicable,no,NA
+albert-2013,10 Rheum,D4,4.5,not_applicable,no,NA
+albert-2013,10 Rheum,D5,5.1,no_information,yes,NI
+albert-2013,10 Rheum,D5,5.2,probably_no,yes,PN
+albert-2013,10 Rheum,D5,5.3,probably_no,yes,PN
+allen-2014,04 Neuro,D1,1.1,probably_yes,yes,PY
+allen-2014,04 Neuro,D1,1.2,probably_yes,yes,PY
+allen-2014,04 Neuro,D1,1.3,no,yes,N
+allen-2014,04 Neuro,D2,2.1,no,yes,N
+allen-2014,04 Neuro,D2,2.2,no,yes,N
+allen-2014,04 Neuro,D2,2.3,not_applicable,no,NA
+allen-2014,04 Neuro,D2,2.4,not_applicable,no,NA
+allen-2014,04 Neuro,D2,2.5,not_applicable,no,NA
+allen-2014,04 Neuro,D2,2.6,probably_yes,yes,PY
+allen-2014,04 Neuro,D2,2.7,not_applicable,no,NA
+allen-2014,04 Neuro,D3,3.1,probably_no,yes,PN
+allen-2014,04 Neuro,D3,3.2,probably_no,yes,PN
+allen-2014,04 Neuro,D3,3.3,yes,yes,Y
+allen-2014,04 Neuro,D3,3.4,probably_no,yes,PN
+allen-2014,04 Neuro,D4,4.1,no,yes,N
+allen-2014,04 Neuro,D4,4.2,no,yes,N
+allen-2014,04 Neuro,D4,4.3,not_applicable,no,NA
+allen-2014,04 Neuro,D4,4.4,not_applicable,no,NA
+allen-2014,04 Neuro,D4,4.5,not_applicable,no,NA
+allen-2014,04 Neuro,D5,5.1,probably_yes,yes,PY
+allen-2014,04 Neuro,D5,5.2,probably_no,yes,PN
+allen-2014,04 Neuro,D5,5.3,probably_no,yes,PN
+allsop-2014,05 Psych,D1,1.1,yes,yes,Y
+allsop-2014,05 Psych,D1,1.2,probably_yes,yes,PY
+allsop-2014,05 Psych,D1,1.3,probably_no,yes,PN
+allsop-2014,05 Psych,D2,2.1,no,yes,N
+allsop-2014,05 Psych,D2,2.2,no,yes,N
+allsop-2014,05 Psych,D2,2.3,not_applicable,no,NA
+allsop-2014,05 Psych,D2,2.4,not_applicable,no,NA
+allsop-2014,05 Psych,D2,2.5,not_applicable,no,NA
+allsop-2014,05 Psych,D2,2.6,yes,yes,Y
+allsop-2014,05 Psych,D2,2.7,not_applicable,no,NA
+allsop-2014,05 Psych,D3,3.1,no,yes,N
+allsop-2014,05 Psych,D3,3.2,probably_no,yes,PN
+allsop-2014,05 Psych,D3,3.3,yes,yes,Y
+allsop-2014,05 Psych,D3,3.4,probably_no,yes,PN
+allsop-2014,05 Psych,D4,4.1,no,yes,N
+allsop-2014,05 Psych,D4,4.2,no,yes,N
+allsop-2014,05 Psych,D4,4.3,no,yes,N
+allsop-2014,05 Psych,D4,4.4,probably_no,yes,PN
+allsop-2014,05 Psych,D4,4.5,not_applicable,no,NA
+allsop-2014,05 Psych,D5,5.1,no_information,yes,NI
+allsop-2014,05 Psych,D5,5.2,probably_no,yes,PN
+allsop-2014,05 Psych,D5,5.3,probably_no,yes,PN
+amini-2022,04 Neuro,D1,1.1,yes,yes,Y
+amini-2022,04 Neuro,D1,1.2,probably_yes,yes,PY
+amini-2022,04 Neuro,D1,1.3,no,yes,N
+amini-2022,04 Neuro,D2,2.1,no,yes,N
+amini-2022,04 Neuro,D2,2.2,no,yes,N
+amini-2022,04 Neuro,D2,2.3,not_applicable,no,NA
+amini-2022,04 Neuro,D2,2.4,not_applicable,no,NA
+amini-2022,04 Neuro,D2,2.5,not_applicable,no,NA
+amini-2022,04 Neuro,D2,2.6,yes,yes,Y
+amini-2022,04 Neuro,D2,2.7,not_applicable,no,NA
+amini-2022,04 Neuro,D3,3.1,no,yes,N
+amini-2022,04 Neuro,D3,3.2,no,yes,N
+amini-2022,04 Neuro,D3,3.3,probably_no,yes,PN
+amini-2022,04 Neuro,D3,3.4,not_applicable,no,NA
+amini-2022,04 Neuro,D4,4.1,no,yes,N
+amini-2022,04 Neuro,D4,4.2,no,yes,N
+amini-2022,04 Neuro,D4,4.3,probably_yes,yes,PY
+amini-2022,04 Neuro,D4,4.4,probably_no,yes,PN
+amini-2022,04 Neuro,D4,4.5,not_applicable,no,NA
+amini-2022,04 Neuro,D5,5.1,no_information,yes,NI
+amini-2022,04 Neuro,D5,5.2,probably_no,yes,PN
+amini-2022,04 Neuro,D5,5.3,probably_no,yes,PN
+an-2021,11 Surg,D1,1.1,probably_yes,yes,PY
+an-2021,11 Surg,D1,1.2,no_information,yes,NI
+an-2021,11 Surg,D1,1.3,probably_no,yes,PN
+an-2021,11 Surg,D2,2.1,probably_yes,yes,PY
+an-2021,11 Surg,D2,2.2,probably_yes,yes,PY
+an-2021,11 Surg,D2,2.3,probably_no,yes,PN
+an-2021,11 Surg,D2,2.4,not_applicable,no,NA
+an-2021,11 Surg,D2,2.5,not_applicable,no,NA
+an-2021,11 Surg,D2,2.6,probably_no,yes,PN
+an-2021,11 Surg,D2,2.7,probably_no,yes,PN
+an-2021,11 Surg,D3,3.1,no,yes,N
+an-2021,11 Surg,D3,3.2,no,yes,N
+an-2021,11 Surg,D3,3.3,probably_yes,yes,PY
+an-2021,11 Surg,D3,3.4,probably_no,yes,PN
+an-2021,11 Surg,D4,4.1,no,yes,N
+an-2021,11 Surg,D4,4.2,no,yes,N
+an-2021,11 Surg,D4,4.3,probably_no,yes,PN
+an-2021,11 Surg,D4,4.4,not_applicable,no,NA
+an-2021,11 Surg,D4,4.5,not_applicable,no,NA
+an-2021,11 Surg,D5,5.1,no,yes,N
+an-2021,11 Surg,D5,5.2,probably_no,yes,PN
+an-2021,11 Surg,D5,5.3,probably_no,yes,PN
+apalla-2013,04 Neuro,D1,1.1,yes,yes,Y
+apalla-2013,04 Neuro,D1,1.2,probably_yes,yes,PY
+apalla-2013,04 Neuro,D1,1.3,no,yes,N
+apalla-2013,04 Neuro,D2,2.1,no,yes,N
+apalla-2013,04 Neuro,D2,2.2,no,yes,N
+apalla-2013,04 Neuro,D2,2.3,not_applicable,no,NA
+apalla-2013,04 Neuro,D2,2.4,not_applicable,no,NA
+apalla-2013,04 Neuro,D2,2.5,not_applicable,no,NA
+apalla-2013,04 Neuro,D2,2.6,yes,yes,Y
+apalla-2013,04 Neuro,D2,2.7,not_applicable,no,NA
+apalla-2013,04 Neuro,D3,3.1,yes,yes,Y
+apalla-2013,04 Neuro,D3,3.2,not_applicable,no,NA
+apalla-2013,04 Neuro,D3,3.3,not_applicable,no,NA
+apalla-2013,04 Neuro,D3,3.4,not_applicable,no,NA
+apalla-2013,04 Neuro,D4,4.1,no,yes,N
+apalla-2013,04 Neuro,D4,4.2,no,yes,N
+apalla-2013,04 Neuro,D4,4.3,no,yes,N
+apalla-2013,04 Neuro,D4,4.4,not_applicable,no,NA
+apalla-2013,04 Neuro,D4,4.5,not_applicable,no,NA
+apalla-2013,04 Neuro,D5,5.1,probably_yes,yes,PY
+apalla-2013,04 Neuro,D5,5.2,probably_no,yes,PN
+apalla-2013,04 Neuro,D5,5.3,probably_no,yes,PN
+arezzo-2008,04 Neuro,D1,1.1,yes,yes,Y
+arezzo-2008,04 Neuro,D1,1.2,yes,yes,Y
+arezzo-2008,04 Neuro,D1,1.3,probably_no,yes,PN
+arezzo-2008,04 Neuro,D2,2.1,no,yes,N
+arezzo-2008,04 Neuro,D2,2.2,no,yes,N
+arezzo-2008,04 Neuro,D2,2.3,not_applicable,no,NA
+arezzo-2008,04 Neuro,D2,2.4,not_applicable,no,NA
+arezzo-2008,04 Neuro,D2,2.5,not_applicable,no,NA
+arezzo-2008,04 Neuro,D2,2.6,yes,yes,Y
+arezzo-2008,04 Neuro,D2,2.7,not_applicable,no,NA
+arezzo-2008,04 Neuro,D3,3.1,probably_no,yes,PN
+arezzo-2008,04 Neuro,D3,3.2,no,yes,N
+arezzo-2008,04 Neuro,D3,3.3,probably_yes,yes,PY
+arezzo-2008,04 Neuro,D3,3.4,probably_no,yes,PN
+arezzo-2008,04 Neuro,D3,3.5,not_applicable,no,NA
+arezzo-2008,04 Neuro,D4,4.1,no,yes,N
+arezzo-2008,04 Neuro,D4,4.2,no,yes,N
+arezzo-2008,04 Neuro,D4,4.3,probably_no,yes,PN
+arezzo-2008,04 Neuro,D4,4.4,not_applicable,no,NA
+arezzo-2008,04 Neuro,D4,4.5,not_applicable,no,NA
+arezzo-2008,04 Neuro,D5,5.1,no_information,yes,NI
+arezzo-2008,04 Neuro,D5,5.2,probably_no,yes,PN
+arezzo-2008,04 Neuro,D5,5.3,probably_no,yes,PN
+ascet,01 GenMed,D1,1.1,yes,yes,Y | Computerized random allocation
+ascet,01 GenMed,D1,1.2,probably_yes,yes,PY | Consecutively numbered nontranslucent envelopes
+ascet,01 GenMed,D1,1.3,no,yes,N | Groups were well balanced at baseline
+ascet,01 GenMed,D2,2.1,yes,yes,Y | Open-label trial (registry masking: none)
+ascet,01 GenMed,D2,2.2,yes,yes,"Y | Open-label trial, so personnel knew the assignments"
+ascet,01 GenMed,D2,2.3,probably_no,yes,"PN | Discontinuations and switches were mostly for new indications or adverse effects, not because of the trial context"
+ascet,01 GenMed,D2,2.4,not_applicable,no,NA | 
+ascet,01 GenMed,D2,2.5,not_applicable,no,NA | 
+ascet,01 GenMed,D2,2.6,yes,yes,Y | Intention-to-treat analysis
+ascet,01 GenMed,D2,2.7,not_applicable,no,NA | 
+ascet,01 GenMed,D3,3.1,yes,yes,Y | All 1001 patients followed up; those who missed the final visit had events recorded on request
+ascet,01 GenMed,D3,3.2,not_applicable,no,NA | 
+ascet,01 GenMed,D3,3.3,not_applicable,no,NA | 
+ascet,01 GenMed,D3,3.4,not_applicable,no,NA | 
+ascet,01 GenMed,D4,4.1,no,yes,"N | Hard clinical events, with international diagnostic criteria"
+ascet,01 GenMed,D4,4.2,no,yes,N | Same method of measurement in both arms
+ascet,01 GenMed,D4,4.3,no,yes,N | The endpoint committee had no access to treatment group
+ascet,01 GenMed,D4,4.4,not_applicable,no,NA | 
+ascet,01 GenMed,D4,4.5,not_applicable,no,NA | 
+ascet,01 GenMed,D5,5.1,probably_yes,yes,PY | Trial registered and design paper published in 2004
+ascet,01 GenMed,D5,5.2,probably_no,yes,PN | 
+ascet,01 GenMed,D5,5.3,probably_no,yes,PN | 
+ashar-2022,10 Rheum,D1,1.1,yes,yes,Y
+ashar-2022,10 Rheum,D1,1.2,yes,yes,Y
+ashar-2022,10 Rheum,D1,1.3,no,yes,N
+ashar-2022,10 Rheum,D2,2.1,yes,yes,Y
+ashar-2022,10 Rheum,D2,2.2,yes,yes,Y
+ashar-2022,10 Rheum,D2,2.3,probably_no,yes,PN
+ashar-2022,10 Rheum,D2,2.4,not_applicable,no,NA
+ashar-2022,10 Rheum,D2,2.5,not_applicable,no,NA
+ashar-2022,10 Rheum,D2,2.6,probably_yes,yes,PY
+ashar-2022,10 Rheum,D2,2.7,not_applicable,no,NA
+ashar-2022,10 Rheum,D3,3.1,no,yes,N
+ashar-2022,10 Rheum,D3,3.2,probably_no,yes,PN
+ashar-2022,10 Rheum,D3,3.3,probably_yes,yes,PY
+ashar-2022,10 Rheum,D3,3.4,probably_yes,yes,PY
+ashar-2022,10 Rheum,D4,4.1,no,yes,N
+ashar-2022,10 Rheum,D4,4.2,no,yes,N
+ashar-2022,10 Rheum,D4,4.3,yes,yes,Y
+ashar-2022,10 Rheum,D4,4.4,yes,yes,Y
+ashar-2022,10 Rheum,D4,4.5,probably_yes,yes,PY
+ashar-2022,10 Rheum,D5,5.1,probably_yes,yes,PY
+ashar-2022,10 Rheum,D5,5.2,no,yes,N
+ashar-2022,10 Rheum,D5,5.3,no,yes,N
+atli-2005,04 Neuro,D1,1.1,no_information,yes,NI
+atli-2005,04 Neuro,D1,1.2,no_information,yes,NI
+atli-2005,04 Neuro,D1,1.3,no,yes,N
+atli-2005,04 Neuro,D2,2.1,probably_no,yes,PN
+atli-2005,04 Neuro,D2,2.2,probably_no,yes,PN
+atli-2005,04 Neuro,D2,2.3,not_applicable,no,NA
+atli-2005,04 Neuro,D2,2.4,not_applicable,no,NA
+atli-2005,04 Neuro,D2,2.5,not_applicable,no,NA
+atli-2005,04 Neuro,D2,2.6,probably_yes,yes,PY
+atli-2005,04 Neuro,D2,2.7,not_applicable,no,NA
+atli-2005,04 Neuro,D3,3.1,no,yes,N
+atli-2005,04 Neuro,D3,3.2,no,yes,N
+atli-2005,04 Neuro,D3,3.3,yes,yes,Y
+atli-2005,04 Neuro,D3,3.4,probably_yes,yes,PY
+atli-2005,04 Neuro,D3,3.5,not_applicable,no,NA
+atli-2005,04 Neuro,D4,4.1,no,yes,N
+atli-2005,04 Neuro,D4,4.2,no,yes,N
+atli-2005,04 Neuro,D4,4.3,probably_no,yes,PN
+atli-2005,04 Neuro,D4,4.4,not_applicable,no,NA
+atli-2005,04 Neuro,D4,4.5,not_applicable,no,NA
+atli-2005,04 Neuro,D5,5.1,no,yes,N
+atli-2005,04 Neuro,D5,5.2,probably_yes,yes,PY
+atli-2005,04 Neuro,D5,5.3,probably_yes,yes,PY
+attal-2016,04 Neuro,D1,1.1,yes,yes,Y
+attal-2016,04 Neuro,D1,1.2,yes,yes,Y
+attal-2016,04 Neuro,D1,1.3,no,yes,N
+attal-2016,04 Neuro,D2,2.1,no,yes,N
+attal-2016,04 Neuro,D2,2.2,no,yes,N
+attal-2016,04 Neuro,D2,2.3,not_applicable,no,NA
+attal-2016,04 Neuro,D2,2.4,not_applicable,no,NA
+attal-2016,04 Neuro,D2,2.5,not_applicable,no,NA
+attal-2016,04 Neuro,D2,2.6,probably_yes,yes,PY
+attal-2016,04 Neuro,D2,2.7,not_applicable,no,NA
+attal-2016,04 Neuro,D3,3.1,probably_no,yes,PN
+attal-2016,04 Neuro,D3,3.2,probably_no,yes,PN
+attal-2016,04 Neuro,D3,3.3,yes,yes,Y
+attal-2016,04 Neuro,D3,3.4,probably_yes,yes,PY
+attal-2016,04 Neuro,D4,4.1,no,yes,N
+attal-2016,04 Neuro,D4,4.2,no,yes,N
+attal-2016,04 Neuro,D4,4.3,no,yes,N
+attal-2016,04 Neuro,D4,4.4,not_applicable,no,NA
+attal-2016,04 Neuro,D4,4.5,not_applicable,no,NA
+attal-2016,04 Neuro,D5,5.1,probably_yes,yes,PY
+attal-2016,04 Neuro,D5,5.2,probably_no,yes,PN
+attal-2016,04 Neuro,D5,5.3,probably_no,yes,PN
+attal-2021,04 Neuro,D1,1.1,yes,yes,Y
+attal-2021,04 Neuro,D1,1.2,yes,yes,Y
+attal-2021,04 Neuro,D1,1.3,no,yes,N
+attal-2021,04 Neuro,D2,2.1,no,yes,N
+attal-2021,04 Neuro,D2,2.2,no,yes,N
+attal-2021,04 Neuro,D2,2.3,not_applicable,no,NA
+attal-2021,04 Neuro,D2,2.4,not_applicable,no,NA
+attal-2021,04 Neuro,D2,2.5,not_applicable,no,NA
+attal-2021,04 Neuro,D2,2.6,yes,yes,Y
+attal-2021,04 Neuro,D2,2.7,not_applicable,no,NA
+attal-2021,04 Neuro,D3,3.1,no,yes,N
+attal-2021,04 Neuro,D3,3.2,no,yes,N
+attal-2021,04 Neuro,D3,3.3,yes,yes,Y
+attal-2021,04 Neuro,D3,3.4,probably_yes,yes,PY
+attal-2021,04 Neuro,D4,4.1,no,yes,N
+attal-2021,04 Neuro,D4,4.2,no,yes,N
+attal-2021,04 Neuro,D4,4.3,probably_no,yes,PN
+attal-2021,04 Neuro,D4,4.4,not_applicable,no,NA
+attal-2021,04 Neuro,D4,4.5,not_applicable,no,NA
+attal-2021,04 Neuro,D5,5.1,no_information,yes,NI
+attal-2021,04 Neuro,D5,5.2,probably_yes,yes,PY
+attal-2021,04 Neuro,D5,5.3,probably_no,yes,PN
+atwine-2020,09 ID,D1,1.1,yes,yes,Y
+atwine-2020,09 ID,D1,1.2,yes,yes,Y
+atwine-2020,09 ID,D1,1.3,probably_no,yes,PN
+atwine-2020,09 ID,D2,2.1,yes,yes,Y
+atwine-2020,09 ID,D2,2.2,yes,yes,Y
+atwine-2020,09 ID,D2,2.3,probably_no,yes,PN
+atwine-2020,09 ID,D2,2.4,not_applicable,no,NA
+atwine-2020,09 ID,D2,2.5,not_applicable,no,NA
+atwine-2020,09 ID,D2,2.6,yes,yes,Y
+atwine-2020,09 ID,D2,2.7,not_applicable,no,NA
+atwine-2020,09 ID,D3,3.1,probably_yes,yes,PY
+atwine-2020,09 ID,D3,3.2,not_applicable,no,NA
+atwine-2020,09 ID,D3,3.3,not_applicable,no,NA
+atwine-2020,09 ID,D3,3.4,not_applicable,no,NA
+atwine-2020,09 ID,D4,4.1,no,yes,N
+atwine-2020,09 ID,D4,4.2,probably_no,yes,PN
+atwine-2020,09 ID,D4,4.3,yes,yes,Y
+atwine-2020,09 ID,D4,4.4,no_information,yes,NI
+atwine-2020,09 ID,D4,4.5,not_applicable,no,NA
+atwine-2020,09 ID,D5,5.1,no_information,yes,NI
+atwine-2020,09 ID,D5,5.2,probably_no,yes,PN
+atwine-2020,09 ID,D5,5.3,probably_no,yes,PN
+award-1-2014,06 Gastro,D1,1.1,yes,yes,Y
+award-1-2014,06 Gastro,D1,1.2,yes,yes,Y
+award-1-2014,06 Gastro,D1,1.3,no,yes,N
+award-1-2014,06 Gastro,D2,2.1,probably_no,yes,PN
+award-1-2014,06 Gastro,D2,2.2,probably_no,yes,PN
+award-1-2014,06 Gastro,D2,2.3,not_applicable,no,NA
+award-1-2014,06 Gastro,D2,2.4,not_applicable,no,NA
+award-1-2014,06 Gastro,D2,2.5,not_applicable,no,NA
+award-1-2014,06 Gastro,D2,2.6,yes,yes,Y
+award-1-2014,06 Gastro,D2,2.7,not_applicable,no,NA
+award-1-2014,06 Gastro,D3,3.1,probably_yes,yes,PY
+award-1-2014,06 Gastro,D3,3.2,not_applicable,no,NA
+award-1-2014,06 Gastro,D3,3.3,not_applicable,no,NA
+award-1-2014,06 Gastro,D3,3.4,not_applicable,no,NA
+award-1-2014,06 Gastro,D4,4.1,no,yes,N
+award-1-2014,06 Gastro,D4,4.2,no,yes,N
+award-1-2014,06 Gastro,D4,4.3,no,yes,N
+award-1-2014,06 Gastro,D4,4.4,not_applicable,no,NA
+award-1-2014,06 Gastro,D4,4.5,not_applicable,no,NA
+award-1-2014,06 Gastro,D5,5.1,yes,yes,Y
+award-1-2014,06 Gastro,D5,5.2,no,yes,N
+award-1-2014,06 Gastro,D5,5.3,no,yes,N
+award-10-2018,06 Gastro,D1,1.1,yes,yes,Y
+award-10-2018,06 Gastro,D1,1.2,yes,yes,Y
+award-10-2018,06 Gastro,D1,1.3,no,yes,N
+award-10-2018,06 Gastro,D2,2.1,no,yes,N
+award-10-2018,06 Gastro,D2,2.2,no,yes,N
+award-10-2018,06 Gastro,D2,2.3,not_applicable,no,NA
+award-10-2018,06 Gastro,D2,2.4,not_applicable,no,NA
+award-10-2018,06 Gastro,D2,2.5,not_applicable,no,NA
+award-10-2018,06 Gastro,D2,2.6,yes,yes,Y
+award-10-2018,06 Gastro,D2,2.7,not_applicable,no,NA
+award-10-2018,06 Gastro,D3,3.1,yes,yes,Y
+award-10-2018,06 Gastro,D3,3.2,not_applicable,no,NA
+award-10-2018,06 Gastro,D3,3.3,not_applicable,no,NA
+award-10-2018,06 Gastro,D3,3.4,not_applicable,no,NA
+award-10-2018,06 Gastro,D4,4.1,no,yes,N
+award-10-2018,06 Gastro,D4,4.2,no,yes,N
+award-10-2018,06 Gastro,D4,4.3,not_applicable,no,NA
+award-10-2018,06 Gastro,D4,4.4,not_applicable,no,NA
+award-10-2018,06 Gastro,D4,4.5,not_applicable,no,NA
+award-10-2018,06 Gastro,D5,5.1,yes,yes,Y
+award-10-2018,06 Gastro,D5,5.2,no,yes,N
+award-10-2018,06 Gastro,D5,5.3,no,yes,N
+award-chn3-2023,06 Gastro,D1,1.1,yes,yes,Y
+award-chn3-2023,06 Gastro,D1,1.2,yes,yes,Y
+award-chn3-2023,06 Gastro,D1,1.3,no,yes,N
+award-chn3-2023,06 Gastro,D2,2.1,no,yes,N
+award-chn3-2023,06 Gastro,D2,2.2,no,yes,N
+award-chn3-2023,06 Gastro,D2,2.3,not_applicable,no,NA
+award-chn3-2023,06 Gastro,D2,2.4,not_applicable,no,NA
+award-chn3-2023,06 Gastro,D2,2.5,not_applicable,no,NA
+award-chn3-2023,06 Gastro,D2,2.6,yes,yes,Y
+award-chn3-2023,06 Gastro,D2,2.7,not_applicable,no,NA
+award-chn3-2023,06 Gastro,D3,3.1,yes,yes,Y
+award-chn3-2023,06 Gastro,D3,3.2,not_applicable,no,NA
+award-chn3-2023,06 Gastro,D3,3.3,not_applicable,no,NA
+award-chn3-2023,06 Gastro,D3,3.4,not_applicable,no,NA
+award-chn3-2023,06 Gastro,D4,4.1,no,yes,N
+award-chn3-2023,06 Gastro,D4,4.2,no,yes,N
+award-chn3-2023,06 Gastro,D4,4.3,no,yes,N
+award-chn3-2023,06 Gastro,D4,4.4,not_applicable,no,NA
+award-chn3-2023,06 Gastro,D4,4.5,not_applicable,no,NA
+award-chn3-2023,06 Gastro,D5,5.1,yes,yes,Y
+award-chn3-2023,06 Gastro,D5,5.2,no,yes,N
+award-chn3-2023,06 Gastro,D5,5.3,no,yes,N
+bagg-2022,10 Rheum,D1,1.1,yes,yes,Y
+bagg-2022,10 Rheum,D1,1.2,yes,yes,Y
+bagg-2022,10 Rheum,D1,1.3,no,yes,N
+bagg-2022,10 Rheum,D2,2.1,probably_no,yes,PN
+bagg-2022,10 Rheum,D2,2.2,yes,yes,Y
+bagg-2022,10 Rheum,D2,2.3,probably_no,yes,PN
+bagg-2022,10 Rheum,D2,2.4,not_applicable,no,NA
+bagg-2022,10 Rheum,D2,2.5,not_applicable,no,NA
+bagg-2022,10 Rheum,D2,2.6,yes,yes,Y
+bagg-2022,10 Rheum,D2,2.7,not_applicable,no,NA
+bagg-2022,10 Rheum,D3,3.1,probably_yes,yes,PY
+bagg-2022,10 Rheum,D3,3.2,not_applicable,no,NA
+bagg-2022,10 Rheum,D3,3.3,not_applicable,no,NA
+bagg-2022,10 Rheum,D3,3.4,not_applicable,no,NA
+bagg-2022,10 Rheum,D4,4.1,no,yes,N
+bagg-2022,10 Rheum,D4,4.2,no,yes,N
+bagg-2022,10 Rheum,D4,4.3,probably_no,yes,PN
+bagg-2022,10 Rheum,D4,4.4,not_applicable,no,NA
+bagg-2022,10 Rheum,D4,4.5,not_applicable,no,NA
+bagg-2022,10 Rheum,D5,5.1,yes,yes,Y
+bagg-2022,10 Rheum,D5,5.2,probably_no,yes,PN
+bagg-2022,10 Rheum,D5,5.3,probably_no,yes,PN
+baillard-2006,07 PulmCC,D1,1.1,yes,yes,Y
+baillard-2006,07 PulmCC,D1,1.2,yes,yes,Y
+baillard-2006,07 PulmCC,D1,1.3,probably_no,yes,PN
+baillard-2006,07 PulmCC,D2,2.1,yes,yes,Y
+baillard-2006,07 PulmCC,D2,2.2,yes,yes,Y
+baillard-2006,07 PulmCC,D2,2.3,probably_no,yes,PN
+baillard-2006,07 PulmCC,D2,2.4,not_applicable,no,NA
+baillard-2006,07 PulmCC,D2,2.5,not_applicable,no,NA
+baillard-2006,07 PulmCC,D2,2.6,probably_no,yes,PN
+baillard-2006,07 PulmCC,D2,2.7,probably_no,yes,PN
+baillard-2006,07 PulmCC,D3,3.1,probably_no,yes,PN
+baillard-2006,07 PulmCC,D3,3.2,probably_yes,yes,PY
+baillard-2006,07 PulmCC,D3,3.3,not_applicable,no,NA
+baillard-2006,07 PulmCC,D3,3.4,not_applicable,no,NA
+baillard-2006,07 PulmCC,D4,4.1,no,yes,N
+baillard-2006,07 PulmCC,D4,4.2,no,yes,N
+baillard-2006,07 PulmCC,D4,4.3,yes,yes,Y
+baillard-2006,07 PulmCC,D4,4.4,probably_no,yes,PN
+baillard-2006,07 PulmCC,D4,4.5,not_applicable,no,NA
+baillard-2006,07 PulmCC,D5,5.1,no_information,yes,NI
+baillard-2006,07 PulmCC,D5,5.2,probably_no,yes,PN
+baillard-2006,07 PulmCC,D5,5.3,probably_no,yes,PN
+baillard-2018,07 PulmCC,D1,1.1,yes,yes,Y
+baillard-2018,07 PulmCC,D1,1.2,yes,yes,Y
+baillard-2018,07 PulmCC,D1,1.3,no,yes,N
+baillard-2018,07 PulmCC,D2,2.1,yes,yes,Y
+baillard-2018,07 PulmCC,D2,2.2,yes,yes,Y
+baillard-2018,07 PulmCC,D2,2.3,probably_no,yes,PN
+baillard-2018,07 PulmCC,D2,2.4,not_applicable,no,NA
+baillard-2018,07 PulmCC,D2,2.5,not_applicable,no,NA
+baillard-2018,07 PulmCC,D2,2.6,yes,yes,Y
+baillard-2018,07 PulmCC,D2,2.7,not_applicable,no,NA
+baillard-2018,07 PulmCC,D3,3.1,probably_yes,yes,PY
+baillard-2018,07 PulmCC,D3,3.2,not_applicable,no,NA
+baillard-2018,07 PulmCC,D3,3.3,not_applicable,no,NA
+baillard-2018,07 PulmCC,D3,3.4,not_applicable,no,NA
+baillard-2018,07 PulmCC,D4,4.1,no,yes,N
+baillard-2018,07 PulmCC,D4,4.2,no,yes,N
+baillard-2018,07 PulmCC,D4,4.3,not_applicable,no,NA
+baillard-2018,07 PulmCC,D4,4.4,not_applicable,no,NA
+baillard-2018,07 PulmCC,D4,4.5,not_applicable,no,NA
+baillard-2018,07 PulmCC,D5,5.1,probably_yes,yes,PY
+baillard-2018,07 PulmCC,D5,5.2,no,yes,N
+baillard-2018,07 PulmCC,D5,5.3,no,yes,N
+banovic26-avatar-2024,02 Cardio,D1,1.1,yes,yes,Y
+banovic26-avatar-2024,02 Cardio,D1,1.2,yes,yes,Y
+banovic26-avatar-2024,02 Cardio,D1,1.3,probably_no,yes,PN
+banovic26-avatar-2024,02 Cardio,D2,2.1,yes,yes,Y
+banovic26-avatar-2024,02 Cardio,D2,2.2,yes,yes,Y
+banovic26-avatar-2024,02 Cardio,D2,2.3,probably_no,yes,PN
+banovic26-avatar-2024,02 Cardio,D2,2.4,not_applicable,no,NA
+banovic26-avatar-2024,02 Cardio,D2,2.5,not_applicable,no,NA
+banovic26-avatar-2024,02 Cardio,D2,2.6,yes,yes,Y
+banovic26-avatar-2024,02 Cardio,D2,2.7,not_applicable,no,NA
+banovic26-avatar-2024,02 Cardio,D3,3.1,yes,yes,Y
+banovic26-avatar-2024,02 Cardio,D3,3.2,not_applicable,no,NA
+banovic26-avatar-2024,02 Cardio,D3,3.3,not_applicable,no,NA
+banovic26-avatar-2024,02 Cardio,D3,3.4,not_applicable,no,NA
+banovic26-avatar-2024,02 Cardio,D4,4.1,no,yes,N
+banovic26-avatar-2024,02 Cardio,D4,4.2,no,yes,N
+banovic26-avatar-2024,02 Cardio,D4,4.3,not_applicable,no,NA
+banovic26-avatar-2024,02 Cardio,D4,4.4,not_applicable,no,NA
+banovic26-avatar-2024,02 Cardio,D4,4.5,not_applicable,no,NA
+banovic26-avatar-2024,02 Cardio,D5,5.1,probably_yes,yes,PY
+banovic26-avatar-2024,02 Cardio,D5,5.2,no,yes,N
+banovic26-avatar-2024,02 Cardio,D5,5.3,no,yes,N
+barratt-2024,14 Neph,D1,1.1,yes,yes,Y
+barratt-2024,14 Neph,D1,1.2,yes,yes,Y
+barratt-2024,14 Neph,D1,1.3,probably_no,yes,PN
+barratt-2024,14 Neph,D2,2.1,no,yes,N
+barratt-2024,14 Neph,D2,2.2,no,yes,N
+barratt-2024,14 Neph,D2,2.3,not_applicable,no,NA
+barratt-2024,14 Neph,D2,2.4,not_applicable,no,NA
+barratt-2024,14 Neph,D2,2.5,not_applicable,no,NA
+barratt-2024,14 Neph,D2,2.6,yes,yes,Y
+barratt-2024,14 Neph,D2,2.7,not_applicable,no,NA
+barratt-2024,14 Neph,D3,3.1,yes,yes,Y
+barratt-2024,14 Neph,D3,3.2,not_applicable,no,NA
+barratt-2024,14 Neph,D3,3.3,not_applicable,no,NA
+barratt-2024,14 Neph,D3,3.4,not_applicable,no,NA
+barratt-2024,14 Neph,D4,4.1,no,yes,N
+barratt-2024,14 Neph,D4,4.2,no,yes,N
+barratt-2024,14 Neph,D4,4.3,no,yes,N
+barratt-2024,14 Neph,D4,4.4,not_applicable,no,NA
+barratt-2024,14 Neph,D4,4.5,not_applicable,no,NA
+barratt-2024,14 Neph,D5,5.1,yes,yes,Y
+barratt-2024,14 Neph,D5,5.2,no,yes,N
+barratt-2024,14 Neph,D5,5.3,no,yes,N
+bausys-2023,11 Surg,D1,1.1,yes,yes,Y
+bausys-2023,11 Surg,D1,1.2,yes,yes,Y
+bausys-2023,11 Surg,D1,1.3,no,yes,N
+bausys-2023,11 Surg,D2,2.1,yes,yes,Y
+bausys-2023,11 Surg,D2,2.2,yes,yes,Y
+bausys-2023,11 Surg,D2,2.3,probably_no,yes,PN
+bausys-2023,11 Surg,D2,2.4,not_applicable,no,NA
+bausys-2023,11 Surg,D2,2.5,not_applicable,no,NA
+bausys-2023,11 Surg,D2,2.6,probably_yes,yes,PY
+bausys-2023,11 Surg,D2,2.7,not_applicable,no,NA
+bausys-2023,11 Surg,D3,3.1,no,yes,N
+bausys-2023,11 Surg,D3,3.2,not_applicable,no,NA
+bausys-2023,11 Surg,D3,3.3,not_applicable,no,NA
+bausys-2023,11 Surg,D3,3.4,not_applicable,no,NA
+bausys-2023,11 Surg,D4,4.1,no,yes,N
+bausys-2023,11 Surg,D4,4.2,no,yes,N
+bausys-2023,11 Surg,D4,4.3,no,yes,N
+bausys-2023,11 Surg,D4,4.4,not_applicable,no,NA
+bausys-2023,11 Surg,D4,4.5,not_applicable,no,NA
+bausys-2023,11 Surg,D5,5.1,yes,yes,Y
+bausys-2023,11 Surg,D5,5.2,no,yes,N
+bausys-2023,11 Surg,D5,5.3,no,yes,N
+becker-2015,12 ObGyn,D1,1.1,no_information,yes,NI
+becker-2015,12 ObGyn,D1,1.2,no_information,yes,NI
+becker-2015,12 ObGyn,D1,1.3,probably_no,yes,PN
+becker-2015,12 ObGyn,D2,2.1,yes,yes,Y
+becker-2015,12 ObGyn,D2,2.2,yes,yes,Y
+becker-2015,12 ObGyn,D2,2.3,probably_no,yes,PN
+becker-2015,12 ObGyn,D2,2.4,not_applicable,no,NA
+becker-2015,12 ObGyn,D2,2.5,not_applicable,no,NA
+becker-2015,12 ObGyn,D2,2.6,probably_no,yes,PN
+becker-2015,12 ObGyn,D2,2.7,probably_yes,yes,PY
+becker-2015,12 ObGyn,D3,3.1,no,yes,N
+becker-2015,12 ObGyn,D3,3.2,no,yes,N
+becker-2015,12 ObGyn,D3,3.3,probably_yes,yes,PY
+becker-2015,12 ObGyn,D3,3.4,probably_yes,yes,PY
+becker-2015,12 ObGyn,D4,4.1,no,yes,N
+becker-2015,12 ObGyn,D4,4.2,no,yes,N
+becker-2015,12 ObGyn,D4,4.3,no_information,yes,NI
+becker-2015,12 ObGyn,D4,4.4,probably_no,yes,PN
+becker-2015,12 ObGyn,D4,4.5,not_applicable,no,NA
+becker-2015,12 ObGyn,D5,5.1,no,yes,N
+becker-2015,12 ObGyn,D5,5.2,probably_no,yes,PN
+becker-2015,12 ObGyn,D5,5.3,probably_no,yes,PN
+beerendonk-1996,12 ObGyn,D1,1.1,no_information,yes,NI
+beerendonk-1996,12 ObGyn,D1,1.2,no_information,yes,NI
+beerendonk-1996,12 ObGyn,D1,1.3,probably_no,yes,PN
+beerendonk-1996,12 ObGyn,D2,2.1,yes,yes,Y
+beerendonk-1996,12 ObGyn,D2,2.2,yes,yes,Y
+beerendonk-1996,12 ObGyn,D2,2.3,probably_no,yes,PN
+beerendonk-1996,12 ObGyn,D2,2.4,not_applicable,no,NA
+beerendonk-1996,12 ObGyn,D2,2.5,not_applicable,no,NA
+beerendonk-1996,12 ObGyn,D2,2.6,probably_no,yes,PN
+beerendonk-1996,12 ObGyn,D2,2.7,probably_no,yes,PN
+beerendonk-1996,12 ObGyn,D3,3.1,probably_yes,yes,PY
+beerendonk-1996,12 ObGyn,D3,3.2,not_applicable,no,NA
+beerendonk-1996,12 ObGyn,D3,3.3,not_applicable,no,NA
+beerendonk-1996,12 ObGyn,D3,3.4,not_applicable,no,NA
+beerendonk-1996,12 ObGyn,D4,4.1,no,yes,N
+beerendonk-1996,12 ObGyn,D4,4.2,probably_no,yes,PN
+beerendonk-1996,12 ObGyn,D4,4.3,probably_yes,yes,PY
+beerendonk-1996,12 ObGyn,D4,4.4,probably_no,yes,PN
+beerendonk-1996,12 ObGyn,D4,4.5,not_applicable,no,NA
+beerendonk-1996,12 ObGyn,D5,5.1,no_information,yes,NI
+beerendonk-1996,12 ObGyn,D5,5.2,probably_no,yes,PN
+beerendonk-1996,12 ObGyn,D5,5.3,probably_no,yes,PN
+beerendonk-1999,12 ObGyn,D1,1.1,no_information,yes,NI
+beerendonk-1999,12 ObGyn,D1,1.2,no_information,yes,NI
+beerendonk-1999,12 ObGyn,D1,1.3,probably_no,yes,PN
+beerendonk-1999,12 ObGyn,D2,2.1,yes,yes,Y
+beerendonk-1999,12 ObGyn,D2,2.2,yes,yes,Y
+beerendonk-1999,12 ObGyn,D2,2.3,probably_no,yes,PN
+beerendonk-1999,12 ObGyn,D2,2.4,not_applicable,no,NA
+beerendonk-1999,12 ObGyn,D2,2.5,not_applicable,no,NA
+beerendonk-1999,12 ObGyn,D2,2.6,no,yes,N
+beerendonk-1999,12 ObGyn,D2,2.7,yes,yes,Y
+beerendonk-1999,12 ObGyn,D3,3.1,no,yes,N
+beerendonk-1999,12 ObGyn,D3,3.2,no,yes,N
+beerendonk-1999,12 ObGyn,D3,3.3,yes,yes,Y
+beerendonk-1999,12 ObGyn,D3,3.4,probably_yes,yes,PY
+beerendonk-1999,12 ObGyn,D4,4.1,no,yes,N
+beerendonk-1999,12 ObGyn,D4,4.2,no,yes,N
+beerendonk-1999,12 ObGyn,D4,4.3,no,yes,N
+beerendonk-1999,12 ObGyn,D4,4.4,not_applicable,no,NA
+beerendonk-1999,12 ObGyn,D4,4.5,not_applicable,no,NA
+beerendonk-1999,12 ObGyn,D5,5.1,no_information,yes,NI
+beerendonk-1999,12 ObGyn,D5,5.2,probably_no,yes,PN
+beerendonk-1999,12 ObGyn,D5,5.3,probably_no,yes,PN
+bendix-1996,10 Rheum,D1,1.1,probably_yes,yes,PY
+bendix-1996,10 Rheum,D1,1.2,no_information,yes,NI
+bendix-1996,10 Rheum,D1,1.3,probably_no,yes,PN
+bendix-1996,10 Rheum,D2,2.1,yes,yes,Y
+bendix-1996,10 Rheum,D2,2.2,yes,yes,Y
+bendix-1996,10 Rheum,D2,2.3,probably_no,yes,PN
+bendix-1996,10 Rheum,D2,2.4,not_applicable,no,NA
+bendix-1996,10 Rheum,D2,2.5,not_applicable,no,NA
+bendix-1996,10 Rheum,D2,2.6,no,yes,N
+bendix-1996,10 Rheum,D2,2.7,yes,yes,Y
+bendix-1996,10 Rheum,D3,3.1,no,yes,N
+bendix-1996,10 Rheum,D3,3.2,no,yes,N
+bendix-1996,10 Rheum,D3,3.3,yes,yes,Y
+bendix-1996,10 Rheum,D3,3.4,probably_yes,yes,PY
+bendix-1996,10 Rheum,D4,4.1,no,yes,N
+bendix-1996,10 Rheum,D4,4.2,probably_no,yes,PN
+bendix-1996,10 Rheum,D4,4.3,not_applicable,no,NA
+bendix-1996,10 Rheum,D4,4.4,not_applicable,no,NA
+bendix-1996,10 Rheum,D4,4.5,not_applicable,no,NA
+bendix-1996,10 Rheum,D5,5.1,no_information,yes,NI
+bendix-1996,10 Rheum,D5,5.2,probably_no,yes,PN
+bendix-1996,10 Rheum,D5,5.3,probably_no,yes,PN
+bendix-2000,10 Rheum,D1,1.1,probably_yes,yes,PY
+bendix-2000,10 Rheum,D1,1.2,no_information,yes,NI
+bendix-2000,10 Rheum,D1,1.3,probably_no,yes,PN
+bendix-2000,10 Rheum,D2,2.1,yes,yes,Y
+bendix-2000,10 Rheum,D2,2.2,yes,yes,Y
+bendix-2000,10 Rheum,D2,2.3,probably_no,yes,PN
+bendix-2000,10 Rheum,D2,2.4,not_applicable,no,NA
+bendix-2000,10 Rheum,D2,2.5,not_applicable,no,NA
+bendix-2000,10 Rheum,D2,2.6,no,yes,N
+bendix-2000,10 Rheum,D2,2.7,probably_yes,yes,PY
+bendix-2000,10 Rheum,D3,3.1,no,yes,N
+bendix-2000,10 Rheum,D3,3.2,no,yes,N
+bendix-2000,10 Rheum,D3,3.3,yes,yes,Y
+bendix-2000,10 Rheum,D3,3.4,probably_yes,yes,PY
+bendix-2000,10 Rheum,D4,4.1,no,yes,N
+bendix-2000,10 Rheum,D4,4.2,no,yes,N
+bendix-2000,10 Rheum,D4,4.3,yes,yes,Y
+bendix-2000,10 Rheum,D4,4.4,probably_yes,yes,PY
+bendix-2000,10 Rheum,D4,4.5,probably_yes,yes,PY
+bendix-2000,10 Rheum,D5,5.1,no_information,yes,NI
+bendix-2000,10 Rheum,D5,5.2,no,yes,N
+bendix-2000,10 Rheum,D5,5.3,no,yes,N
+bente-2014,11 Surg,D1,1.1,probably_yes,yes,PY
+bente-2014,11 Surg,D1,1.2,probably_yes,yes,PY
+bente-2014,11 Surg,D1,1.3,no,yes,N
+bente-2014,11 Surg,D2,2.1,yes,yes,Y
+bente-2014,11 Surg,D2,2.2,yes,yes,Y
+bente-2014,11 Surg,D2,2.3,probably_no,yes,PN
+bente-2014,11 Surg,D2,2.4,not_applicable,no,NA
+bente-2014,11 Surg,D2,2.5,not_applicable,no,NA
+bente-2014,11 Surg,D2,2.6,probably_no,yes,PN
+bente-2014,11 Surg,D2,2.7,probably_yes,yes,PY
+bente-2014,11 Surg,D3,3.1,no,yes,N
+bente-2014,11 Surg,D3,3.2,no,yes,N
+bente-2014,11 Surg,D3,3.3,probably_yes,yes,PY
+bente-2014,11 Surg,D3,3.4,probably_no,yes,PN
+bente-2014,11 Surg,D4,4.1,no,yes,N
+bente-2014,11 Surg,D4,4.2,no,yes,N
+bente-2014,11 Surg,D4,4.3,yes,yes,Y
+bente-2014,11 Surg,D4,4.4,probably_yes,yes,PY
+bente-2014,11 Surg,D4,4.5,probably_no,yes,PN
+bente-2014,11 Surg,D5,5.1,probably_yes,yes,PY
+bente-2014,11 Surg,D5,5.2,no,yes,N
+bente-2014,11 Surg,D5,5.3,no,yes,N
+boedt-2023,12 ObGyn,D1,1.1,yes,yes,Y
+boedt-2023,12 ObGyn,D1,1.2,probably_yes,yes,PY
+boedt-2023,12 ObGyn,D1,1.3,probably_no,yes,PN
+boedt-2023,12 ObGyn,D2,2.1,yes,yes,Y
+boedt-2023,12 ObGyn,D2,2.2,yes,yes,Y
+boedt-2023,12 ObGyn,D2,2.3,probably_no,yes,PN
+boedt-2023,12 ObGyn,D2,2.4,not_applicable,no,NA
+boedt-2023,12 ObGyn,D2,2.5,not_applicable,no,NA
+boedt-2023,12 ObGyn,D2,2.6,yes,yes,Y
+boedt-2023,12 ObGyn,D2,2.7,not_applicable,no,NA
+boedt-2023,12 ObGyn,D3,3.1,probably_yes,yes,PY
+boedt-2023,12 ObGyn,D3,3.2,not_applicable,no,NA
+boedt-2023,12 ObGyn,D3,3.3,not_applicable,no,NA
+boedt-2023,12 ObGyn,D3,3.4,not_applicable,no,NA
+boedt-2023,12 ObGyn,D4,4.1,no,yes,N
+boedt-2023,12 ObGyn,D4,4.2,probably_no,yes,PN
+boedt-2023,12 ObGyn,D4,4.3,probably_yes,yes,PY
+boedt-2023,12 ObGyn,D4,4.4,probably_no,yes,PN
+boedt-2023,12 ObGyn,D4,4.5,not_applicable,no,NA
+boedt-2023,12 ObGyn,D5,5.1,probably_no,yes,PN
+boedt-2023,12 ObGyn,D5,5.2,probably_no,yes,PN
+boedt-2023,12 ObGyn,D5,5.3,probably_no,yes,PN
+boeree-2017,09 ID,D1,1.1,yes,yes,Y | Central web-based algorithm with an 80% random element for minimisation.
+boeree-2017,09 ID,D1,1.2,yes,yes,"Y | Central allocation, so the sequence was concealed."
+boeree-2017,09 ID,D1,1.3,no,yes,N | Baseline characteristics (Table 1) are balanced across arms.
+boeree-2017,09 ID,D2,2.1,yes,yes,Y | Open-label. Orange discolouration of body fluids meant masking was not possible.
+boeree-2017,09 ID,D2,2.2,yes,yes,Y | Clinicians and investigators knew the allocation.
+boeree-2017,09 ID,D2,2.3,probably_no,yes,PN | Nothing suggests trial-context deviations. Visit and monitoring schedules were the same for all arms.
+boeree-2017,09 ID,D2,2.4,not_applicable,no,"NA | Not asked, because 2.3 was PN."
+boeree-2017,09 ID,D2,2.5,not_applicable,no,"NA | Not asked, because 2.3 was PN."
+boeree-2017,09 ID,D2,2.6,probably_yes,yes,PY | Analysis covered all who started treatment (365 of 368 randomised). The 3 excluded were randomised in error and never treated.
+boeree-2017,09 ID,D2,2.7,not_applicable,no,"NA | Not asked, because 2.6 was PY."
+boeree-2017,09 ID,D3,3.1,probably_yes,yes,PY | AE data cover essentially all randomised patients (365 of 368). The 3 omitted were never treated.
+boeree-2017,09 ID,D3,3.2,not_applicable,no,"NA | Not asked, because 3.1 was PY."
+boeree-2017,09 ID,D3,3.3,not_applicable,no,"NA | Not asked, because 3.1 was PY."
+boeree-2017,09 ID,D3,3.4,not_applicable,no,"NA | Not asked, because 3.1 was PY."
+boeree-2017,09 ID,D4,4.1,no,yes,"N | CTCAE 4.03 is a standard instrument, and AEs were collected on the same schedule in all arms."
+boeree-2017,09 ID,D4,4.2,probably_no,yes,"PN | Same schedule of visits, labs and ECGs in all arms."
+boeree-2017,09 ID,D4,4.3,yes,yes,Y | Open-label. Only laboratory and ECG staff were blinded. Investigators who grade AEs and seriousness knew the regimen.
+boeree-2017,09 ID,D4,4.4,no_information,yes,"NI | Grade 3 or higher and SAEs are fairly objective, but severity and relatedness involve clinician judgement. Higher-dose rifampicin and moxifloxacin arms had expected toxicities."
+boeree-2017,09 ID,D4,4.5,probably_no,yes,"PN | Rates were similar across arms, and the control arm was not lower. This is not clearly likely."
+boeree-2017,09 ID,D5,5.1,probably_yes,yes,"PY | The trial was registered before it started (Dec 2012), and the paper describes a prespecified descriptive safety analysis."
+boeree-2017,09 ID,D5,5.2,probably_no,yes,"PN | No sign of selection among measurements. AEs were reported overall, by grade, by SOC, and as SAEs and deaths."
+boeree-2017,09 ID,D5,5.3,probably_no,yes,PN | No sign of selection among analyses. Counts are descriptive and consistent between Table 4 and Table S3.
+cadet,01 GenMed,D1,1.1,probably_yes,yes,PY
+cadet,01 GenMed,D1,1.2,no_information,yes,NI
+cadet,01 GenMed,D1,1.3,probably_no,yes,PN
+cadet,01 GenMed,D2,2.1,no,yes,N
+cadet,01 GenMed,D2,2.2,no,yes,N
+cadet,01 GenMed,D2,2.3,probably_no,yes,PN
+cadet,01 GenMed,D2,2.4,not_applicable,no,NA
+cadet,01 GenMed,D2,2.5,not_applicable,no,NA
+cadet,01 GenMed,D2,2.6,probably_yes,yes,PY
+cadet,01 GenMed,D2,2.7,probably_no,yes,PN
+cadet,01 GenMed,D3,3.1,no,yes,N
+cadet,01 GenMed,D3,3.2,no,yes,N
+cadet,01 GenMed,D3,3.3,probably_yes,yes,PY
+cadet,01 GenMed,D3,3.4,probably_no,yes,PN
+cadet,01 GenMed,D4,4.1,no,yes,N
+cadet,01 GenMed,D4,4.2,no,yes,N
+cadet,01 GenMed,D4,4.3,not_applicable,no,NA
+cadet,01 GenMed,D4,4.4,not_applicable,no,NA
+cadet,01 GenMed,D4,4.5,not_applicable,no,NA
+cadet,01 GenMed,D5,5.1,probably_yes,yes,PY
+cadet,01 GenMed,D5,5.2,probably_no,yes,PN
+cadet,01 GenMed,D5,5.3,probably_no,yes,PN
+canvas-program,01 GenMed (alternate),D1,1.1,yes,yes,Y
+canvas-program,01 GenMed (alternate),D1,1.2,yes,yes,Y
+canvas-program,01 GenMed (alternate),D1,1.3,no,yes,N
+canvas-program,01 GenMed (alternate),D2,2.1,no,yes,N
+canvas-program,01 GenMed (alternate),D2,2.2,no,yes,N
+canvas-program,01 GenMed (alternate),D2,2.3,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D2,2.4,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D2,2.5,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D2,2.6,yes,yes,Y
+canvas-program,01 GenMed (alternate),D2,2.7,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D3,3.1,yes,yes,Y
+canvas-program,01 GenMed (alternate),D3,3.2,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D3,3.3,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D3,3.4,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D4,4.1,no,yes,N
+canvas-program,01 GenMed (alternate),D4,4.2,no,yes,N
+canvas-program,01 GenMed (alternate),D4,4.3,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D4,4.4,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D4,4.5,not_applicable,no,NA
+canvas-program,01 GenMed (alternate),D5,5.1,no_information,yes,NI
+canvas-program,01 GenMed (alternate),D5,5.2,no,yes,N
+canvas-program,01 GenMed (alternate),D5,5.3,no,yes,N
+caprie,01 GenMed,D1,1.1,yes,yes,"Y | Computer-generated balanced blocks of four, stratified by centre and disease subgroup."
+caprie,01 GenMed,D1,1.2,yes,yes,Y | Code held centrally and deposited with a public notary. Packs were pre-packaged in cartons and used sequentially.
+caprie,01 GenMed,D1,1.3,no,yes,N | Baseline characteristics were well balanced (Table 4).
+caprie,01 GenMed,D2,2.1,no,yes,N | Identical double-dummy blister packs.
+caprie,01 GenMed,D2,2.2,no,yes,"N | Investigators were blinded. Only 21 code breaks (0.11%) occurred, and an audit of code-break labels found no unreported unblinding."
+caprie,01 GenMed,D2,2.3,not_applicable,no,NA | 
+caprie,01 GenMed,D2,2.4,not_applicable,no,NA | 
+caprie,01 GenMed,D2,2.5,not_applicable,no,NA | 
+caprie,01 GenMed,D2,2.6,yes,yes,Y | The primary analysis was intention-to-treat on all randomised patients.
+caprie,01 GenMed,D2,2.7,not_applicable,no,NA | 
+caprie,01 GenMed,D3,3.1,yes,yes,"Y | Only 42 patients (0.22%) were lost to follow-up, and they were censored at last contact."
+caprie,01 GenMed,D3,3.2,not_applicable,no,NA | 
+caprie,01 GenMed,D3,3.3,not_applicable,no,NA | 
+caprie,01 GenMed,D3,3.4,not_applicable,no,NA | 
+caprie,01 GenMed,D4,4.1,no,yes,"N | Outcomes were ascertained the same way in both arms, with standardised definitions."
+caprie,01 GenMed,D4,4.2,no,yes,N | The method of measurement did not differ between groups.
+caprie,01 GenMed,D4,4.3,no,yes,"N | Events were validated independently by two Central Validation Committee members, who were blinded to allocation."
+caprie,01 GenMed,D4,4.4,not_applicable,no,NA | 
+caprie,01 GenMed,D4,4.5,not_applicable,no,NA | 
+caprie,01 GenMed,D5,5.1,probably_yes,yes,PY | The primary outcome cluster and the unadjusted intention-to-treat analysis were pre-specified in the methods.
+caprie,01 GenMed,D5,5.2,probably_no,yes,PN | Only the pre-specified outcome cluster was reported. The interim analyses were rule-based and run by an independent centre.
+caprie,01 GenMed,D5,5.3,probably_no,yes,"PN | The primary result was reported for all patients, with subgroup results shown separately and not selectively."
+castoldi-2020,15 Ortho,D1,1.1,probably_yes,yes,PY
+castoldi-2020,15 Ortho,D1,1.2,no_information,yes,NI
+castoldi-2020,15 Ortho,D1,1.3,no,yes,N
+castoldi-2020,15 Ortho,D2,2.1,yes,yes,Y
+castoldi-2020,15 Ortho,D2,2.2,yes,yes,Y
+castoldi-2020,15 Ortho,D2,2.3,probably_no,yes,PN
+castoldi-2020,15 Ortho,D2,2.4,not_applicable,no,NA
+castoldi-2020,15 Ortho,D2,2.5,not_applicable,no,NA
+castoldi-2020,15 Ortho,D2,2.6,probably_yes,yes,PY
+castoldi-2020,15 Ortho,D2,2.7,not_applicable,no,NA
+castoldi-2020,15 Ortho,D3,3.1,no,yes,N
+castoldi-2020,15 Ortho,D3,3.2,no,yes,N
+castoldi-2020,15 Ortho,D3,3.3,probably_yes,yes,PY
+castoldi-2020,15 Ortho,D3,3.4,probably_yes,yes,PY
+castoldi-2020,15 Ortho,D4,4.1,no,yes,N
+castoldi-2020,15 Ortho,D4,4.2,no,yes,N
+castoldi-2020,15 Ortho,D4,4.3,yes,yes,Y
+castoldi-2020,15 Ortho,D4,4.4,probably_yes,yes,PY
+castoldi-2020,15 Ortho,D4,4.5,probably_no,yes,PN
+castoldi-2020,15 Ortho,D5,5.1,no_information,yes,NI
+castoldi-2020,15 Ortho,D5,5.2,no,yes,N
+castoldi-2020,15 Ortho,D5,5.3,no,yes,N
+chiba-2021,15 Ortho,D1,1.1,probably_yes,yes,PY
+chiba-2021,15 Ortho,D1,1.2,probably_no,yes,PN
+chiba-2021,15 Ortho,D1,1.3,no,yes,N
+chiba-2021,15 Ortho,D2,2.1,yes,yes,Y
+chiba-2021,15 Ortho,D2,2.2,yes,yes,Y
+chiba-2021,15 Ortho,D2,2.3,not_applicable,no,NA
+chiba-2021,15 Ortho,D2,2.4,not_applicable,no,NA
+chiba-2021,15 Ortho,D2,2.5,not_applicable,no,NA
+chiba-2021,15 Ortho,D2,2.6,probably_no,yes,PN
+chiba-2021,15 Ortho,D2,2.7,probably_no,yes,PN
+chiba-2021,15 Ortho,D3,3.1,no,yes,N
+chiba-2021,15 Ortho,D3,3.2,no,yes,N
+chiba-2021,15 Ortho,D3,3.3,probably_yes,yes,PY
+chiba-2021,15 Ortho,D3,3.4,no_information,yes,NI
+chiba-2021,15 Ortho,D4,4.1,no,yes,N
+chiba-2021,15 Ortho,D4,4.2,no,yes,N
+chiba-2021,15 Ortho,D4,4.3,not_applicable,no,NA
+chiba-2021,15 Ortho,D4,4.4,not_applicable,no,NA
+chiba-2021,15 Ortho,D4,4.5,not_applicable,no,NA
+chiba-2021,15 Ortho,D5,5.1,no,yes,N
+chiba-2021,15 Ortho,D5,5.2,probably_no,yes,PN
+chiba-2021,15 Ortho,D5,5.3,probably_yes,yes,PY
+chua-2022,07 PulmCC,D1,1.1,yes,yes,Y
+chua-2022,07 PulmCC,D1,1.2,yes,yes,Y
+chua-2022,07 PulmCC,D1,1.3,probably_no,yes,PN
+chua-2022,07 PulmCC,D2,2.1,yes,yes,Y
+chua-2022,07 PulmCC,D2,2.2,yes,yes,Y
+chua-2022,07 PulmCC,D2,2.3,probably_no,yes,PN
+chua-2022,07 PulmCC,D2,2.4,not_applicable,no,NA
+chua-2022,07 PulmCC,D2,2.5,not_applicable,no,NA
+chua-2022,07 PulmCC,D2,2.6,probably_yes,yes,PY
+chua-2022,07 PulmCC,D2,2.7,not_applicable,no,NA
+chua-2022,07 PulmCC,D3,3.1,yes,yes,Y
+chua-2022,07 PulmCC,D3,3.2,not_applicable,no,NA
+chua-2022,07 PulmCC,D3,3.3,not_applicable,no,NA
+chua-2022,07 PulmCC,D3,3.4,not_applicable,no,NA
+chua-2022,07 PulmCC,D4,4.1,no,yes,N
+chua-2022,07 PulmCC,D4,4.2,no,yes,N
+chua-2022,07 PulmCC,D4,4.3,not_applicable,no,NA
+chua-2022,07 PulmCC,D4,4.4,not_applicable,no,NA
+chua-2022,07 PulmCC,D4,4.5,not_applicable,no,NA
+chua-2022,07 PulmCC,D5,5.1,probably_yes,yes,PY
+chua-2022,07 PulmCC,D5,5.2,probably_no,yes,PN
+chua-2022,07 PulmCC,D5,5.3,probably_no,yes,PN
+clyman-2019,13 Peds,D1,1.1,probably_yes,yes,PY
+clyman-2019,13 Peds,D1,1.2,probably_yes,yes,PY
+clyman-2019,13 Peds,D1,1.3,probably_no,yes,PN
+clyman-2019,13 Peds,D2,2.1,yes,yes,Y
+clyman-2019,13 Peds,D2,2.2,yes,yes,Y
+clyman-2019,13 Peds,D2,2.3,probably_no,yes,PN
+clyman-2019,13 Peds,D2,2.4,not_applicable,no,NA
+clyman-2019,13 Peds,D2,2.5,not_applicable,no,NA
+clyman-2019,13 Peds,D2,2.6,yes,yes,Y
+clyman-2019,13 Peds,D2,2.7,not_applicable,no,NA
+clyman-2019,13 Peds,D3,3.1,yes,yes,Y
+clyman-2019,13 Peds,D3,3.2,not_applicable,no,NA
+clyman-2019,13 Peds,D3,3.3,not_applicable,no,NA
+clyman-2019,13 Peds,D3,3.4,not_applicable,no,NA
+clyman-2019,13 Peds,D4,4.1,no,yes,N
+clyman-2019,13 Peds,D4,4.2,probably_no,yes,PN
+clyman-2019,13 Peds,D4,4.3,yes,yes,Y
+clyman-2019,13 Peds,D4,4.4,probably_no,yes,PN
+clyman-2019,13 Peds,D4,4.5,not_applicable,no,NA
+clyman-2019,13 Peds,D5,5.1,yes,yes,Y
+clyman-2019,13 Peds,D5,5.2,no,yes,N
+clyman-2019,13 Peds,D5,5.3,no,yes,N
+dapa-hf,01 GenMed (alternate),D1,1.1,yes,yes,Y
+dapa-hf,01 GenMed (alternate),D1,1.2,yes,yes,Y
+dapa-hf,01 GenMed (alternate),D1,1.3,no,yes,N
+dapa-hf,01 GenMed (alternate),D2,2.1,no,yes,N
+dapa-hf,01 GenMed (alternate),D2,2.2,no,yes,N
+dapa-hf,01 GenMed (alternate),D2,2.3,not_applicable,no,NA
+dapa-hf,01 GenMed (alternate),D2,2.4,not_applicable,no,NA
+dapa-hf,01 GenMed (alternate),D2,2.5,not_applicable,no,NA
+dapa-hf,01 GenMed (alternate),D2,2.6,yes,yes,Y
+dapa-hf,01 GenMed (alternate),D2,2.7,not_applicable,no,NA
+dapa-hf,01 GenMed (alternate),D3,3.1,yes,yes,Y
+dapa-hf,01 GenMed (alternate),D3,3.2,not_applicable,no,NA
+dapa-hf,01 GenMed (alternate),D3,3.3,not_applicable,no,NA
+dapa-hf,01 GenMed (alternate),D3,3.4,not_applicable,no,NA
+dapa-hf,01 GenMed (alternate),D4,4.1,no,yes,N
+dapa-hf,01 GenMed (alternate),D4,4.2,no,yes,N
+dapa-hf,01 GenMed (alternate),D4,4.3,no,yes,N
+dapa-hf,01 GenMed (alternate),D4,4.4,not_applicable,no,NA
+dapa-hf,01 GenMed (alternate),D4,4.5,not_applicable,no,NA
+dapa-hf,01 GenMed (alternate),D5,5.1,yes,yes,Y
+dapa-hf,01 GenMed (alternate),D5,5.2,no,yes,N
+dapa-hf,01 GenMed (alternate),D5,5.3,no,yes,N
+de-waal-2021,13 Peds,D1,1.1,yes,yes,Y
+de-waal-2021,13 Peds,D1,1.2,probably_yes,yes,PY
+de-waal-2021,13 Peds,D1,1.3,probably_no,yes,PN
+de-waal-2021,13 Peds,D2,2.1,yes,yes,Y
+de-waal-2021,13 Peds,D2,2.2,yes,yes,Y
+de-waal-2021,13 Peds,D2,2.3,no_information,yes,NI
+de-waal-2021,13 Peds,D2,2.4,probably_no,yes,PN
+de-waal-2021,13 Peds,D2,2.5,not_applicable,no,NA
+de-waal-2021,13 Peds,D2,2.6,yes,yes,Y
+de-waal-2021,13 Peds,D2,2.7,not_applicable,no,NA
+de-waal-2021,13 Peds,D3,3.1,yes,yes,Y
+de-waal-2021,13 Peds,D3,3.2,not_applicable,no,NA
+de-waal-2021,13 Peds,D3,3.3,not_applicable,no,NA
+de-waal-2021,13 Peds,D3,3.4,not_applicable,no,NA
+de-waal-2021,13 Peds,D4,4.1,no,yes,N
+de-waal-2021,13 Peds,D4,4.2,no,yes,N
+de-waal-2021,13 Peds,D4,4.3,not_applicable,no,NA
+de-waal-2021,13 Peds,D4,4.4,not_applicable,no,NA
+de-waal-2021,13 Peds,D4,4.5,not_applicable,no,NA
+de-waal-2021,13 Peds,D5,5.1,probably_yes,yes,PY
+de-waal-2021,13 Peds,D5,5.2,probably_no,yes,PN
+de-waal-2021,13 Peds,D5,5.3,probably_no,yes,PN
+declare-timi-58,01 GenMed (alternate),D1,1.1,probably_yes,yes,PY
+declare-timi-58,01 GenMed (alternate),D1,1.2,probably_yes,yes,PY
+declare-timi-58,01 GenMed (alternate),D1,1.3,no,yes,N
+declare-timi-58,01 GenMed (alternate),D2,2.1,no,yes,N
+declare-timi-58,01 GenMed (alternate),D2,2.2,no,yes,N
+declare-timi-58,01 GenMed (alternate),D2,2.3,not_applicable,no,NA
+declare-timi-58,01 GenMed (alternate),D2,2.4,not_applicable,no,NA
+declare-timi-58,01 GenMed (alternate),D2,2.5,not_applicable,no,NA
+declare-timi-58,01 GenMed (alternate),D2,2.6,yes,yes,Y
+declare-timi-58,01 GenMed (alternate),D2,2.7,not_applicable,no,NA
+declare-timi-58,01 GenMed (alternate),D3,3.1,yes,yes,Y
+declare-timi-58,01 GenMed (alternate),D3,3.2,not_applicable,no,NA
+declare-timi-58,01 GenMed (alternate),D3,3.3,not_applicable,no,NA
+declare-timi-58,01 GenMed (alternate),D3,3.4,not_applicable,no,NA
+declare-timi-58,01 GenMed (alternate),D4,4.1,no,yes,N
+declare-timi-58,01 GenMed (alternate),D4,4.2,no,yes,N
+declare-timi-58,01 GenMed (alternate),D4,4.3,no,yes,N
+declare-timi-58,01 GenMed (alternate),D4,4.4,not_applicable,no,NA
+declare-timi-58,01 GenMed (alternate),D4,4.5,not_applicable,no,NA
+declare-timi-58,01 GenMed (alternate),D5,5.1,yes,yes,Y
+declare-timi-58,01 GenMed (alternate),D5,5.2,no,yes,N
+declare-timi-58,01 GenMed (alternate),D5,5.3,no,yes,N
+deliver,01 GenMed (alternate),D1,1.1,probably_yes,yes,PY
+deliver,01 GenMed (alternate),D1,1.2,probably_yes,yes,PY
+deliver,01 GenMed (alternate),D1,1.3,no,yes,N
+deliver,01 GenMed (alternate),D2,2.1,no,yes,N
+deliver,01 GenMed (alternate),D2,2.2,no,yes,N
+deliver,01 GenMed (alternate),D2,2.3,not_applicable,no,NA
+deliver,01 GenMed (alternate),D2,2.4,not_applicable,no,NA
+deliver,01 GenMed (alternate),D2,2.5,not_applicable,no,NA
+deliver,01 GenMed (alternate),D2,2.6,yes,yes,Y
+deliver,01 GenMed (alternate),D2,2.7,not_applicable,no,NA
+deliver,01 GenMed (alternate),D3,3.1,yes,yes,Y
+deliver,01 GenMed (alternate),D3,3.2,not_applicable,no,NA
+deliver,01 GenMed (alternate),D3,3.3,not_applicable,no,NA
+deliver,01 GenMed (alternate),D3,3.4,not_applicable,no,NA
+deliver,01 GenMed (alternate),D4,4.1,no,yes,N
+deliver,01 GenMed (alternate),D4,4.2,no,yes,N
+deliver,01 GenMed (alternate),D4,4.3,not_applicable,no,NA
+deliver,01 GenMed (alternate),D4,4.4,not_applicable,no,NA
+deliver,01 GenMed (alternate),D4,4.5,not_applicable,no,NA
+deliver,01 GenMed (alternate),D5,5.1,yes,yes,Y
+deliver,01 GenMed (alternate),D5,5.2,no,yes,N
+deliver,01 GenMed (alternate),D5,5.3,no,yes,N
+dian-2018,09 ID,D1,1.1,probably_yes,yes,"PY | Random assignment, variable block sizes, stratified by BMRC grade. The method of generating the sequence is not stated."
+dian-2018,09 ID,D1,1.2,no_information,yes,"NI | Concealment is not described, but a placebo-matched design makes subversion unlikely."
+dian-2018,09 ID,D1,1.3,probably_no,yes,"PN | HIV status (1/1/4) and sex differ, but the differences are compatible with chance (P=0.26 and 0.34)."
+dian-2018,09 ID,D2,2.1,probably_no,yes,"PN | Identical tablets, with placebo added so every patient takes 3 tablets."
+dian-2018,09 ID,D2,2.2,probably_no,yes,PN | Blinding was removed only for the single patient with grade 4 hepatotoxicity.
+dian-2018,09 ID,D2,2.3,not_applicable,no,"NA | Not needed, given 2.1 and 2.2."
+dian-2018,09 ID,D2,2.4,not_applicable,no,"NA | Not needed, given 2.1 and 2.2."
+dian-2018,09 ID,D2,2.5,not_applicable,no,"NA | Not needed, given 2.1 and 2.2."
+dian-2018,09 ID,D2,2.6,yes,yes,"Y | The paper states safety was analysed by intention to treat, and Table 3 uses n=20 per arm."
+dian-2018,09 ID,D2,2.7,not_applicable,no,"NA | Not needed, given 2.6."
+dian-2018,09 ID,D3,3.1,probably_yes,yes,"PY | Table 3 denominators are all 20 per arm, so the two day-2 withdrawals appear to be included."
+dian-2018,09 ID,D3,3.2,not_applicable,no,"NA | Not needed, given 3.1."
+dian-2018,09 ID,D3,3.3,not_applicable,no,"NA | Not needed, given 3.1."
+dian-2018,09 ID,D3,3.4,not_applicable,no,"NA | Not needed, given 3.1."
+dian-2018,09 ID,D4,4.1,probably_no,yes,"PN | CTCAE grading with scheduled liver and blood tests (days 3, 7, 10, 14, 30, 45, 60)."
+dian-2018,09 ID,D4,4.2,no,yes,N | Same schedule and criteria in all arms.
+dian-2018,09 ID,D4,4.3,no,yes,"N | Double-blind, and the registry lists quadruple masking including outcomes assessors."
+dian-2018,09 ID,D4,4.4,not_applicable,no,"NA | Not needed, given 4.3."
+dian-2018,09 ID,D4,4.5,not_applicable,no,"NA | Not needed, given 4.3."
+dian-2018,09 ID,D5,5.1,no_information,yes,NI | No analysis plan is available.
+dian-2018,09 ID,D5,5.2,probably_no,yes,"PN | AEs were summarised overall and by type. The registry names AE categories (liver, haematology, GI, hypersensitivity) that match the paper's restriction. The registry window is 60 days and the paper reports 30."
+dian-2018,09 ID,D5,5.3,probably_no,yes,PN | Only descriptive proportions with a P value are reported.
+duration-8-2016,06 Gastro,D1,1.1,yes,yes,Y
+duration-8-2016,06 Gastro,D1,1.2,yes,yes,Y
+duration-8-2016,06 Gastro,D1,1.3,no,yes,N
+duration-8-2016,06 Gastro,D2,2.1,no,yes,N
+duration-8-2016,06 Gastro,D2,2.2,no,yes,N
+duration-8-2016,06 Gastro,D2,2.3,not_applicable,no,NA
+duration-8-2016,06 Gastro,D2,2.4,not_applicable,no,NA
+duration-8-2016,06 Gastro,D2,2.5,not_applicable,no,NA
+duration-8-2016,06 Gastro,D2,2.6,yes,yes,Y
+duration-8-2016,06 Gastro,D2,2.7,not_applicable,no,NA
+duration-8-2016,06 Gastro,D3,3.1,yes,yes,Y
+duration-8-2016,06 Gastro,D3,3.2,not_applicable,no,NA
+duration-8-2016,06 Gastro,D3,3.3,not_applicable,no,NA
+duration-8-2016,06 Gastro,D3,3.4,not_applicable,no,NA
+duration-8-2016,06 Gastro,D4,4.1,no,yes,N
+duration-8-2016,06 Gastro,D4,4.2,no,yes,N
+duration-8-2016,06 Gastro,D4,4.3,no,yes,N
+duration-8-2016,06 Gastro,D4,4.4,not_applicable,no,NA
+duration-8-2016,06 Gastro,D4,4.5,not_applicable,no,NA
+duration-8-2016,06 Gastro,D5,5.1,no_information,yes,NI
+duration-8-2016,06 Gastro,D5,5.2,probably_no,yes,PN
+duration-8-2016,06 Gastro,D5,5.3,probably_no,yes,PN
+einarsson-2017,12 ObGyn,D1,1.1,yes,yes,Y
+einarsson-2017,12 ObGyn,D1,1.2,yes,yes,Y
+einarsson-2017,12 ObGyn,D1,1.3,no,yes,N
+einarsson-2017,12 ObGyn,D2,2.1,yes,yes,Y
+einarsson-2017,12 ObGyn,D2,2.2,yes,yes,Y
+einarsson-2017,12 ObGyn,D2,2.3,probably_no,yes,PN
+einarsson-2017,12 ObGyn,D2,2.4,not_applicable,no,NA
+einarsson-2017,12 ObGyn,D2,2.5,not_applicable,no,NA
+einarsson-2017,12 ObGyn,D2,2.6,probably_yes,yes,PY
+einarsson-2017,12 ObGyn,D2,2.7,not_applicable,no,NA
+einarsson-2017,12 ObGyn,D3,3.1,probably_yes,yes,PY
+einarsson-2017,12 ObGyn,D3,3.2,not_applicable,no,NA
+einarsson-2017,12 ObGyn,D3,3.3,not_applicable,no,NA
+einarsson-2017,12 ObGyn,D3,3.4,not_applicable,no,NA
+einarsson-2017,12 ObGyn,D4,4.1,no,yes,N
+einarsson-2017,12 ObGyn,D4,4.2,no,yes,N
+einarsson-2017,12 ObGyn,D4,4.3,not_applicable,no,NA
+einarsson-2017,12 ObGyn,D4,4.4,not_applicable,no,NA
+einarsson-2017,12 ObGyn,D4,4.5,not_applicable,no,NA
+einarsson-2017,12 ObGyn,D5,5.1,probably_yes,yes,PY
+einarsson-2017,12 ObGyn,D5,5.2,no,yes,N
+einarsson-2017,12 ObGyn,D5,5.3,no,yes,N
+el-khuffash-2021,13 Peds,D1,1.1,yes,yes,Y
+el-khuffash-2021,13 Peds,D1,1.2,yes,yes,Y
+el-khuffash-2021,13 Peds,D1,1.3,probably_no,yes,PN
+el-khuffash-2021,13 Peds,D2,2.1,no,yes,N
+el-khuffash-2021,13 Peds,D2,2.2,no,yes,N
+el-khuffash-2021,13 Peds,D2,2.3,probably_yes,yes,PY
+el-khuffash-2021,13 Peds,D2,2.4,probably_no,yes,PN
+el-khuffash-2021,13 Peds,D2,2.5,not_applicable,no,NA
+el-khuffash-2021,13 Peds,D2,2.6,yes,yes,Y
+el-khuffash-2021,13 Peds,D2,2.7,not_applicable,no,NA
+el-khuffash-2021,13 Peds,D3,3.1,yes,yes,Y
+el-khuffash-2021,13 Peds,D3,3.2,not_applicable,no,NA
+el-khuffash-2021,13 Peds,D3,3.3,not_applicable,no,NA
+el-khuffash-2021,13 Peds,D3,3.4,not_applicable,no,NA
+el-khuffash-2021,13 Peds,D4,4.1,no,yes,N
+el-khuffash-2021,13 Peds,D4,4.2,no,yes,N
+el-khuffash-2021,13 Peds,D4,4.3,not_applicable,no,NA
+el-khuffash-2021,13 Peds,D4,4.4,not_applicable,no,NA
+el-khuffash-2021,13 Peds,D4,4.5,not_applicable,no,NA
+el-khuffash-2021,13 Peds,D5,5.1,probably_yes,yes,PY
+el-khuffash-2021,13 Peds,D5,5.2,no,yes,N
+el-khuffash-2021,13 Peds,D5,5.3,no,yes,N
+elixa,08 Endo,D1,1.1,yes,yes,Y
+elixa,08 Endo,D1,1.2,probably_yes,yes,PY
+elixa,08 Endo,D1,1.3,no,yes,N
+elixa,08 Endo,D2,2.1,no,yes,N
+elixa,08 Endo,D2,2.2,no,yes,N
+elixa,08 Endo,D2,2.3,not_applicable,no,NA
+elixa,08 Endo,D2,2.4,not_applicable,no,NA
+elixa,08 Endo,D2,2.5,not_applicable,no,NA
+elixa,08 Endo,D2,2.6,yes,yes,Y
+elixa,08 Endo,D2,2.7,not_applicable,no,NA
+elixa,08 Endo,D3,3.1,probably_yes,yes,PY
+elixa,08 Endo,D3,3.2,not_applicable,no,NA
+elixa,08 Endo,D3,3.3,not_applicable,no,NA
+elixa,08 Endo,D3,3.4,not_applicable,no,NA
+elixa,08 Endo,D4,4.1,no,yes,N
+elixa,08 Endo,D4,4.2,no,yes,N
+elixa,08 Endo,D4,4.3,no,yes,N
+elixa,08 Endo,D4,4.4,not_applicable,no,NA
+elixa,08 Endo,D4,4.5,not_applicable,no,NA
+elixa,08 Endo,D5,5.1,yes,yes,Y
+elixa,08 Endo,D5,5.2,probably_no,yes,PN
+elixa,08 Endo,D5,5.3,probably_no,yes,PN
+empa-reg-outcome,01 GenMed (alternate),D1,1.1,yes,yes,Y
+empa-reg-outcome,01 GenMed (alternate),D1,1.2,yes,yes,Y
+empa-reg-outcome,01 GenMed (alternate),D1,1.3,no,yes,N
+empa-reg-outcome,01 GenMed (alternate),D2,2.1,no,yes,N
+empa-reg-outcome,01 GenMed (alternate),D2,2.2,no,yes,N
+empa-reg-outcome,01 GenMed (alternate),D2,2.3,not_applicable,no,NA
+empa-reg-outcome,01 GenMed (alternate),D2,2.4,not_applicable,no,NA
+empa-reg-outcome,01 GenMed (alternate),D2,2.5,not_applicable,no,NA
+empa-reg-outcome,01 GenMed (alternate),D2,2.6,probably_yes,yes,PY
+empa-reg-outcome,01 GenMed (alternate),D2,2.7,not_applicable,no,NA
+empa-reg-outcome,01 GenMed (alternate),D3,3.1,yes,yes,Y
+empa-reg-outcome,01 GenMed (alternate),D3,3.2,not_applicable,no,NA
+empa-reg-outcome,01 GenMed (alternate),D3,3.3,not_applicable,no,NA
+empa-reg-outcome,01 GenMed (alternate),D3,3.4,not_applicable,no,NA
+empa-reg-outcome,01 GenMed (alternate),D4,4.1,no,yes,N
+empa-reg-outcome,01 GenMed (alternate),D4,4.2,no,yes,N
+empa-reg-outcome,01 GenMed (alternate),D4,4.3,no,yes,N
+empa-reg-outcome,01 GenMed (alternate),D4,4.4,not_applicable,no,NA
+empa-reg-outcome,01 GenMed (alternate),D4,4.5,not_applicable,no,NA
+empa-reg-outcome,01 GenMed (alternate),D5,5.1,yes,yes,Y
+empa-reg-outcome,01 GenMed (alternate),D5,5.2,no,yes,N
+empa-reg-outcome,01 GenMed (alternate),D5,5.3,no,yes,N
+emperor-preserved,01 GenMed (alternate),D1,1.1,yes,yes,Y
+emperor-preserved,01 GenMed (alternate),D1,1.2,yes,yes,Y
+emperor-preserved,01 GenMed (alternate),D1,1.3,no,yes,N
+emperor-preserved,01 GenMed (alternate),D2,2.1,no,yes,N
+emperor-preserved,01 GenMed (alternate),D2,2.2,no,yes,N
+emperor-preserved,01 GenMed (alternate),D2,2.3,not_applicable,no,NA
+emperor-preserved,01 GenMed (alternate),D2,2.4,not_applicable,no,NA
+emperor-preserved,01 GenMed (alternate),D2,2.5,not_applicable,no,NA
+emperor-preserved,01 GenMed (alternate),D2,2.6,yes,yes,Y
+emperor-preserved,01 GenMed (alternate),D2,2.7,not_applicable,no,NA
+emperor-preserved,01 GenMed (alternate),D3,3.1,yes,yes,Y
+emperor-preserved,01 GenMed (alternate),D3,3.2,not_applicable,no,NA
+emperor-preserved,01 GenMed (alternate),D3,3.3,not_applicable,no,NA
+emperor-preserved,01 GenMed (alternate),D3,3.4,not_applicable,no,NA
+emperor-preserved,01 GenMed (alternate),D4,4.1,no,yes,N
+emperor-preserved,01 GenMed (alternate),D4,4.2,no,yes,N
+emperor-preserved,01 GenMed (alternate),D4,4.3,no,yes,N
+emperor-preserved,01 GenMed (alternate),D4,4.4,not_applicable,no,NA
+emperor-preserved,01 GenMed (alternate),D4,4.5,not_applicable,no,NA
+emperor-preserved,01 GenMed (alternate),D5,5.1,yes,yes,Y
+emperor-preserved,01 GenMed (alternate),D5,5.2,no,yes,N
+emperor-preserved,01 GenMed (alternate),D5,5.3,no,yes,N
+emperor-reduced,01 GenMed (alternate),D1,1.1,yes,yes,Y
+emperor-reduced,01 GenMed (alternate),D1,1.2,yes,yes,Y
+emperor-reduced,01 GenMed (alternate),D1,1.3,no,yes,N
+emperor-reduced,01 GenMed (alternate),D2,2.1,no,yes,N
+emperor-reduced,01 GenMed (alternate),D2,2.2,no,yes,N
+emperor-reduced,01 GenMed (alternate),D2,2.3,not_applicable,no,NA
+emperor-reduced,01 GenMed (alternate),D2,2.4,not_applicable,no,NA
+emperor-reduced,01 GenMed (alternate),D2,2.5,not_applicable,no,NA
+emperor-reduced,01 GenMed (alternate),D2,2.6,yes,yes,Y
+emperor-reduced,01 GenMed (alternate),D2,2.7,not_applicable,no,NA
+emperor-reduced,01 GenMed (alternate),D3,3.1,yes,yes,Y
+emperor-reduced,01 GenMed (alternate),D3,3.2,not_applicable,no,NA
+emperor-reduced,01 GenMed (alternate),D3,3.3,not_applicable,no,NA
+emperor-reduced,01 GenMed (alternate),D3,3.4,not_applicable,no,NA
+emperor-reduced,01 GenMed (alternate),D4,4.1,no,yes,N
+emperor-reduced,01 GenMed (alternate),D4,4.2,no,yes,N
+emperor-reduced,01 GenMed (alternate),D4,4.3,no,yes,N
+emperor-reduced,01 GenMed (alternate),D4,4.4,not_applicable,no,NA
+emperor-reduced,01 GenMed (alternate),D4,4.5,not_applicable,no,NA
+emperor-reduced,01 GenMed (alternate),D5,5.1,yes,yes,Y
+emperor-reduced,01 GenMed (alternate),D5,5.2,no,yes,N
+emperor-reduced,01 GenMed (alternate),D5,5.3,no,yes,N
+envision,14 Neph,D1,1.1,yes,yes,Y
+envision,14 Neph,D1,1.2,yes,yes,Y
+envision,14 Neph,D1,1.3,probably_no,yes,PN
+envision,14 Neph,D2,2.1,probably_no,yes,PN
+envision,14 Neph,D2,2.2,probably_no,yes,PN
+envision,14 Neph,D2,2.3,not_applicable,no,NA
+envision,14 Neph,D2,2.4,not_applicable,no,NA
+envision,14 Neph,D2,2.5,not_applicable,no,NA
+envision,14 Neph,D2,2.6,yes,yes,Y
+envision,14 Neph,D2,2.7,not_applicable,no,NA
+envision,14 Neph,D3,3.1,probably_yes,yes,PY
+envision,14 Neph,D3,3.2,not_applicable,no,NA
+envision,14 Neph,D3,3.3,not_applicable,no,NA
+envision,14 Neph,D3,3.4,not_applicable,no,NA
+envision,14 Neph,D4,4.1,no,yes,N
+envision,14 Neph,D4,4.2,no,yes,N
+envision,14 Neph,D4,4.3,not_applicable,no,NA
+envision,14 Neph,D4,4.4,not_applicable,no,NA
+envision,14 Neph,D4,4.5,not_applicable,no,NA
+envision,14 Neph,D5,5.1,probably_no,yes,PN
+envision,14 Neph,D5,5.2,probably_yes,yes,PY
+envision,14 Neph,D5,5.3,probably_no,yes,PN
+espinos-2017,12 ObGyn,D1,1.1,probably_yes,yes,PY
+espinos-2017,12 ObGyn,D1,1.2,no_information,yes,NI
+espinos-2017,12 ObGyn,D1,1.3,probably_no,yes,PN
+espinos-2017,12 ObGyn,D2,2.1,yes,yes,Y
+espinos-2017,12 ObGyn,D2,2.2,probably_no,yes,PN
+espinos-2017,12 ObGyn,D2,2.3,probably_no,yes,PN
+espinos-2017,12 ObGyn,D2,2.4,not_applicable,no,NA
+espinos-2017,12 ObGyn,D2,2.5,not_applicable,no,NA
+espinos-2017,12 ObGyn,D2,2.6,yes,yes,Y
+espinos-2017,12 ObGyn,D2,2.7,not_applicable,no,NA
+espinos-2017,12 ObGyn,D3,3.1,yes,yes,Y
+espinos-2017,12 ObGyn,D3,3.2,not_applicable,no,NA
+espinos-2017,12 ObGyn,D3,3.3,not_applicable,no,NA
+espinos-2017,12 ObGyn,D3,3.4,not_applicable,no,NA
+espinos-2017,12 ObGyn,D4,4.1,no,yes,N
+espinos-2017,12 ObGyn,D4,4.2,no,yes,N
+espinos-2017,12 ObGyn,D4,4.3,probably_no,yes,PN
+espinos-2017,12 ObGyn,D4,4.4,not_applicable,no,NA
+espinos-2017,12 ObGyn,D4,4.5,not_applicable,no,NA
+espinos-2017,12 ObGyn,D5,5.1,no_information,yes,NI
+espinos-2017,12 ObGyn,D5,5.2,probably_yes,yes,PY
+espinos-2017,12 ObGyn,D5,5.3,probably_no,yes,PN
+exscel,08 Endo,D1,1.1,yes,yes,Y
+exscel,08 Endo,D1,1.2,yes,yes,Y
+exscel,08 Endo,D1,1.3,no,yes,N
+exscel,08 Endo,D2,2.1,no,yes,N
+exscel,08 Endo,D2,2.2,no,yes,N
+exscel,08 Endo,D2,2.3,not_applicable,no,NA
+exscel,08 Endo,D2,2.4,not_applicable,no,NA
+exscel,08 Endo,D2,2.5,not_applicable,no,NA
+exscel,08 Endo,D2,2.6,yes,yes,Y
+exscel,08 Endo,D2,2.7,not_applicable,no,NA
+exscel,08 Endo,D3,3.1,yes,yes,Y
+exscel,08 Endo,D3,3.2,not_applicable,no,NA
+exscel,08 Endo,D3,3.3,not_applicable,no,NA
+exscel,08 Endo,D3,3.4,not_applicable,no,NA
+exscel,08 Endo,D4,4.1,no,yes,N
+exscel,08 Endo,D4,4.2,no,yes,N
+exscel,08 Endo,D4,4.3,not_applicable,no,NA
+exscel,08 Endo,D4,4.4,not_applicable,no,NA
+exscel,08 Endo,D4,4.5,not_applicable,no,NA
+exscel,08 Endo,D5,5.1,yes,yes,Y
+exscel,08 Endo,D5,5.2,no,yes,N
+exscel,08 Endo,D5,5.3,no,yes,N
+ferreira-2021,11 Surg,D1,1.1,yes,yes,Y
+ferreira-2021,11 Surg,D1,1.2,no_information,yes,NI
+ferreira-2021,11 Surg,D1,1.3,probably_no,yes,PN
+ferreira-2021,11 Surg,D2,2.1,yes,yes,Y
+ferreira-2021,11 Surg,D2,2.2,probably_yes,yes,PY
+ferreira-2021,11 Surg,D2,2.3,not_applicable,no,NA
+ferreira-2021,11 Surg,D2,2.4,not_applicable,no,NA
+ferreira-2021,11 Surg,D2,2.5,not_applicable,no,NA
+ferreira-2021,11 Surg,D2,2.6,probably_yes,yes,PY
+ferreira-2021,11 Surg,D2,2.7,not_applicable,no,NA
+ferreira-2021,11 Surg,D3,3.1,no,yes,N
+ferreira-2021,11 Surg,D3,3.2,no,yes,N
+ferreira-2021,11 Surg,D3,3.3,probably_yes,yes,PY
+ferreira-2021,11 Surg,D3,3.4,probably_yes,yes,PY
+ferreira-2021,11 Surg,D4,4.1,no,yes,N
+ferreira-2021,11 Surg,D4,4.2,no,yes,N
+ferreira-2021,11 Surg,D4,4.3,not_applicable,no,NA
+ferreira-2021,11 Surg,D4,4.4,not_applicable,no,NA
+ferreira-2021,11 Surg,D4,4.5,not_applicable,no,NA
+ferreira-2021,11 Surg,D5,5.1,no_information,yes,NI
+ferreira-2021,11 Surg,D5,5.2,probably_no,yes,PN
+ferreira-2021,11 Surg,D5,5.3,probably_no,yes,PN
+fr-as-2018,06 Gastro,D1,1.1,probably_yes,yes,"PY | Random allocation via the interactive web response system (IWRS), stratified by HbA1c, metformin use and BMI."
+fr-as-2018,06 Gastro,D1,1.2,probably_yes,yes,PY | Central IWRS allocation; investigators were masked and no one could foresee assignment.
+fr-as-2018,06 Gastro,D1,1.3,no,yes,N | Baseline characteristics were balanced (Table 1).
+fr-as-2018,06 Gastro,D2,2.1,no,yes,N | Double-blind with a double-dummy scheme (SAP section 5.1). Participants did not know their assignment.
+fr-as-2018,06 Gastro,D2,2.2,no,yes,N | Investigators and sponsor team did not know the assignment either.
+fr-as-2018,06 Gastro,D2,2.3,not_applicable,no,NA | No deviations arising from the trial context.
+fr-as-2018,06 Gastro,D2,2.4,not_applicable,no,"NA | Not applicable, since 2.3 is NA."
+fr-as-2018,06 Gastro,D2,2.5,not_applicable,no,"NA | Not applicable, since 2.3 is NA."
+fr-as-2018,06 Gastro,D2,2.6,probably_yes,yes,PY | Safety analyses covered all randomised participants who received at least one dose (316/318). The two untreated participants had no exposure and cannot have had a treatment-emergent event.
+fr-as-2018,06 Gastro,D2,2.7,not_applicable,no,"NA | Not applicable, since 2.6 is PY."
+fr-as-2018,06 Gastro,D3,3.1,yes,yes,"Y | Safety data were available for 316 of 318 randomised, which is 99%."
+fr-as-2018,06 Gastro,D3,3.2,not_applicable,no,"NA | Not applicable, since 3.1 is Y."
+fr-as-2018,06 Gastro,D3,3.3,not_applicable,no,"NA | Not applicable, since 3.1 is Y."
+fr-as-2018,06 Gastro,D3,3.4,not_applicable,no,"NA | Not applicable, since 3.1 is Y."
+fr-as-2018,06 Gastro,D4,4.1,no,yes,"N | Adverse events were ascertained the same way in every arm, with adjudication of suspected pancreatitis."
+fr-as-2018,06 Gastro,D4,4.2,no,yes,N | Same measurement and ascertainment across arms.
+fr-as-2018,06 Gastro,D4,4.3,no,yes,"N | Outcome assessors were blinded. Pancreatitis was adjudicated by an independent committee, and cholecystitis was reported by blinded investigators."
+fr-as-2018,06 Gastro,D4,4.4,not_applicable,no,"NA | Not applicable, since 4.3 is N."
+fr-as-2018,06 Gastro,D4,4.5,not_applicable,no,"NA | Not applicable, since 4.3 is N."
+fr-as-2018,06 Gastro,D5,5.1,yes,yes,"Y | The SAP (version 3 approved 26 March 2018) pre-specified the adverse-event summaries, including adjudicated pancreatitis as an adverse event of special interest."
+fr-as-2018,06 Gastro,D5,5.2,probably_no,yes,PN | Counts match the registry (cholecystitis in 1 dulaglutide and 1 tirzepatide 10 mg participant; pancreatitis in 5 mg).
+fr-as-2018,06 Gastro,D5,5.3,probably_no,yes,"PN | Table 3 reports all pre-specified events, and the SAP specifies no statistical tests for adverse events."
+frat-2019,07 PulmCC,D1,1.1,yes,yes,Y
+frat-2019,07 PulmCC,D1,1.2,yes,yes,Y
+frat-2019,07 PulmCC,D1,1.3,no,yes,N
+frat-2019,07 PulmCC,D2,2.1,yes,yes,Y
+frat-2019,07 PulmCC,D2,2.2,yes,yes,Y
+frat-2019,07 PulmCC,D2,2.3,probably_no,yes,PN
+frat-2019,07 PulmCC,D2,2.4,not_applicable,no,NA
+frat-2019,07 PulmCC,D2,2.5,not_applicable,no,NA
+frat-2019,07 PulmCC,D2,2.6,yes,yes,Y
+frat-2019,07 PulmCC,D2,2.7,not_applicable,no,NA
+frat-2019,07 PulmCC,D3,3.1,probably_yes,yes,PY
+frat-2019,07 PulmCC,D3,3.2,not_applicable,no,NA
+frat-2019,07 PulmCC,D3,3.3,not_applicable,no,NA
+frat-2019,07 PulmCC,D3,3.4,not_applicable,no,NA
+frat-2019,07 PulmCC,D4,4.1,no,yes,N
+frat-2019,07 PulmCC,D4,4.2,no,yes,N
+frat-2019,07 PulmCC,D4,4.3,no,yes,N
+frat-2019,07 PulmCC,D4,4.4,not_applicable,no,NA
+frat-2019,07 PulmCC,D4,4.5,not_applicable,no,NA
+frat-2019,07 PulmCC,D5,5.1,yes,yes,Y
+frat-2019,07 PulmCC,D5,5.2,no,yes,N
+frat-2019,07 PulmCC,D5,5.3,no,yes,N
+freeman-2020,05 Psych,D1,1.1,yes,yes,Y
+freeman-2020,05 Psych,D1,1.2,yes,yes,Y
+freeman-2020,05 Psych,D1,1.3,no,yes,N
+freeman-2020,05 Psych,D2,2.1,no,yes,N
+freeman-2020,05 Psych,D2,2.2,no,yes,N
+freeman-2020,05 Psych,D2,2.3,not_applicable,no,NA
+freeman-2020,05 Psych,D2,2.4,not_applicable,no,NA
+freeman-2020,05 Psych,D2,2.5,not_applicable,no,NA
+freeman-2020,05 Psych,D2,2.6,yes,yes,Y
+freeman-2020,05 Psych,D2,2.7,not_applicable,no,NA
+freeman-2020,05 Psych,D3,3.1,no_information,yes,NI
+freeman-2020,05 Psych,D3,3.2,probably_yes,yes,PY
+freeman-2020,05 Psych,D3,3.3,not_applicable,no,NA
+freeman-2020,05 Psych,D3,3.4,not_applicable,no,NA
+freeman-2020,05 Psych,D4,4.1,no,yes,N
+freeman-2020,05 Psych,D4,4.2,no,yes,N
+freeman-2020,05 Psych,D4,4.3,no,yes,N
+freeman-2020,05 Psych,D4,4.4,not_applicable,no,NA
+freeman-2020,05 Psych,D4,4.5,not_applicable,no,NA
+freeman-2020,05 Psych,D5,5.1,no_information,yes,NI
+freeman-2020,05 Psych,D5,5.2,probably_no,yes,PN
+freeman-2020,05 Psych,D5,5.3,probably_no,yes,PN
+fulop-2021,11 Surg,D1,1.1,yes,yes,Y
+fulop-2021,11 Surg,D1,1.2,probably_yes,yes,PY
+fulop-2021,11 Surg,D1,1.3,probably_no,yes,PN
+fulop-2021,11 Surg,D2,2.1,yes,yes,Y
+fulop-2021,11 Surg,D2,2.2,yes,yes,Y
+fulop-2021,11 Surg,D2,2.3,probably_no,yes,PN
+fulop-2021,11 Surg,D2,2.4,not_applicable,no,NA
+fulop-2021,11 Surg,D2,2.5,not_applicable,no,NA
+fulop-2021,11 Surg,D2,2.6,probably_no,yes,PN
+fulop-2021,11 Surg,D2,2.7,no_information,yes,NI
+fulop-2021,11 Surg,D3,3.1,no,yes,N
+fulop-2021,11 Surg,D3,3.2,no,yes,N
+fulop-2021,11 Surg,D3,3.3,probably_yes,yes,PY
+fulop-2021,11 Surg,D3,3.4,no_information,yes,NI
+fulop-2021,11 Surg,D4,4.1,no,yes,N
+fulop-2021,11 Surg,D4,4.2,no,yes,N
+fulop-2021,11 Surg,D4,4.3,no_information,yes,NI
+fulop-2021,11 Surg,D4,4.4,no_information,yes,NI
+fulop-2021,11 Surg,D4,4.5,not_applicable,no,NA
+fulop-2021,11 Surg,D5,5.1,no_information,yes,NI
+fulop-2021,11 Surg,D5,5.2,probably_no,yes,PN
+fulop-2021,11 Surg,D5,5.3,probably_no,yes,PN
+getgoal-duo1-2013,06 Gastro,D1,1.1,yes,yes,Y
+getgoal-duo1-2013,06 Gastro,D1,1.2,yes,yes,Y
+getgoal-duo1-2013,06 Gastro,D1,1.3,no,yes,N
+getgoal-duo1-2013,06 Gastro,D2,2.1,no,yes,N
+getgoal-duo1-2013,06 Gastro,D2,2.2,no,yes,N
+getgoal-duo1-2013,06 Gastro,D2,2.3,not_applicable,no,NA
+getgoal-duo1-2013,06 Gastro,D2,2.4,not_applicable,no,NA
+getgoal-duo1-2013,06 Gastro,D2,2.5,not_applicable,no,NA
+getgoal-duo1-2013,06 Gastro,D2,2.6,yes,yes,Y
+getgoal-duo1-2013,06 Gastro,D2,2.7,not_applicable,no,NA
+getgoal-duo1-2013,06 Gastro,D3,3.1,yes,yes,Y
+getgoal-duo1-2013,06 Gastro,D3,3.2,not_applicable,no,NA
+getgoal-duo1-2013,06 Gastro,D3,3.3,not_applicable,no,NA
+getgoal-duo1-2013,06 Gastro,D3,3.4,not_applicable,no,NA
+getgoal-duo1-2013,06 Gastro,D4,4.1,no,yes,N
+getgoal-duo1-2013,06 Gastro,D4,4.2,no,yes,N
+getgoal-duo1-2013,06 Gastro,D4,4.3,no,yes,N
+getgoal-duo1-2013,06 Gastro,D4,4.4,not_applicable,no,NA
+getgoal-duo1-2013,06 Gastro,D4,4.5,not_applicable,no,NA
+getgoal-duo1-2013,06 Gastro,D5,5.1,yes,yes,Y
+getgoal-duo1-2013,06 Gastro,D5,5.2,no,yes,N
+getgoal-duo1-2013,06 Gastro,D5,5.3,no,yes,N
+getgoal-f1-2013,06 Gastro,D1,1.1,yes,yes,Y
+getgoal-f1-2013,06 Gastro,D1,1.2,probably_yes,yes,PY
+getgoal-f1-2013,06 Gastro,D1,1.3,probably_no,yes,PN
+getgoal-f1-2013,06 Gastro,D2,2.1,no,yes,N
+getgoal-f1-2013,06 Gastro,D2,2.2,no,yes,N
+getgoal-f1-2013,06 Gastro,D2,2.3,not_applicable,no,NA
+getgoal-f1-2013,06 Gastro,D2,2.4,not_applicable,no,NA
+getgoal-f1-2013,06 Gastro,D2,2.5,not_applicable,no,NA
+getgoal-f1-2013,06 Gastro,D2,2.6,probably_yes,yes,PY
+getgoal-f1-2013,06 Gastro,D2,2.7,not_applicable,no,NA
+getgoal-f1-2013,06 Gastro,D3,3.1,yes,yes,Y
+getgoal-f1-2013,06 Gastro,D3,3.2,not_applicable,no,NA
+getgoal-f1-2013,06 Gastro,D3,3.3,not_applicable,no,NA
+getgoal-f1-2013,06 Gastro,D3,3.4,not_applicable,no,NA
+getgoal-f1-2013,06 Gastro,D4,4.1,no,yes,N
+getgoal-f1-2013,06 Gastro,D4,4.2,no,yes,N
+getgoal-f1-2013,06 Gastro,D4,4.3,no,yes,N
+getgoal-f1-2013,06 Gastro,D4,4.4,not_applicable,no,NA
+getgoal-f1-2013,06 Gastro,D4,4.5,not_applicable,no,NA
+getgoal-f1-2013,06 Gastro,D5,5.1,probably_yes,yes,PY
+getgoal-f1-2013,06 Gastro,D5,5.2,no,yes,N
+getgoal-f1-2013,06 Gastro,D5,5.3,no,yes,N
+getgood-2020,15 Ortho,D1,1.1,yes,yes,Y
+getgood-2020,15 Ortho,D1,1.2,yes,yes,Y
+getgood-2020,15 Ortho,D1,1.3,no,yes,N
+getgood-2020,15 Ortho,D2,2.1,probably_no,yes,PN
+getgood-2020,15 Ortho,D2,2.2,yes,yes,Y
+getgood-2020,15 Ortho,D2,2.3,probably_no,yes,PN
+getgood-2020,15 Ortho,D2,2.4,not_applicable,no,NA
+getgood-2020,15 Ortho,D2,2.5,not_applicable,no,NA
+getgood-2020,15 Ortho,D2,2.6,yes,yes,Y
+getgood-2020,15 Ortho,D2,2.7,not_applicable,no,NA
+getgood-2020,15 Ortho,D3,3.1,yes,yes,Y
+getgood-2020,15 Ortho,D3,3.2,not_applicable,no,NA
+getgood-2020,15 Ortho,D3,3.3,not_applicable,no,NA
+getgood-2020,15 Ortho,D3,3.4,not_applicable,no,NA
+getgood-2020,15 Ortho,D4,4.1,no,yes,N
+getgood-2020,15 Ortho,D4,4.2,no,yes,N
+getgood-2020,15 Ortho,D4,4.3,no,yes,N
+getgood-2020,15 Ortho,D4,4.4,not_applicable,no,NA
+getgood-2020,15 Ortho,D4,4.5,not_applicable,no,NA
+getgood-2020,15 Ortho,D5,5.1,yes,yes,Y
+getgood-2020,15 Ortho,D5,5.2,no,yes,N
+getgood-2020,15 Ortho,D5,5.3,no,yes,N
+gillis-2014,11 Surg,D1,1.1,yes,yes,Y
+gillis-2014,11 Surg,D1,1.2,probably_yes,yes,PY
+gillis-2014,11 Surg,D1,1.3,no,yes,N
+gillis-2014,11 Surg,D2,2.1,yes,yes,Y
+gillis-2014,11 Surg,D2,2.2,yes,yes,Y
+gillis-2014,11 Surg,D2,2.3,no_information,yes,NI
+gillis-2014,11 Surg,D2,2.4,not_applicable,no,NA
+gillis-2014,11 Surg,D2,2.5,not_applicable,no,NA
+gillis-2014,11 Surg,D2,2.6,probably_no,yes,PN
+gillis-2014,11 Surg,D2,2.7,probably_no,yes,PN
+gillis-2014,11 Surg,D3,3.1,no,yes,N
+gillis-2014,11 Surg,D3,3.2,no,yes,N
+gillis-2014,11 Surg,D3,3.3,probably_yes,yes,PY
+gillis-2014,11 Surg,D3,3.4,probably_no,yes,PN
+gillis-2014,11 Surg,D4,4.1,no,yes,N
+gillis-2014,11 Surg,D4,4.2,no,yes,N
+gillis-2014,11 Surg,D4,4.3,not_applicable,no,NA
+gillis-2014,11 Surg,D4,4.4,not_applicable,no,NA
+gillis-2014,11 Surg,D4,4.5,not_applicable,no,NA
+gillis-2014,11 Surg,D5,5.1,probably_yes,yes,PY
+gillis-2014,11 Surg,D5,5.2,no,yes,N
+gillis-2014,11 Surg,D5,5.3,no,yes,N
+grant-2017,11 Surg,D1,1.1,probably_yes,yes,PY
+grant-2017,11 Surg,D1,1.2,no_information,yes,NI
+grant-2017,11 Surg,D1,1.3,probably_no,yes,PN
+grant-2017,11 Surg,D2,2.1,yes,yes,Y
+grant-2017,11 Surg,D2,2.2,yes,yes,Y
+grant-2017,11 Surg,D2,2.3,probably_no,yes,PN
+grant-2017,11 Surg,D2,2.4,not_applicable,no,NA
+grant-2017,11 Surg,D2,2.5,not_applicable,no,NA
+grant-2017,11 Surg,D2,2.6,probably_no,yes,PN
+grant-2017,11 Surg,D2,2.7,probably_no,yes,PN
+grant-2017,11 Surg,D3,3.1,probably_no,yes,PN
+grant-2017,11 Surg,D3,3.2,probably_yes,yes,PY
+grant-2017,11 Surg,D3,3.3,not_applicable,no,NA
+grant-2017,11 Surg,D3,3.4,not_applicable,no,NA
+grant-2017,11 Surg,D4,4.1,no,yes,N
+grant-2017,11 Surg,D4,4.2,no,yes,N
+grant-2017,11 Surg,D4,4.3,not_applicable,no,NA
+grant-2017,11 Surg,D4,4.4,not_applicable,no,NA
+grant-2017,11 Surg,D4,4.5,not_applicable,no,NA
+grant-2017,11 Surg,D5,5.1,no_information,yes,NI
+grant-2017,11 Surg,D5,5.2,probably_no,yes,PN
+grant-2017,11 Surg,D5,5.3,probably_no,yes,PN
+guitton-2019,07 PulmCC,D1,1.1,yes,yes,Y
+guitton-2019,07 PulmCC,D1,1.2,yes,yes,Y
+guitton-2019,07 PulmCC,D1,1.3,no,yes,N
+guitton-2019,07 PulmCC,D2,2.1,yes,yes,Y
+guitton-2019,07 PulmCC,D2,2.2,yes,yes,Y
+guitton-2019,07 PulmCC,D2,2.3,probably_no,yes,PN
+guitton-2019,07 PulmCC,D2,2.4,not_applicable,no,NA
+guitton-2019,07 PulmCC,D2,2.5,not_applicable,no,NA
+guitton-2019,07 PulmCC,D2,2.6,probably_yes,yes,PY
+guitton-2019,07 PulmCC,D2,2.7,not_applicable,no,NA
+guitton-2019,07 PulmCC,D3,3.1,probably_yes,yes,PY
+guitton-2019,07 PulmCC,D3,3.2,not_applicable,no,NA
+guitton-2019,07 PulmCC,D3,3.3,not_applicable,no,NA
+guitton-2019,07 PulmCC,D3,3.4,not_applicable,no,NA
+guitton-2019,07 PulmCC,D4,4.1,no,yes,N
+guitton-2019,07 PulmCC,D4,4.2,no,yes,N
+guitton-2019,07 PulmCC,D4,4.3,not_applicable,no,NA
+guitton-2019,07 PulmCC,D4,4.4,not_applicable,no,NA
+guitton-2019,07 PulmCC,D4,4.5,not_applicable,no,NA
+guitton-2019,07 PulmCC,D5,5.1,probably_yes,yes,PY
+guitton-2019,07 PulmCC,D5,5.2,probably_no,yes,PN
+guitton-2019,07 PulmCC,D5,5.3,probably_no,yes,PN
+gupta-2024,13 Peds,D1,1.1,yes,yes,Y
+gupta-2024,13 Peds,D1,1.2,yes,yes,Y
+gupta-2024,13 Peds,D1,1.3,no,yes,N
+gupta-2024,13 Peds,D2,2.1,no,yes,N
+gupta-2024,13 Peds,D2,2.2,no,yes,N
+gupta-2024,13 Peds,D2,2.3,not_applicable,no,NA
+gupta-2024,13 Peds,D2,2.4,not_applicable,no,NA
+gupta-2024,13 Peds,D2,2.5,not_applicable,no,NA
+gupta-2024,13 Peds,D2,2.6,yes,yes,Y
+gupta-2024,13 Peds,D2,2.7,not_applicable,no,NA
+gupta-2024,13 Peds,D3,3.1,yes,yes,Y
+gupta-2024,13 Peds,D3,3.2,not_applicable,no,NA
+gupta-2024,13 Peds,D3,3.3,not_applicable,no,NA
+gupta-2024,13 Peds,D3,3.4,not_applicable,no,NA
+gupta-2024,13 Peds,D4,4.1,no,yes,N
+gupta-2024,13 Peds,D4,4.2,no,yes,N
+gupta-2024,13 Peds,D4,4.3,no,yes,N
+gupta-2024,13 Peds,D4,4.4,not_applicable,no,NA
+gupta-2024,13 Peds,D4,4.5,not_applicable,no,NA
+gupta-2024,13 Peds,D5,5.1,yes,yes,Y
+gupta-2024,13 Peds,D5,5.2,no,yes,N
+gupta-2024,13 Peds,D5,5.3,no,yes,N
+hamido-2021,15 Ortho,D2,2.1,yes,yes,Y
+hamido-2021,15 Ortho,D2,2.2,yes,yes,Y
+hamido-2021,15 Ortho,D2,2.3,no_information,yes,NI
+hamido-2021,15 Ortho,D2,2.4,not_applicable,no,NA
+hamido-2021,15 Ortho,D2,2.5,not_applicable,no,NA
+hamido-2021,15 Ortho,D2,2.7,not_applicable,no,NA
+hamido-2021,15 Ortho,D3,3.2,not_applicable,no,NA
+hamido-2021,15 Ortho,D3,3.3,not_applicable,no,NA
+hamido-2021,15 Ortho,D3,3.4,not_applicable,no,NA
+hamido-2021,15 Ortho,D4,4.1,no,yes,N
+hamido-2021,15 Ortho,D4,4.2,no,yes,N
+hamido-2021,15 Ortho,D4,4.5,probably_yes,yes,PY
+hamido-2021,15 Ortho,D5,5.3,probably_no,yes,PN
+hanafiah-2022,12 ObGyn,D1,1.1,yes,yes,Y
+hanafiah-2022,12 ObGyn,D1,1.2,no_information,yes,NI
+hanafiah-2022,12 ObGyn,D1,1.3,probably_no,yes,PN
+hanafiah-2022,12 ObGyn,D2,2.1,yes,yes,Y
+hanafiah-2022,12 ObGyn,D2,2.2,yes,yes,Y
+hanafiah-2022,12 ObGyn,D2,2.3,probably_no,yes,PN
+hanafiah-2022,12 ObGyn,D2,2.4,not_applicable,no,NA
+hanafiah-2022,12 ObGyn,D2,2.5,not_applicable,no,NA
+hanafiah-2022,12 ObGyn,D2,2.6,no,yes,N
+hanafiah-2022,12 ObGyn,D2,2.7,probably_yes,yes,PY
+hanafiah-2022,12 ObGyn,D3,3.1,no,yes,N
+hanafiah-2022,12 ObGyn,D3,3.2,no,yes,N
+hanafiah-2022,12 ObGyn,D3,3.3,probably_yes,yes,PY
+hanafiah-2022,12 ObGyn,D3,3.4,probably_yes,yes,PY
+hanafiah-2022,12 ObGyn,D4,4.1,no,yes,N
+hanafiah-2022,12 ObGyn,D4,4.2,probably_no,yes,PN
+hanafiah-2022,12 ObGyn,D4,4.3,probably_yes,yes,PY
+hanafiah-2022,12 ObGyn,D4,4.4,probably_no,yes,PN
+hanafiah-2022,12 ObGyn,D4,4.5,not_applicable,no,NA
+hanafiah-2022,12 ObGyn,D5,5.1,probably_yes,yes,PY
+hanafiah-2022,12 ObGyn,D5,5.2,probably_no,yes,PN
+hanafiah-2022,12 ObGyn,D5,5.3,probably_no,yes,PN
+haney-2004,05 Psych,D1,1.1,no_information,yes,NI
+haney-2004,05 Psych,D1,1.2,no_information,yes,NI
+haney-2004,05 Psych,D1,1.3,not_applicable,no,NA
+haney-2004,05 Psych,D2,2.1,no,yes,N
+haney-2004,05 Psych,D2,2.2,no,yes,N
+haney-2004,05 Psych,D2,2.3,probably_no,yes,PN
+haney-2004,05 Psych,D2,2.4,not_applicable,no,NA
+haney-2004,05 Psych,D2,2.5,not_applicable,no,NA
+haney-2004,05 Psych,D2,2.6,yes,yes,Y
+haney-2004,05 Psych,D2,2.7,not_applicable,no,NA
+haney-2004,05 Psych,D2,2.8,probably_yes,yes,PY
+haney-2004,05 Psych,D3,3.1,no,yes,N
+haney-2004,05 Psych,D3,3.2,no,yes,N
+haney-2004,05 Psych,D3,3.3,probably_yes,yes,PY
+haney-2004,05 Psych,D3,3.4,probably_no,yes,PN
+haney-2004,05 Psych,D4,4.1,probably_no,yes,PN
+haney-2004,05 Psych,D4,4.2,no,yes,N
+haney-2004,05 Psych,D4,4.3,no,yes,N
+haney-2004,05 Psych,D4,4.4,not_applicable,no,NA
+haney-2004,05 Psych,D4,4.5,not_applicable,no,NA
+haney-2004,05 Psych,D5,5.1,no_information,yes,NI
+haney-2004,05 Psych,D5,5.2,probably_yes,yes,PY
+haney-2004,05 Psych,D5,5.3,probably_no,yes,PN
+harmony-outcomes,08 Endo,D1,1.1,yes,yes,Y
+harmony-outcomes,08 Endo,D1,1.2,yes,yes,Y
+harmony-outcomes,08 Endo,D1,1.3,no,yes,N
+harmony-outcomes,08 Endo,D2,2.1,no,yes,N
+harmony-outcomes,08 Endo,D2,2.2,no,yes,N
+harmony-outcomes,08 Endo,D2,2.3,not_applicable,no,NA
+harmony-outcomes,08 Endo,D2,2.4,not_applicable,no,NA
+harmony-outcomes,08 Endo,D2,2.5,not_applicable,no,NA
+harmony-outcomes,08 Endo,D2,2.6,yes,yes,Y
+harmony-outcomes,08 Endo,D2,2.7,not_applicable,no,NA
+harmony-outcomes,08 Endo,D3,3.1,yes,yes,Y
+harmony-outcomes,08 Endo,D3,3.2,not_applicable,no,NA
+harmony-outcomes,08 Endo,D3,3.3,not_applicable,no,NA
+harmony-outcomes,08 Endo,D3,3.4,not_applicable,no,NA
+harmony-outcomes,08 Endo,D4,4.1,no,yes,N
+harmony-outcomes,08 Endo,D4,4.2,no,yes,N
+harmony-outcomes,08 Endo,D4,4.3,no,yes,N
+harmony-outcomes,08 Endo,D4,4.4,not_applicable,no,NA
+harmony-outcomes,08 Endo,D4,4.5,not_applicable,no,NA
+harmony-outcomes,08 Endo,D5,5.1,yes,yes,Y
+harmony-outcomes,08 Endo,D5,5.2,no,yes,N
+harmony-outcomes,08 Endo,D5,5.3,no,yes,N
+heemskerk-2016,09 ID,D1,1.1,yes,yes,Y
+heemskerk-2016,09 ID,D1,1.2,yes,yes,Y
+heemskerk-2016,09 ID,D1,1.3,no,yes,N
+heemskerk-2016,09 ID,D2,2.1,no,yes,N
+heemskerk-2016,09 ID,D2,2.2,no,yes,N
+heemskerk-2016,09 ID,D2,2.3,not_applicable,no,NA
+heemskerk-2016,09 ID,D2,2.4,not_applicable,no,NA
+heemskerk-2016,09 ID,D2,2.5,not_applicable,no,NA
+heemskerk-2016,09 ID,D2,2.6,yes,yes,Y
+heemskerk-2016,09 ID,D2,2.7,not_applicable,no,NA
+heemskerk-2016,09 ID,D3,3.1,probably_yes,yes,PY
+heemskerk-2016,09 ID,D3,3.2,not_applicable,no,NA
+heemskerk-2016,09 ID,D3,3.3,not_applicable,no,NA
+heemskerk-2016,09 ID,D3,3.4,not_applicable,no,NA
+heemskerk-2016,09 ID,D4,4.1,no,yes,N
+heemskerk-2016,09 ID,D4,4.2,no,yes,N
+heemskerk-2016,09 ID,D4,4.3,no,yes,N
+heemskerk-2016,09 ID,D4,4.4,not_applicable,no,NA
+heemskerk-2016,09 ID,D4,4.5,not_applicable,no,NA
+heemskerk-2016,09 ID,D5,5.1,yes,yes,Y
+heemskerk-2016,09 ID,D5,5.2,probably_no,yes,PN
+heemskerk-2016,09 ID,D5,5.3,probably_no,yes,PN
+herrmann-2016,05 Psych,D1,1.1,probably_yes,yes,PY
+herrmann-2016,05 Psych,D1,1.2,no_information,yes,NI
+herrmann-2016,05 Psych,D1,1.3,probably_no,yes,PN
+herrmann-2016,05 Psych,D2,2.1,probably_no,yes,PN
+herrmann-2016,05 Psych,D2,2.2,probably_no,yes,PN
+herrmann-2016,05 Psych,D2,2.3,not_applicable,no,NA
+herrmann-2016,05 Psych,D2,2.4,not_applicable,no,NA
+herrmann-2016,05 Psych,D2,2.5,not_applicable,no,NA
+herrmann-2016,05 Psych,D2,2.6,probably_yes,yes,PY
+herrmann-2016,05 Psych,D2,2.7,not_applicable,no,NA
+herrmann-2016,05 Psych,D3,3.1,no,yes,N
+herrmann-2016,05 Psych,D3,3.2,no,yes,N
+herrmann-2016,05 Psych,D3,3.3,probably_yes,yes,PY
+herrmann-2016,05 Psych,D3,3.4,no_information,yes,NI
+herrmann-2016,05 Psych,D4,4.1,no,yes,N
+herrmann-2016,05 Psych,D4,4.2,no,yes,N
+herrmann-2016,05 Psych,D4,4.3,probably_no,yes,PN
+herrmann-2016,05 Psych,D4,4.4,not_applicable,no,NA
+herrmann-2016,05 Psych,D4,4.5,not_applicable,no,NA
+herrmann-2016,05 Psych,D5,5.1,no_information,yes,NI
+herrmann-2016,05 Psych,D5,5.2,probably_yes,yes,PY
+herrmann-2016,05 Psych,D5,5.3,probably_no,yes,PN
+hill-2017,05 Psych,D1,1.1,no_information,yes,NI
+hill-2017,05 Psych,D1,1.2,no_information,yes,NI
+hill-2017,05 Psych,D1,1.3,probably_no,yes,PN
+hill-2017,05 Psych,D2,2.1,probably_no,yes,PN
+hill-2017,05 Psych,D2,2.2,probably_no,yes,PN
+hill-2017,05 Psych,D2,2.3,not_applicable,no,NA
+hill-2017,05 Psych,D2,2.4,not_applicable,no,NA
+hill-2017,05 Psych,D2,2.5,not_applicable,no,NA
+hill-2017,05 Psych,D2,2.6,yes,yes,Y
+hill-2017,05 Psych,D2,2.7,not_applicable,no,NA
+hill-2017,05 Psych,D3,3.1,probably_yes,yes,PY
+hill-2017,05 Psych,D3,3.2,not_applicable,no,NA
+hill-2017,05 Psych,D3,3.3,not_applicable,no,NA
+hill-2017,05 Psych,D3,3.4,not_applicable,no,NA
+hill-2017,05 Psych,D4,4.1,no,yes,N
+hill-2017,05 Psych,D4,4.2,no,yes,N
+hill-2017,05 Psych,D4,4.3,probably_no,yes,PN
+hill-2017,05 Psych,D4,4.4,not_applicable,no,NA
+hill-2017,05 Psych,D4,4.5,not_applicable,no,NA
+hill-2017,05 Psych,D5,5.1,no_information,yes,NI
+hill-2017,05 Psych,D5,5.2,probably_no,yes,PN
+hill-2017,05 Psych,D5,5.3,probably_no,yes,PN
+host-exam,01 GenMed,D1,1.1,yes,yes,Y | Web-based central randomisation (MRCC IWRS)
+host-exam,01 GenMed,D1,1.2,yes,yes,"Y | Central web system, so allocation was concealed"
+host-exam,01 GenMed,D1,1.3,no,yes,N | Table 1 shows the groups well balanced
+host-exam,01 GenMed,D2,2.1,yes,yes,"Y | Open-label, so participants were aware of their assignment"
+host-exam,01 GenMed,D2,2.2,yes,yes,Y | Investigators were not masked
+host-exam,01 GenMed,D2,2.3,probably_no,yes,"PN | Only 35 patients (0.6%) used a different regimen, and discontinuation was similar (281 vs 272)"
+host-exam,01 GenMed,D2,2.4,not_applicable,no,"NA | Not applicable, as 2.3 is PN"
+host-exam,01 GenMed,D2,2.5,not_applicable,no,"NA | Not applicable, as 2.3 is PN"
+host-exam,01 GenMed,D2,2.6,yes,yes,Y | Intention-to-treat analysis of all randomised patients
+host-exam,01 GenMed,D2,2.7,not_applicable,no,"NA | Not applicable, as 2.6 is Y"
+host-exam,01 GenMed,D3,3.1,yes,yes,"Y | Primary endpoint ascertained in 98.2%, with vital status cross-checked for everyone"
+host-exam,01 GenMed,D3,3.2,not_applicable,no,"NA | Not applicable, as 3.1 is Y"
+host-exam,01 GenMed,D3,3.3,not_applicable,no,"NA | Not applicable, as 3.1 is Y"
+host-exam,01 GenMed,D3,3.4,not_applicable,no,"NA | Not applicable, as 3.1 is Y"
+host-exam,01 GenMed,D4,4.1,no,yes,N | Endpoint definitions were standard and applied the same way in both arms
+host-exam,01 GenMed,D4,4.2,probably_no,yes,"PN | Investigators knew the allocation, but a blinded independent committee adjudicated all events, and death was confirmed from national registries"
+host-exam,01 GenMed,D4,4.3,not_applicable,no,"NA | Not applicable, as 4.2 is PN"
+host-exam,01 GenMed,D4,4.4,not_applicable,no,"NA | Not applicable, as 4.2 is PN"
+host-exam,01 GenMed,D4,4.5,not_applicable,no,"NA | Not applicable, as 4.2 is PN"
+host-exam,01 GenMed,D5,5.1,yes,yes,"Y | The primary composite and time frame match the registered outcome (NCT02044250, registered January 2014). The sample size and a single Cox model for the primary endpoint were prespecified."
+host-exam,01 GenMed,D5,5.2,no,yes,N | The outcome matches the registered one
+host-exam,01 GenMed,D5,5.3,no,yes,N | Only one analysis of the primary composite is reported
+hundscheid-2022,13 Peds,D1,1.1,yes,yes,Y
+hundscheid-2022,13 Peds,D1,1.2,yes,yes,Y
+hundscheid-2022,13 Peds,D1,1.3,no,yes,N
+hundscheid-2022,13 Peds,D2,2.1,yes,yes,Y
+hundscheid-2022,13 Peds,D2,2.2,yes,yes,Y
+hundscheid-2022,13 Peds,D2,2.3,probably_no,yes,PN
+hundscheid-2022,13 Peds,D2,2.4,not_applicable,no,NA
+hundscheid-2022,13 Peds,D2,2.5,not_applicable,no,NA
+hundscheid-2022,13 Peds,D2,2.6,yes,yes,Y
+hundscheid-2022,13 Peds,D2,2.7,not_applicable,no,NA
+hundscheid-2022,13 Peds,D3,3.1,yes,yes,Y
+hundscheid-2022,13 Peds,D3,3.2,not_applicable,no,NA
+hundscheid-2022,13 Peds,D3,3.3,not_applicable,no,NA
+hundscheid-2022,13 Peds,D3,3.4,not_applicable,no,NA
+hundscheid-2022,13 Peds,D4,4.1,no,yes,N
+hundscheid-2022,13 Peds,D4,4.2,no,yes,N
+hundscheid-2022,13 Peds,D4,4.3,probably_yes,yes,PY
+hundscheid-2022,13 Peds,D4,4.4,probably_no,yes,PN
+hundscheid-2022,13 Peds,D4,4.5,not_applicable,no,NA
+hundscheid-2022,13 Peds,D5,5.1,yes,yes,Y
+hundscheid-2022,13 Peds,D5,5.2,no,yes,N
+hundscheid-2022,13 Peds,D5,5.3,no,yes,N
+ibrahim-2017,15 Ortho,D1,1.1,no,yes,N
+ibrahim-2017,15 Ortho,D1,1.2,no,yes,N
+ibrahim-2017,15 Ortho,D1,1.3,probably_no,yes,PN
+ibrahim-2017,15 Ortho,D2,2.1,yes,yes,Y
+ibrahim-2017,15 Ortho,D2,2.2,yes,yes,Y
+ibrahim-2017,15 Ortho,D2,2.3,probably_no,yes,PN
+ibrahim-2017,15 Ortho,D2,2.4,not_applicable,no,NA
+ibrahim-2017,15 Ortho,D2,2.5,not_applicable,no,NA
+ibrahim-2017,15 Ortho,D2,2.6,probably_no,yes,PN
+ibrahim-2017,15 Ortho,D2,2.7,probably_no,yes,PN
+ibrahim-2017,15 Ortho,D3,3.1,probably_yes,yes,PY
+ibrahim-2017,15 Ortho,D3,3.2,not_applicable,no,NA
+ibrahim-2017,15 Ortho,D3,3.3,not_applicable,no,NA
+ibrahim-2017,15 Ortho,D3,3.4,not_applicable,no,NA
+ibrahim-2017,15 Ortho,D4,4.1,no,yes,N
+ibrahim-2017,15 Ortho,D4,4.2,no,yes,N
+ibrahim-2017,15 Ortho,D4,4.3,yes,yes,Y
+ibrahim-2017,15 Ortho,D4,4.4,probably_yes,yes,PY
+ibrahim-2017,15 Ortho,D4,4.5,probably_no,yes,PN
+ibrahim-2017,15 Ortho,D5,5.1,probably_no,yes,PN
+ibrahim-2017,15 Ortho,D5,5.2,probably_no,yes,PN
+ibrahim-2017,15 Ortho,D5,5.3,probably_no,yes,PN
+jaber-2016,07 PulmCC,D1,1.1,yes,yes,Y | Computer-generated 1:1 sequence made by a statistician not involved in eligibility or outcome assessment.
+jaber-2016,07 PulmCC,D1,1.2,probably_yes,yes,PY | Opaque sealed envelopes were used. Sequential numbering is not stated.
+jaber-2016,07 PulmCC,D1,1.3,no,yes,N | Baseline characteristics were similar (Table 1). The PaO2/FiO2 difference (107 vs 140) is consistent with chance.
+jaber-2016,07 PulmCC,D2,2.1,probably_no,yes,PN | The sham cannula and masked flow meter kept patients unaware. They were also hypoxaemic and about to be intubated.
+jaber-2016,07 PulmCC,D2,2.2,probably_yes,yes,"PY | The operator could notice the HFNC flow (stated in the limitations), so carers were not fully blinded."
+jaber-2016,07 PulmCC,D2,2.3,probably_no,yes,PN | There is no sign of deviations from the intended intervention arising from the trial context.
+jaber-2016,07 PulmCC,D2,2.4,not_applicable,no,NA | Not applicable because 2.3 was PN.
+jaber-2016,07 PulmCC,D2,2.5,not_applicable,no,NA | Not applicable because 2.3 was PN.
+jaber-2016,07 PulmCC,D2,2.6,probably_yes,yes,"PY | The analysis was ITT. One patient was excluded for a missing SpO2 value, which is a minor modification."
+jaber-2016,07 PulmCC,D2,2.7,not_applicable,no,NA | Not applicable because 2.6 was PY.
+jaber-2016,07 PulmCC,D3,3.1,probably_yes,yes,"PY | Day-28 status is reported for 49 of 50 randomised patients (98%). The single exclusion was for unrecorded SpO2, not for mortality."
+jaber-2016,07 PulmCC,D3,3.2,not_applicable,no,NA | Not applicable because 3.1 was PY.
+jaber-2016,07 PulmCC,D3,3.3,not_applicable,no,NA | Not applicable because 3.1 was PY.
+jaber-2016,07 PulmCC,D3,3.4,not_applicable,no,NA | Not applicable because 3.1 was PY.
+jaber-2016,07 PulmCC,D4,4.1,no,yes,N | Vital status is an objective measure.
+jaber-2016,07 PulmCC,D4,4.2,no,yes,N | The measurement could not differ between groups.
+jaber-2016,07 PulmCC,D4,4.3,not_applicable,no,NA | Not applicable because the outcome is objective.
+jaber-2016,07 PulmCC,D4,4.4,not_applicable,no,NA | Not applicable because the outcome is objective.
+jaber-2016,07 PulmCC,D4,4.5,not_applicable,no,NA | Not applicable because the outcome is objective.
+jaber-2016,07 PulmCC,D5,5.1,probably_yes,yes,PY | Mortality at 28 days was in the registry record (registered Aug 2015) and the published protocol and analysis plan.
+jaber-2016,07 PulmCC,D5,5.2,no,yes,"N | There is one outcome definition and one time point, with no sign of multiple measurements or analyses."
+jaber-2016,07 PulmCC,D5,5.3,no,yes,"N | There is one ITT result, with no sign of selection among several analyses."
+jindani-2016,09 ID,D1,1.1,yes,yes,Y
+jindani-2016,09 ID,D1,1.2,yes,yes,Y
+jindani-2016,09 ID,D1,1.3,no,yes,N
+jindani-2016,09 ID,D2,2.1,yes,yes,Y
+jindani-2016,09 ID,D2,2.2,yes,yes,Y
+jindani-2016,09 ID,D2,2.3,probably_no,yes,PN
+jindani-2016,09 ID,D2,2.4,not_applicable,no,NA
+jindani-2016,09 ID,D2,2.5,not_applicable,no,NA
+jindani-2016,09 ID,D2,2.6,yes,yes,Y
+jindani-2016,09 ID,D2,2.7,not_applicable,no,NA
+jindani-2016,09 ID,D3,3.1,yes,yes,Y
+jindani-2016,09 ID,D3,3.2,not_applicable,no,NA
+jindani-2016,09 ID,D3,3.3,not_applicable,no,NA
+jindani-2016,09 ID,D3,3.4,not_applicable,no,NA
+jindani-2016,09 ID,D4,4.1,no,yes,N
+jindani-2016,09 ID,D4,4.2,no,yes,N
+jindani-2016,09 ID,D4,4.3,no,yes,N
+jindani-2016,09 ID,D4,4.4,not_applicable,no,NA
+jindani-2016,09 ID,D4,4.5,not_applicable,no,NA
+jindani-2016,09 ID,D5,5.1,no_information,yes,NI
+jindani-2016,09 ID,D5,5.2,no,yes,N
+jindani-2016,09 ID,D5,5.3,no,yes,N
+kang25-recovery-2020,02 Cardio,D1,1.1,yes,yes,Y
+kang25-recovery-2020,02 Cardio,D1,1.2,yes,yes,Y
+kang25-recovery-2020,02 Cardio,D1,1.3,no,yes,N
+kang25-recovery-2020,02 Cardio,D2,2.1,yes,yes,Y
+kang25-recovery-2020,02 Cardio,D2,2.2,yes,yes,Y
+kang25-recovery-2020,02 Cardio,D2,2.3,probably_no,yes,PN
+kang25-recovery-2020,02 Cardio,D2,2.4,not_applicable,no,NA
+kang25-recovery-2020,02 Cardio,D2,2.5,not_applicable,no,NA
+kang25-recovery-2020,02 Cardio,D2,2.6,yes,yes,Y
+kang25-recovery-2020,02 Cardio,D2,2.7,not_applicable,no,NA
+kang25-recovery-2020,02 Cardio,D3,3.1,yes,yes,Y
+kang25-recovery-2020,02 Cardio,D3,3.2,not_applicable,no,NA
+kang25-recovery-2020,02 Cardio,D3,3.3,not_applicable,no,NA
+kang25-recovery-2020,02 Cardio,D3,3.4,not_applicable,no,NA
+kang25-recovery-2020,02 Cardio,D4,4.1,no,yes,N
+kang25-recovery-2020,02 Cardio,D4,4.2,no,yes,N
+kang25-recovery-2020,02 Cardio,D4,4.3,probably_yes,yes,PY
+kang25-recovery-2020,02 Cardio,D4,4.4,probably_no,yes,PN
+kang25-recovery-2020,02 Cardio,D4,4.5,not_applicable,no,NA
+kang25-recovery-2020,02 Cardio,D5,5.1,probably_yes,yes,PY
+kang25-recovery-2020,02 Cardio,D5,5.2,no,yes,N
+kang25-recovery-2020,02 Cardio,D5,5.3,no,yes,N
+leader,08 Endo,D1,1.1,yes,yes,Y
+leader,08 Endo,D1,1.2,yes,yes,Y
+leader,08 Endo,D1,1.3,no,yes,N
+leader,08 Endo,D2,2.1,no,yes,N
+leader,08 Endo,D2,2.2,no,yes,N
+leader,08 Endo,D2,2.3,not_applicable,no,NA
+leader,08 Endo,D2,2.4,not_applicable,no,NA
+leader,08 Endo,D2,2.5,not_applicable,no,NA
+leader,08 Endo,D2,2.6,yes,yes,Y
+leader,08 Endo,D2,2.7,not_applicable,no,NA
+leader,08 Endo,D3,3.1,yes,yes,Y
+leader,08 Endo,D3,3.2,not_applicable,no,NA
+leader,08 Endo,D3,3.3,not_applicable,no,NA
+leader,08 Endo,D3,3.4,not_applicable,no,NA
+leader,08 Endo,D4,4.1,no,yes,N
+leader,08 Endo,D4,4.2,no,yes,N
+leader,08 Endo,D4,4.3,not_applicable,no,NA
+leader,08 Endo,D4,4.4,not_applicable,no,NA
+leader,08 Endo,D4,4.5,not_applicable,no,NA
+leader,08 Endo,D5,5.1,yes,yes,Y
+leader,08 Endo,D5,5.2,no,yes,N
+leader,08 Endo,D5,5.3,no,yes,N
+levin-2011,05 Psych,D1,1.1,yes,yes,Y
+levin-2011,05 Psych,D1,1.2,probably_yes,yes,PY
+levin-2011,05 Psych,D1,1.3,no,yes,N
+levin-2011,05 Psych,D2,2.1,probably_no,yes,PN
+levin-2011,05 Psych,D2,2.2,probably_no,yes,PN
+levin-2011,05 Psych,D2,2.3,not_applicable,no,NA
+levin-2011,05 Psych,D2,2.4,not_applicable,no,NA
+levin-2011,05 Psych,D2,2.5,not_applicable,no,NA
+levin-2011,05 Psych,D2,2.6,yes,yes,Y
+levin-2011,05 Psych,D2,2.7,not_applicable,no,NA
+levin-2011,05 Psych,D3,3.1,no,yes,N
+levin-2011,05 Psych,D3,3.2,yes,yes,Y
+levin-2011,05 Psych,D3,3.3,not_applicable,no,NA
+levin-2011,05 Psych,D3,3.4,not_applicable,no,NA
+levin-2011,05 Psych,D4,4.1,no,yes,N
+levin-2011,05 Psych,D4,4.2,no,yes,N
+levin-2011,05 Psych,D4,4.3,probably_no,yes,PN
+levin-2011,05 Psych,D4,4.4,not_applicable,no,NA
+levin-2011,05 Psych,D4,4.5,not_applicable,no,NA
+levin-2011,05 Psych,D5,5.1,probably_yes,yes,PY
+levin-2011,05 Psych,D5,5.2,no,yes,N
+levin-2011,05 Psych,D5,5.3,no,yes,N
+levin-2016,05 Psych,D1,1.1,yes,yes,Y
+levin-2016,05 Psych,D1,1.2,probably_yes,yes,PY
+levin-2016,05 Psych,D1,1.3,no,yes,N
+levin-2016,05 Psych,D2,2.1,no,yes,N
+levin-2016,05 Psych,D2,2.2,no,yes,N
+levin-2016,05 Psych,D2,2.3,not_applicable,no,NA
+levin-2016,05 Psych,D2,2.4,not_applicable,no,NA
+levin-2016,05 Psych,D2,2.5,not_applicable,no,NA
+levin-2016,05 Psych,D2,2.6,yes,yes,Y
+levin-2016,05 Psych,D2,2.7,not_applicable,no,NA
+levin-2016,05 Psych,D3,3.1,probably_yes,yes,PY
+levin-2016,05 Psych,D3,3.2,not_applicable,no,NA
+levin-2016,05 Psych,D3,3.3,not_applicable,no,NA
+levin-2016,05 Psych,D3,3.4,not_applicable,no,NA
+levin-2016,05 Psych,D4,4.1,no,yes,N
+levin-2016,05 Psych,D4,4.2,no,yes,N
+levin-2016,05 Psych,D4,4.3,probably_no,yes,PN
+levin-2016,05 Psych,D4,4.4,not_applicable,no,NA
+levin-2016,05 Psych,D4,4.5,not_applicable,no,NA
+levin-2016,05 Psych,D5,5.1,probably_yes,yes,PY
+levin-2016,05 Psych,D5,5.2,probably_no,yes,PN
+levin-2016,05 Psych,D5,5.3,probably_no,yes,PN
+lv-2023,14 Neph,D1,1.1,yes,yes,Y
+lv-2023,14 Neph,D1,1.2,probably_yes,yes,PY
+lv-2023,14 Neph,D1,1.3,no,yes,N
+lv-2023,14 Neph,D2,2.1,no,yes,N
+lv-2023,14 Neph,D2,2.2,no,yes,N
+lv-2023,14 Neph,D2,2.3,not_applicable,no,NA
+lv-2023,14 Neph,D2,2.4,not_applicable,no,NA
+lv-2023,14 Neph,D2,2.5,not_applicable,no,NA
+lv-2023,14 Neph,D2,2.6,probably_yes,yes,PY
+lv-2023,14 Neph,D2,2.7,not_applicable,no,NA
+lv-2023,14 Neph,D3,3.1,no,yes,N
+lv-2023,14 Neph,D3,3.2,probably_yes,yes,PY
+lv-2023,14 Neph,D3,3.3,not_applicable,no,NA
+lv-2023,14 Neph,D3,3.4,not_applicable,no,NA
+lv-2023,14 Neph,D4,4.1,no,yes,N
+lv-2023,14 Neph,D4,4.2,no,yes,N
+lv-2023,14 Neph,D4,4.3,not_applicable,no,NA
+lv-2023,14 Neph,D4,4.4,not_applicable,no,NA
+lv-2023,14 Neph,D4,4.5,not_applicable,no,NA
+lv-2023,14 Neph,D5,5.1,probably_yes,yes,PY
+lv-2023,14 Neph,D5,5.2,no,yes,N
+lv-2023,14 Neph,D5,5.3,no,yes,N
+monaleesa-2,03 Onc,D1,1.1,yes,yes,Y
+monaleesa-2,03 Onc,D1,1.2,probably_yes,yes,PY
+monaleesa-2,03 Onc,D1,1.3,no,yes,N
+monaleesa-2,03 Onc,D2,2.1,no,yes,N
+monaleesa-2,03 Onc,D2,2.2,no,yes,N
+monaleesa-2,03 Onc,D2,2.3,not_applicable,no,NA
+monaleesa-2,03 Onc,D2,2.4,not_applicable,no,NA
+monaleesa-2,03 Onc,D2,2.5,not_applicable,no,NA
+monaleesa-2,03 Onc,D2,2.6,yes,yes,Y
+monaleesa-2,03 Onc,D2,2.7,not_applicable,no,NA
+monaleesa-2,03 Onc,D3,3.1,yes,yes,Y
+monaleesa-2,03 Onc,D3,3.2,not_applicable,no,NA
+monaleesa-2,03 Onc,D3,3.3,not_applicable,no,NA
+monaleesa-2,03 Onc,D3,3.4,not_applicable,no,NA
+monaleesa-2,03 Onc,D4,4.1,no,yes,N
+monaleesa-2,03 Onc,D4,4.2,no,yes,N
+monaleesa-2,03 Onc,D4,4.3,probably_no,yes,PN
+monaleesa-2,03 Onc,D4,4.4,not_applicable,no,NA
+monaleesa-2,03 Onc,D4,4.5,not_applicable,no,NA
+monaleesa-2,03 Onc,D5,5.1,yes,yes,Y
+monaleesa-2,03 Onc,D5,5.2,no,yes,N
+monaleesa-2,03 Onc,D5,5.3,no,yes,N
+monaleesa-3,03 Onc,D1,1.1,yes,yes,Y
+monaleesa-3,03 Onc,D1,1.2,yes,yes,Y
+monaleesa-3,03 Onc,D1,1.3,no,yes,N
+monaleesa-3,03 Onc,D2,2.1,no,yes,N
+monaleesa-3,03 Onc,D2,2.2,no,yes,N
+monaleesa-3,03 Onc,D2,2.3,not_applicable,no,NA
+monaleesa-3,03 Onc,D2,2.4,not_applicable,no,NA
+monaleesa-3,03 Onc,D2,2.5,not_applicable,no,NA
+monaleesa-3,03 Onc,D2,2.6,yes,yes,Y
+monaleesa-3,03 Onc,D2,2.7,not_applicable,no,NA
+monaleesa-3,03 Onc,D3,3.1,yes,yes,Y
+monaleesa-3,03 Onc,D3,3.2,not_applicable,no,NA
+monaleesa-3,03 Onc,D3,3.3,not_applicable,no,NA
+monaleesa-3,03 Onc,D3,3.4,not_applicable,no,NA
+monaleesa-3,03 Onc,D4,4.1,no,yes,N
+monaleesa-3,03 Onc,D4,4.2,no,yes,N
+monaleesa-3,03 Onc,D4,4.3,no,yes,N
+monaleesa-3,03 Onc,D4,4.4,not_applicable,no,NA
+monaleesa-3,03 Onc,D4,4.5,not_applicable,no,NA
+monaleesa-3,03 Onc,D5,5.1,yes,yes,Y
+monaleesa-3,03 Onc,D5,5.2,no,yes,N
+monaleesa-3,03 Onc,D5,5.3,no,yes,N
+monaleesa-7,03 Onc,D1,1.1,yes,yes,Y
+monaleesa-7,03 Onc,D1,1.2,yes,yes,Y
+monaleesa-7,03 Onc,D1,1.3,no,yes,N
+monaleesa-7,03 Onc,D2,2.1,no,yes,N
+monaleesa-7,03 Onc,D2,2.2,no,yes,N
+monaleesa-7,03 Onc,D2,2.3,not_applicable,no,NA
+monaleesa-7,03 Onc,D2,2.4,not_applicable,no,NA
+monaleesa-7,03 Onc,D2,2.5,not_applicable,no,NA
+monaleesa-7,03 Onc,D2,2.6,yes,yes,Y
+monaleesa-7,03 Onc,D2,2.7,not_applicable,no,NA
+monaleesa-7,03 Onc,D3,3.1,yes,yes,Y
+monaleesa-7,03 Onc,D3,3.2,not_applicable,no,NA
+monaleesa-7,03 Onc,D3,3.3,not_applicable,no,NA
+monaleesa-7,03 Onc,D3,3.4,not_applicable,no,NA
+monaleesa-7,03 Onc,D4,4.1,no,yes,N
+monaleesa-7,03 Onc,D4,4.2,no,yes,N
+monaleesa-7,03 Onc,D4,4.3,no,yes,N
+monaleesa-7,03 Onc,D4,4.4,not_applicable,no,NA
+monaleesa-7,03 Onc,D4,4.5,not_applicable,no,NA
+monaleesa-7,03 Onc,D5,5.1,yes,yes,Y
+monaleesa-7,03 Onc,D5,5.2,no,yes,N
+monaleesa-7,03 Onc,D5,5.3,no,yes,N
+monarch-2,03 Onc,D1,1.1,yes,yes,Y
+monarch-2,03 Onc,D1,1.2,yes,yes,Y
+monarch-2,03 Onc,D1,1.3,no,yes,N
+monarch-2,03 Onc,D2,2.1,no,yes,N
+monarch-2,03 Onc,D2,2.2,no,yes,N
+monarch-2,03 Onc,D2,2.3,not_applicable,no,NA
+monarch-2,03 Onc,D2,2.4,not_applicable,no,NA
+monarch-2,03 Onc,D2,2.5,not_applicable,no,NA
+monarch-2,03 Onc,D2,2.6,yes,yes,Y
+monarch-2,03 Onc,D2,2.7,not_applicable,no,NA
+monarch-2,03 Onc,D3,3.1,probably_yes,yes,PY
+monarch-2,03 Onc,D3,3.2,not_applicable,no,NA
+monarch-2,03 Onc,D3,3.3,not_applicable,no,NA
+monarch-2,03 Onc,D3,3.4,not_applicable,no,NA
+monarch-2,03 Onc,D4,4.1,no,yes,N
+monarch-2,03 Onc,D4,4.2,probably_no,yes,PN
+monarch-2,03 Onc,D4,4.3,probably_no,yes,PN
+monarch-2,03 Onc,D4,4.4,not_applicable,no,NA
+monarch-2,03 Onc,D4,4.5,not_applicable,no,NA
+monarch-2,03 Onc,D5,5.1,yes,yes,Y
+monarch-2,03 Onc,D5,5.2,no,yes,N
+monarch-2,03 Onc,D5,5.3,no,yes,N
+monarch-3,03 Onc,D1,1.1,yes,yes,Y
+monarch-3,03 Onc,D1,1.2,yes,yes,Y
+monarch-3,03 Onc,D1,1.3,no,yes,N
+monarch-3,03 Onc,D2,2.1,no,yes,N
+monarch-3,03 Onc,D2,2.2,no,yes,N
+monarch-3,03 Onc,D2,2.3,not_applicable,no,NA
+monarch-3,03 Onc,D2,2.4,not_applicable,no,NA
+monarch-3,03 Onc,D2,2.5,not_applicable,no,NA
+monarch-3,03 Onc,D2,2.6,yes,yes,Y
+monarch-3,03 Onc,D2,2.7,not_applicable,no,NA
+monarch-3,03 Onc,D3,3.1,yes,yes,Y
+monarch-3,03 Onc,D3,3.2,not_applicable,no,NA
+monarch-3,03 Onc,D3,3.3,not_applicable,no,NA
+monarch-3,03 Onc,D3,3.4,not_applicable,no,NA
+monarch-3,03 Onc,D4,4.1,no,yes,N
+monarch-3,03 Onc,D4,4.2,no,yes,N
+monarch-3,03 Onc,D4,4.3,probably_no,yes,PN
+monarch-3,03 Onc,D4,4.4,not_applicable,no,NA
+monarch-3,03 Onc,D4,4.5,not_applicable,no,NA
+monarch-3,03 Onc,D5,5.1,yes,yes,Y
+monarch-3,03 Onc,D5,5.2,no,yes,N
+monarch-3,03 Onc,D5,5.3,no,yes,N
+monarch-plus,03 Onc,D1,1.1,yes,yes,"Y | Computer-generated random sequence, assigned through an interactive web response system."
+monarch-plus,03 Onc,D1,1.2,yes,yes,"Y | Central web-based allocation, block size 6, stratified."
+monarch-plus,03 Onc,D1,1.3,no,yes,N | Baseline characteristics were well balanced (Table 1).
+monarch-plus,03 Onc,D2,2.1,no,yes,N | Double-blind with matching placebo; patients and investigators were masked.
+monarch-plus,03 Onc,D2,2.2,no,yes,N | Same as 2.1 for carers and investigators.
+monarch-plus,03 Onc,D2,2.3,not_applicable,no,NA | No deviations arising from the trial context were identified.
+monarch-plus,03 Onc,D2,2.4,not_applicable,no,NA | Follows from 2.3.
+monarch-plus,03 Onc,D2,2.5,not_applicable,no,NA | Follows from 2.3.
+monarch-plus,03 Onc,D2,2.6,yes,yes,Y | Analysis was intention-to-treat on all 207 and 99 randomised patients.
+monarch-plus,03 Onc,D2,2.7,not_applicable,no,NA | Follows from 2.6.
+monarch-plus,03 Onc,D3,3.1,yes,yes,"Y | All randomised patients were analysed. Loss to follow-up and withdrawals were few (about 5 vs 5 of 207 vs 99), and non-completers were mostly still on treatment."
+monarch-plus,03 Onc,D3,3.2,not_applicable,no,NA | Follows from 3.1.
+monarch-plus,03 Onc,D3,3.3,not_applicable,no,NA | Follows from 3.1.
+monarch-plus,03 Onc,D3,3.4,not_applicable,no,NA | Follows from 3.1.
+monarch-plus,03 Onc,D4,4.1,no,yes,"N | PFS is defined by RECIST v1.1 and measured the same way in both arms, on a fixed imaging schedule."
+monarch-plus,03 Onc,D4,4.2,no,yes,N | Same method and schedule in both arms.
+monarch-plus,03 Onc,D4,4.3,no,yes,N | Investigators were masked to allocation.
+monarch-plus,03 Onc,D4,4.4,not_applicable,no,NA | Follows from 4.3.
+monarch-plus,03 Onc,D4,4.5,not_applicable,no,NA | Follows from 4.3.
+monarch-plus,03 Onc,D5,5.1,yes,yes,"Y | The primary PFS endpoint, test, stratification and O'Brien-Fleming interim rule were pre-specified. SAP v1 (8 Mar 2019) predates the 29 Mar 2019 data cut-off."
+monarch-plus,03 Onc,D5,5.2,no,yes,"N | Only one PFS result is reported (HR 0.499), matching the registry."
+monarch-plus,03 Onc,D5,5.3,no,yes,N | Only one PFS analysis is reported.
+nefigard,14 Neph,D1,1.1,yes,yes,Y
+nefigard,14 Neph,D1,1.2,yes,yes,Y
+nefigard,14 Neph,D1,1.3,no,yes,N
+nefigard,14 Neph,D2,2.1,no,yes,N
+nefigard,14 Neph,D2,2.2,no,yes,N
+nefigard,14 Neph,D2,2.3,not_applicable,no,NA
+nefigard,14 Neph,D2,2.4,not_applicable,no,NA
+nefigard,14 Neph,D2,2.5,not_applicable,no,NA
+nefigard,14 Neph,D2,2.6,probably_yes,yes,PY
+nefigard,14 Neph,D2,2.7,not_applicable,no,NA
+nefigard,14 Neph,D3,3.1,no,yes,N
+nefigard,14 Neph,D3,3.2,probably_yes,yes,PY
+nefigard,14 Neph,D3,3.3,not_applicable,no,NA
+nefigard,14 Neph,D3,3.4,not_applicable,no,NA
+nefigard,14 Neph,D4,4.1,no,yes,N
+nefigard,14 Neph,D4,4.2,no,yes,N
+nefigard,14 Neph,D4,4.3,no,yes,N
+nefigard,14 Neph,D4,4.4,not_applicable,no,NA
+nefigard,14 Neph,D4,4.5,not_applicable,no,NA
+nefigard,14 Neph,D5,5.1,no,yes,N
+nefigard,14 Neph,D5,5.2,probably_yes,yes,PY
+nefigard,14 Neph,D5,5.3,probably_no,yes,PN
+paloma-2,03 Onc,D1,1.1,yes,yes,Y
+paloma-2,03 Onc,D1,1.2,yes,yes,Y
+paloma-2,03 Onc,D1,1.3,no,yes,N
+paloma-2,03 Onc,D2,2.1,no,yes,N
+paloma-2,03 Onc,D2,2.2,no,yes,N
+paloma-2,03 Onc,D2,2.3,not_applicable,no,NA
+paloma-2,03 Onc,D2,2.4,not_applicable,no,NA
+paloma-2,03 Onc,D2,2.5,not_applicable,no,NA
+paloma-2,03 Onc,D2,2.6,yes,yes,Y
+paloma-2,03 Onc,D2,2.7,not_applicable,no,NA
+paloma-2,03 Onc,D3,3.1,yes,yes,Y
+paloma-2,03 Onc,D3,3.2,not_applicable,no,NA
+paloma-2,03 Onc,D3,3.3,not_applicable,no,NA
+paloma-2,03 Onc,D3,3.4,not_applicable,no,NA
+paloma-2,03 Onc,D4,4.1,no,yes,N
+paloma-2,03 Onc,D4,4.2,no,yes,N
+paloma-2,03 Onc,D4,4.3,not_applicable,no,NA
+paloma-2,03 Onc,D4,4.4,not_applicable,no,NA
+paloma-2,03 Onc,D4,4.5,not_applicable,no,NA
+paloma-2,03 Onc,D5,5.1,yes,yes,Y
+paloma-2,03 Onc,D5,5.2,no,yes,N
+paloma-2,03 Onc,D5,5.3,no,yes,N
+pioneer-6,08 Endo,D1,1.1,yes,yes,Y
+pioneer-6,08 Endo,D1,1.2,probably_yes,yes,PY
+pioneer-6,08 Endo,D1,1.3,no,yes,N
+pioneer-6,08 Endo,D2,2.1,no,yes,N
+pioneer-6,08 Endo,D2,2.2,no,yes,N
+pioneer-6,08 Endo,D2,2.3,not_applicable,no,NA
+pioneer-6,08 Endo,D2,2.4,not_applicable,no,NA
+pioneer-6,08 Endo,D2,2.5,not_applicable,no,NA
+pioneer-6,08 Endo,D2,2.6,yes,yes,Y
+pioneer-6,08 Endo,D2,2.7,not_applicable,no,NA
+pioneer-6,08 Endo,D3,3.1,yes,yes,Y
+pioneer-6,08 Endo,D3,3.2,not_applicable,no,NA
+pioneer-6,08 Endo,D3,3.3,not_applicable,no,NA
+pioneer-6,08 Endo,D3,3.4,not_applicable,no,NA
+pioneer-6,08 Endo,D4,4.1,no,yes,N
+pioneer-6,08 Endo,D4,4.2,no,yes,N
+pioneer-6,08 Endo,D4,4.3,not_applicable,no,NA
+pioneer-6,08 Endo,D4,4.4,not_applicable,no,NA
+pioneer-6,08 Endo,D4,4.5,not_applicable,no,NA
+pioneer-6,08 Endo,D5,5.1,yes,yes,Y
+pioneer-6,08 Endo,D5,5.2,no,yes,N
+pioneer-6,08 Endo,D5,5.3,no,yes,N
+potsiurko-2022,13 Peds,D1,1.1,yes,yes,Y
+potsiurko-2022,13 Peds,D1,1.2,no_information,yes,NI
+potsiurko-2022,13 Peds,D1,1.3,no,yes,N
+potsiurko-2022,13 Peds,D2,2.1,yes,yes,Y
+potsiurko-2022,13 Peds,D2,2.2,yes,yes,Y
+potsiurko-2022,13 Peds,D2,2.3,probably_no,yes,PN
+potsiurko-2022,13 Peds,D2,2.4,not_applicable,no,NA
+potsiurko-2022,13 Peds,D2,2.5,not_applicable,no,NA
+potsiurko-2022,13 Peds,D2,2.6,yes,yes,Y
+potsiurko-2022,13 Peds,D2,2.7,not_applicable,no,NA
+potsiurko-2022,13 Peds,D3,3.1,yes,yes,Y
+potsiurko-2022,13 Peds,D3,3.2,not_applicable,no,NA
+potsiurko-2022,13 Peds,D3,3.3,not_applicable,no,NA
+potsiurko-2022,13 Peds,D3,3.4,not_applicable,no,NA
+potsiurko-2022,13 Peds,D4,4.1,no,yes,N
+potsiurko-2022,13 Peds,D4,4.2,no,yes,N
+potsiurko-2022,13 Peds,D4,4.3,probably_yes,yes,PY
+potsiurko-2022,13 Peds,D4,4.4,probably_no,yes,PN
+potsiurko-2022,13 Peds,D4,4.5,not_applicable,no,NA
+potsiurko-2022,13 Peds,D5,5.1,probably_yes,yes,PY
+potsiurko-2022,13 Peds,D5,5.2,probably_no,yes,PN
+potsiurko-2022,13 Peds,D5,5.3,probably_no,yes,PN
+rewind,08 Endo,D1,1.1,yes,yes,Y
+rewind,08 Endo,D1,1.2,yes,yes,Y
+rewind,08 Endo,D1,1.3,no,yes,N
+rewind,08 Endo,D2,2.1,no,yes,N
+rewind,08 Endo,D2,2.2,no,yes,N
+rewind,08 Endo,D2,2.3,not_applicable,no,NA
+rewind,08 Endo,D2,2.4,not_applicable,no,NA
+rewind,08 Endo,D2,2.5,not_applicable,no,NA
+rewind,08 Endo,D2,2.6,yes,yes,Y
+rewind,08 Endo,D2,2.7,not_applicable,no,NA
+rewind,08 Endo,D3,3.1,yes,yes,Y
+rewind,08 Endo,D3,3.2,not_applicable,no,NA
+rewind,08 Endo,D3,3.3,not_applicable,no,NA
+rewind,08 Endo,D3,3.4,not_applicable,no,NA
+rewind,08 Endo,D4,4.1,no,yes,N
+rewind,08 Endo,D4,4.2,no,yes,N
+rewind,08 Endo,D4,4.3,not_applicable,no,NA
+rewind,08 Endo,D4,4.4,not_applicable,no,NA
+rewind,08 Endo,D4,4.5,not_applicable,no,NA
+rewind,08 Endo,D5,5.1,yes,yes,Y
+rewind,08 Endo,D5,5.2,no,yes,N
+rewind,08 Endo,D5,5.3,no,yes,N
+rosen-2021,07 PulmCC,D1,1.1,probably_yes,yes,PY
+rosen-2021,07 PulmCC,D1,1.2,probably_yes,yes,PY
+rosen-2021,07 PulmCC,D1,1.3,probably_no,yes,PN
+rosen-2021,07 PulmCC,D2,2.1,yes,yes,Y
+rosen-2021,07 PulmCC,D2,2.2,yes,yes,Y
+rosen-2021,07 PulmCC,D2,2.3,probably_no,yes,PN
+rosen-2021,07 PulmCC,D2,2.4,not_applicable,no,NA
+rosen-2021,07 PulmCC,D2,2.5,not_applicable,no,NA
+rosen-2021,07 PulmCC,D2,2.6,probably_yes,yes,PY
+rosen-2021,07 PulmCC,D2,2.7,no,yes,N
+rosen-2021,07 PulmCC,D3,3.1,no,yes,N
+rosen-2021,07 PulmCC,D3,3.2,no,yes,N
+rosen-2021,07 PulmCC,D3,3.3,probably_no,yes,PN
+rosen-2021,07 PulmCC,D3,3.4,not_applicable,no,NA
+rosen-2021,07 PulmCC,D4,4.1,no,yes,N
+rosen-2021,07 PulmCC,D4,4.2,no,yes,N
+rosen-2021,07 PulmCC,D4,4.3,yes,yes,Y
+rosen-2021,07 PulmCC,D4,4.4,probably_no,yes,PN
+rosen-2021,07 PulmCC,D4,4.5,not_applicable,no,NA
+rosen-2021,07 PulmCC,D5,5.1,no_information,yes,NI
+rosen-2021,07 PulmCC,D5,5.2,probably_no,yes,PN
+rosen-2021,07 PulmCC,D5,5.3,probably_no,yes,PN
+sanctuary,14 Neph,D1,1.1,yes,yes,Y
+sanctuary,14 Neph,D1,1.2,probably_yes,yes,PY
+sanctuary,14 Neph,D1,1.3,probably_no,yes,PN
+sanctuary,14 Neph,D2,2.1,no,yes,N
+sanctuary,14 Neph,D2,2.2,no,yes,N
+sanctuary,14 Neph,D2,2.3,not_applicable,no,NA
+sanctuary,14 Neph,D2,2.4,not_applicable,no,NA
+sanctuary,14 Neph,D2,2.5,not_applicable,no,NA
+sanctuary,14 Neph,D2,2.6,yes,yes,Y
+sanctuary,14 Neph,D2,2.7,not_applicable,no,NA
+sanctuary,14 Neph,D3,3.1,probably_yes,yes,PY
+sanctuary,14 Neph,D3,3.2,not_applicable,no,NA
+sanctuary,14 Neph,D3,3.3,not_applicable,no,NA
+sanctuary,14 Neph,D3,3.4,not_applicable,no,NA
+sanctuary,14 Neph,D4,4.1,no,yes,N
+sanctuary,14 Neph,D4,4.2,no,yes,N
+sanctuary,14 Neph,D4,4.3,not_applicable,no,NA
+sanctuary,14 Neph,D4,4.4,not_applicable,no,NA
+sanctuary,14 Neph,D4,4.5,not_applicable,no,NA
+sanctuary,14 Neph,D5,5.1,probably_yes,yes,PY
+sanctuary,14 Neph,D5,5.2,no,yes,N
+sanctuary,14 Neph,D5,5.3,no,yes,N
+smart-choice-3,01 GenMed,D1,1.1,yes,yes,Y
+smart-choice-3,01 GenMed,D1,1.2,probably_yes,yes,PY
+smart-choice-3,01 GenMed,D1,1.3,no,yes,N
+smart-choice-3,01 GenMed,D2,2.1,yes,yes,Y
+smart-choice-3,01 GenMed,D2,2.2,yes,yes,Y
+smart-choice-3,01 GenMed,D2,2.3,probably_no,yes,PN
+smart-choice-3,01 GenMed,D2,2.4,not_applicable,no,NA
+smart-choice-3,01 GenMed,D2,2.5,not_applicable,no,NA
+smart-choice-3,01 GenMed,D2,2.6,yes,yes,Y
+smart-choice-3,01 GenMed,D2,2.7,not_applicable,no,NA
+smart-choice-3,01 GenMed,D3,3.1,yes,yes,Y
+smart-choice-3,01 GenMed,D3,3.2,not_applicable,no,NA
+smart-choice-3,01 GenMed,D3,3.3,not_applicable,no,NA
+smart-choice-3,01 GenMed,D3,3.4,not_applicable,no,NA
+smart-choice-3,01 GenMed,D4,4.1,no,yes,N
+smart-choice-3,01 GenMed,D4,4.2,probably_no,yes,PN
+smart-choice-3,01 GenMed,D4,4.3,no,yes,N
+smart-choice-3,01 GenMed,D4,4.4,not_applicable,no,NA
+smart-choice-3,01 GenMed,D4,4.5,not_applicable,no,NA
+smart-choice-3,01 GenMed,D5,5.1,probably_yes,yes,PY
+smart-choice-3,01 GenMed,D5,5.2,probably_no,yes,PN
+smart-choice-3,01 GenMed,D5,5.3,probably_no,yes,PN
+stop-igan,14 Neph,D1,1.1,yes,yes,Y
+stop-igan,14 Neph,D1,1.2,probably_yes,yes,PY
+stop-igan,14 Neph,D1,1.3,probably_no,yes,PN
+stop-igan,14 Neph,D2,2.1,yes,yes,Y
+stop-igan,14 Neph,D2,2.2,yes,yes,Y
+stop-igan,14 Neph,D2,2.3,not_applicable,no,NA
+stop-igan,14 Neph,D2,2.4,not_applicable,no,NA
+stop-igan,14 Neph,D2,2.5,not_applicable,no,NA
+stop-igan,14 Neph,D2,2.6,probably_no,yes,PN
+stop-igan,14 Neph,D2,2.7,probably_no,yes,PN
+stop-igan,14 Neph,D3,3.1,no,yes,N
+stop-igan,14 Neph,D3,3.2,no,yes,N
+stop-igan,14 Neph,D3,3.3,probably_yes,yes,PY
+stop-igan,14 Neph,D3,3.4,probably_yes,yes,PY
+stop-igan,14 Neph,D4,4.1,no,yes,N
+stop-igan,14 Neph,D4,4.2,no,yes,N
+stop-igan,14 Neph,D4,4.3,yes,yes,Y
+stop-igan,14 Neph,D4,4.4,probably_no,yes,PN
+stop-igan,14 Neph,D4,4.5,not_applicable,no,NA
+stop-igan,14 Neph,D5,5.1,yes,yes,Y
+stop-igan,14 Neph,D5,5.2,no,yes,N
+stop-igan,14 Neph,D5,5.3,no,yes,N
+stopdapt-2,01 GenMed,D1,1.1,yes,yes,Y
+stopdapt-2,01 GenMed,D1,1.2,yes,yes,Y
+stopdapt-2,01 GenMed,D1,1.3,no,yes,N
+stopdapt-2,01 GenMed,D2,2.1,yes,yes,Y
+stopdapt-2,01 GenMed,D2,2.2,yes,yes,Y
+stopdapt-2,01 GenMed,D2,2.3,probably_no,yes,PN
+stopdapt-2,01 GenMed,D2,2.4,not_applicable,no,NA
+stopdapt-2,01 GenMed,D2,2.5,not_applicable,no,NA
+stopdapt-2,01 GenMed,D2,2.6,yes,yes,Y
+stopdapt-2,01 GenMed,D2,2.7,not_applicable,no,NA
+stopdapt-2,01 GenMed,D3,3.1,yes,yes,Y
+stopdapt-2,01 GenMed,D3,3.2,not_applicable,no,NA
+stopdapt-2,01 GenMed,D3,3.3,not_applicable,no,NA
+stopdapt-2,01 GenMed,D3,3.4,not_applicable,no,NA
+stopdapt-2,01 GenMed,D4,4.1,no,yes,N
+stopdapt-2,01 GenMed,D4,4.2,no,yes,N
+stopdapt-2,01 GenMed,D4,4.3,not_applicable,no,NA
+stopdapt-2,01 GenMed,D4,4.4,not_applicable,no,NA
+stopdapt-2,01 GenMed,D4,4.5,not_applicable,no,NA
+stopdapt-2,01 GenMed,D5,5.1,yes,yes,Y
+stopdapt-2,01 GenMed,D5,5.2,no,yes,N
+stopdapt-2,01 GenMed,D5,5.3,no,yes,N
+stopdapt-3,01 GenMed,D1,1.1,yes,yes,Y
+stopdapt-3,01 GenMed,D1,1.2,probably_yes,yes,PY
+stopdapt-3,01 GenMed,D1,1.3,no,yes,N
+stopdapt-3,01 GenMed,D2,2.1,yes,yes,Y
+stopdapt-3,01 GenMed,D2,2.2,yes,yes,Y
+stopdapt-3,01 GenMed,D2,2.3,probably_no,yes,PN
+stopdapt-3,01 GenMed,D2,2.4,not_applicable,no,NA
+stopdapt-3,01 GenMed,D2,2.5,not_applicable,no,NA
+stopdapt-3,01 GenMed,D2,2.6,probably_no,yes,PN
+stopdapt-3,01 GenMed,D2,2.7,probably_no,yes,PN
+stopdapt-3,01 GenMed,D3,3.1,yes,yes,Y
+stopdapt-3,01 GenMed,D3,3.2,not_applicable,no,NA
+stopdapt-3,01 GenMed,D3,3.3,not_applicable,no,NA
+stopdapt-3,01 GenMed,D3,3.4,not_applicable,no,NA
+stopdapt-3,01 GenMed,D4,4.1,no,yes,N
+stopdapt-3,01 GenMed,D4,4.2,no,yes,N
+stopdapt-3,01 GenMed,D4,4.3,no,yes,N
+stopdapt-3,01 GenMed,D4,4.4,not_applicable,no,NA
+stopdapt-3,01 GenMed,D4,4.5,not_applicable,no,NA
+stopdapt-3,01 GenMed,D5,5.1,yes,yes,Y
+stopdapt-3,01 GenMed,D5,5.2,probably_no,yes,PN
+stopdapt-3,01 GenMed,D5,5.3,probably_no,yes,PN
+sung-2020,13 Peds,D1,1.1,probably_yes,yes,PY
+sung-2020,13 Peds,D1,1.2,no_information,yes,NI
+sung-2020,13 Peds,D1,1.3,probably_no,yes,PN
+sung-2020,13 Peds,D2,2.1,no,yes,N
+sung-2020,13 Peds,D2,2.2,no,yes,N
+sung-2020,13 Peds,D2,2.3,not_applicable,no,NA
+sung-2020,13 Peds,D2,2.4,not_applicable,no,NA
+sung-2020,13 Peds,D2,2.5,not_applicable,no,NA
+sung-2020,13 Peds,D2,2.6,no,yes,N
+sung-2020,13 Peds,D2,2.7,probably_yes,yes,PY
+sung-2020,13 Peds,D3,3.1,no,yes,N
+sung-2020,13 Peds,D3,3.2,no,yes,N
+sung-2020,13 Peds,D3,3.3,probably_yes,yes,PY
+sung-2020,13 Peds,D3,3.4,probably_no,yes,PN
+sung-2020,13 Peds,D4,4.1,no,yes,N
+sung-2020,13 Peds,D4,4.2,no,yes,N
+sung-2020,13 Peds,D4,4.3,not_applicable,no,NA
+sung-2020,13 Peds,D4,4.4,not_applicable,no,NA
+sung-2020,13 Peds,D4,4.5,not_applicable,no,NA
+sung-2020,13 Peds,D5,5.1,no_information,yes,NI
+sung-2020,13 Peds,D5,5.2,probably_no,yes,PN
+sung-2020,13 Peds,D5,5.3,probably_no,yes,PN
+sustain-6,08 Endo,D1,1.1,yes,yes,Y
+sustain-6,08 Endo,D1,1.2,no,yes,N
+sustain-6,08 Endo,D1,1.3,no,yes,N
+sustain-6,08 Endo,D2,2.1,no,yes,N
+sustain-6,08 Endo,D2,2.2,no,yes,N
+sustain-6,08 Endo,D2,2.3,not_applicable,no,NA
+sustain-6,08 Endo,D2,2.4,not_applicable,no,NA
+sustain-6,08 Endo,D2,2.5,not_applicable,no,NA
+sustain-6,08 Endo,D2,2.6,yes,yes,Y
+sustain-6,08 Endo,D2,2.7,not_applicable,no,NA
+sustain-6,08 Endo,D3,3.1,yes,yes,Y
+sustain-6,08 Endo,D3,3.2,not_applicable,no,NA
+sustain-6,08 Endo,D3,3.3,not_applicable,no,NA
+sustain-6,08 Endo,D3,3.4,not_applicable,no,NA
+sustain-6,08 Endo,D4,4.1,no,yes,N
+sustain-6,08 Endo,D4,4.2,no,yes,N
+sustain-6,08 Endo,D4,4.3,not_applicable,no,NA
+sustain-6,08 Endo,D4,4.4,not_applicable,no,NA
+sustain-6,08 Endo,D4,4.5,not_applicable,no,NA
+sustain-6,08 Endo,D5,5.1,yes,yes,Y
+sustain-6,08 Endo,D5,5.2,no,yes,N
+sustain-6,08 Endo,D5,5.3,no,yes,N
+testing,14 Neph,D1,1.1,yes,yes,Y
+testing,14 Neph,D1,1.2,no,yes,N
+testing,14 Neph,D1,1.3,no,yes,N
+testing,14 Neph,D2,2.1,no,yes,N
+testing,14 Neph,D2,2.2,no,yes,N
+testing,14 Neph,D2,2.3,not_applicable,no,NA
+testing,14 Neph,D2,2.4,not_applicable,no,NA
+testing,14 Neph,D2,2.5,not_applicable,no,NA
+testing,14 Neph,D2,2.6,yes,yes,Y
+testing,14 Neph,D2,2.7,not_applicable,no,NA
+testing,14 Neph,D3,3.1,probably_yes,yes,PY
+testing,14 Neph,D3,3.2,not_applicable,no,NA
+testing,14 Neph,D3,3.3,not_applicable,no,NA
+testing,14 Neph,D3,3.4,not_applicable,no,NA
+testing,14 Neph,D4,4.1,no,yes,N
+testing,14 Neph,D4,4.2,no,yes,N
+testing,14 Neph,D4,4.3,not_applicable,no,NA
+testing,14 Neph,D4,4.4,not_applicable,no,NA
+testing,14 Neph,D4,4.5,not_applicable,no,NA
+testing,14 Neph,D5,5.1,yes,yes,Y
+testing,14 Neph,D5,5.2,no,yes,N
+testing,14 Neph,D5,5.3,no,yes,N
+vel-squez-2018,09 ID,D1,1.1,yes,yes,Y
+vel-squez-2018,09 ID,D1,1.2,probably_yes,yes,PY
+vel-squez-2018,09 ID,D1,1.3,no,yes,N
+vel-squez-2018,09 ID,D2,2.1,no,yes,N
+vel-squez-2018,09 ID,D2,2.2,no,yes,N
+vel-squez-2018,09 ID,D2,2.3,not_applicable,no,NA
+vel-squez-2018,09 ID,D2,2.4,not_applicable,no,NA
+vel-squez-2018,09 ID,D2,2.5,not_applicable,no,NA
+vel-squez-2018,09 ID,D2,2.6,yes,yes,Y
+vel-squez-2018,09 ID,D2,2.7,not_applicable,no,NA
+vel-squez-2018,09 ID,D3,3.1,yes,yes,Y
+vel-squez-2018,09 ID,D3,3.2,not_applicable,no,NA
+vel-squez-2018,09 ID,D3,3.3,not_applicable,no,NA
+vel-squez-2018,09 ID,D3,3.4,not_applicable,no,NA
+vel-squez-2018,09 ID,D4,4.1,no,yes,N
+vel-squez-2018,09 ID,D4,4.2,no,yes,N
+vel-squez-2018,09 ID,D4,4.3,no,yes,N
+vel-squez-2018,09 ID,D4,4.4,not_applicable,no,NA
+vel-squez-2018,09 ID,D4,4.5,not_applicable,no,NA
+vel-squez-2018,09 ID,D5,5.1,probably_yes,yes,PY
+vel-squez-2018,09 ID,D5,5.2,no,yes,N
+vel-squez-2018,09 ID,D5,5.3,no,yes,N

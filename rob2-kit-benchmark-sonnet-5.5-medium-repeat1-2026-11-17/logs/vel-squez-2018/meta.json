@@ -1,0 +1,108 @@
+{
+ "slug": "vel-squez-2018",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Serious adverse events (Table 5; listed individually in Table E7). Trial's own primary safety endpoint is different: grade 2 or higher rifampin-related AEs (DMID table) during the safety period. defined as Table 5 '>1 SAE during entire study' (patients): 10 mg/kg 2 (3.3), 15 mg/kg 1 (1.7), 20 mg/kg 5 (8.3), P 0.0919; '>1 SAE during safety period' 1 (1.7), 1 (1.7), 3 (5.0). Table E7: 9 SAEs, by arm 10 mg/kg SAE 1-2, 15 mg/kg SAE 3, 20 mg/kg SAE 4-9 (2 / 1 / 6 events). Primary safety endpoint (Table 4): >1 grade 2+ RIF-related AE 26 (43.3), 31 (51.7), 23 (38.3), P 0.7092. in vel-squez-2018.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Serious adverse events (Table 5; listed individually in Table E7). Trial's own primary safety endpoint is different: grade 2 or higher rifampin-related AEs (DMID table) during the safety period. defined as Table 5 '>1 SAE during entire study' (patients): 10 mg/kg 2 (3.3), 15 mg/kg 1 (1.7), 20 mg/kg 5 (8.3), P 0.0919; '>1 SAE during safety period' 1 (1.7), 1 (1.7), 3 (5.0). Table E7: 9 SAEs, by arm 10 mg/kg SAE 1-2, 15 mg/kg SAE 3, 20 mg/kg SAE 4-9 (2 / 1 / 6 events). Primary safety endpoint (Table 4): >1 grade 2+ RIF-related AE 26 (43.3), 31 (51.7), 23 (38.3), P 0.7092. in vel-squez-2018."
+   ],
+   "exit": 0,
+   "seconds": 59.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 123291,
+    "cache_read_input_tokens": 1323548,
+    "output_tokens": 4944,
+    "output_tokens_details": {
+     "thinking_tokens": 646
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 123291,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 187,
+      "cache_read_input_tokens": 159793,
+      "cache_creation_input_tokens": 619,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 619
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6750068,
+   "is_error": false,
+   "num_turns": 15
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 269.3,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 56,
+    "cache_creation_input_tokens": 341996,
+    "cache_read_input_tokens": 2843683,
+    "output_tokens": 16557,
+    "output_tokens_details": {
+     "thinking_tokens": 4490
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 341996,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 817,
+      "cache_read_input_tokens": 133327,
+      "cache_creation_input_tokens": 1838,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1838
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.7853217,
+   "is_error": false,
+   "num_turns": 41
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "tity\": \"sha256:a5c736eb4bc7bbe623a1fc64184b38ba110c1424ed1618326cb2ba3683bb2f31\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"vel-squez-2018\", \"windows\": [{\"end_line\": 171, \"page\": 6, \"source_id\": \"source_c0a7b4f288a8c5fe0c5740fb79b698d1d0601482b9d6572f08da7f5b338f6a08\", \"start_line\": 1}]}, \"source_id\": \"source_c0a7b4f288a8c5fe0c5740fb79b698d1d0601482b9d6572f08da7f5b338f6a08\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"vel-squez-2018\"}, {\"end_line\": 165, \"handle\": \"eh_b2f02afef554ec0f\", \"identity\": \"sha256:b2f02afef554ec0f360f79187f21eba668197e49a8748bb04d154a61c04c38ab\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"vel-squez-2018\", \"windows\": [{\"end_line\": 165, \"page\": 5, \"source_id\": \"source_c0a7b4f288a8c5fe0c5740fb79b698d1d0601482b9d6572f08da7f5b338f6a08\", \"start_line\": 1}]}, \"source_id\": \"source_c0a7b4f288a8c5fe0c5740fb79b698d1d0601482b9d6572f08da7f5b338f6a08\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"vel-squez-2018\"}, {\"end_line\": 104, \"handle\": \"eh_e9a5d285638847a8\", \"identity\": \"sha256:e9a5d285638847a8186d80d50e8d6c4e99e2f04c335e8b527ca0715562b94c61\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"vel-squez-2018\", \"windows\": [{\"end_line\": 104, \"page\": 4, \"source_id\": \"source_c0a7b4f288a8c5fe0c5740fb79b698d1d0601482b9d6572f08da7f5b338f6a08\", \"start_line\": 1}]}, \"source_id\": \"source_c0a7b4f288a8c5fe0c5740fb79b698d1d0601482b9d6572f08da7f5b338f6a08\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"vel-squez-2018\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"vel-squez-2018\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"vel-squez-2018\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 12.532125692814589, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"vel-squez-2018\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "d32dd1924a46146fdfd23e4dd1f04f3ac6df1907c462be5777d8adf9d1f84f34.rob2.zip"
+ ]
+}

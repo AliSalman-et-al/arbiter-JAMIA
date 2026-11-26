@@ -1,0 +1,108 @@
+{
+ "slug": "einarsson-2017",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Live birth (at least one child born alive regardless of gestational age) defined as In the full analysis set (FAS), the live birth rate was 29.6% (45/152) in the weight reduction and IVF group and 27.5% (42/153) in the IVF only group. The difference was not statistically significant (difference 2.2%, 95% CI: 12.9 to -8.6, P = 0.77) in einarsson-2017.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Live birth (at least one child born alive regardless of gestational age) defined as In the full analysis set (FAS), the live birth rate was 29.6% (45/152) in the weight reduction and IVF group and 27.5% (42/153) in the IVF only group. The difference was not statistically significant (difference 2.2%, 95% CI: 12.9 to -8.6, P = 0.77) in einarsson-2017."
+   ],
+   "exit": 0,
+   "seconds": 49.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 116072,
+    "cache_read_input_tokens": 1579123,
+    "output_tokens": 5314,
+    "output_tokens_details": {
+     "thinking_tokens": 357
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 116072,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 455,
+      "cache_read_input_tokens": 152918,
+      "cache_creation_input_tokens": 275,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 275
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6753963000000001,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 218.7,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 293154,
+    "cache_read_input_tokens": 3068757,
+    "output_tokens": 14550,
+    "output_tokens_details": {
+     "thinking_tokens": 3497
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 293154,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 517,
+      "cache_read_input_tokens": 62965,
+      "cache_creation_input_tokens": 4913,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4913
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.518232899999999,
+   "is_error": false,
+   "num_turns": 36
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "dentity\": \"sha256:ca4fc02dd3d5755ec76a0548c26f62b783d9199258080ed0404236b653ca55de\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"einarsson-2017\", \"windows\": [{\"end_line\": 67, \"page\": 4, \"source_id\": \"source_3f4e9cd96e9f53919f35bdc42ed715ba0f6cf36763d67fdce7fbb44a0a2ee9f3\", \"start_line\": 50}]}, \"source_id\": \"source_3f4e9cd96e9f53919f35bdc42ed715ba0f6cf36763d67fdce7fbb44a0a2ee9f3\", \"start_line\": 50, \"text_status\": \"omitted\", \"trial_id\": \"einarsson-2017\"}, {\"end_line\": 81, \"handle\": \"eh_d2f20e49823ca6a5\", \"identity\": \"sha256:d2f20e49823ca6a5f2b70fcec5c0bce7d4c453bdba5c911328f99f843d822528\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"einarsson-2017\", \"windows\": [{\"end_line\": 81, \"page\": 7, \"source_id\": \"source_3f4e9cd96e9f53919f35bdc42ed715ba0f6cf36763d67fdce7fbb44a0a2ee9f3\", \"start_line\": 1}]}, \"source_id\": \"source_3f4e9cd96e9f53919f35bdc42ed715ba0f6cf36763d67fdce7fbb44a0a2ee9f3\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"einarsson-2017\"}, {\"end_line\": 49, \"handle\": \"eh_da90d68a23ee4bba\", \"identity\": \"sha256:da90d68a23ee4bba22b96d07b427c6e0d7cd5fbbda5c8f599ea4b8006bb60db8\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"einarsson-2017\", \"windows\": [{\"end_line\": 49, \"page\": 4, \"source_id\": \"source_3f4e9cd96e9f53919f35bdc42ed715ba0f6cf36763d67fdce7fbb44a0a2ee9f3\", \"start_line\": 1}]}, \"source_id\": \"source_3f4e9cd96e9f53919f35bdc42ed715ba0f6cf36763d67fdce7fbb44a0a2ee9f3\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"einarsson-2017\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"einarsson-2017\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"einarsson-2017\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 14.561874326318502, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"einarsson-2017\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "7687bf2800f3e412131956f881bfac076d93f7afc728782c5e2386572d000ab5.rob2.zip"
+ ]
+}

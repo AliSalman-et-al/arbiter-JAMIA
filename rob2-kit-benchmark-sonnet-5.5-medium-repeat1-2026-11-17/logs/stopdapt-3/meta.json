@@ -1,0 +1,108 @@
+{
+ "slug": "stopdapt-3",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Co-primary cardiovascular endpoint: composite of cardiovascular death, MI, definite stent thrombosis, or ischaemic stroke from 30 days to 1 year (first-named; co-primary bleeding endpoint BARC 3 or 5) defined as The incidence rates beyond 30 days and up to 1 year were similar between the aspirin and clopidogrel groups for both cardiovascular endpoint [4.5 and 4.5 per 100 person-year, hazard ratio 1.00 (95% confidence interval .77-1.30), P = .97], and bleeding endpoint [2.0 and 1.9, hazard ratio 1.02 (95% confidence interval .69-1.52), P = .92] in stopdapt-3.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Co-primary cardiovascular endpoint: composite of cardiovascular death, MI, definite stent thrombosis, or ischaemic stroke from 30 days to 1 year (first-named; co-primary bleeding endpoint BARC 3 or 5) defined as The incidence rates beyond 30 days and up to 1 year were similar between the aspirin and clopidogrel groups for both cardiovascular endpoint [4.5 and 4.5 per 100 person-year, hazard ratio 1.00 (95% confidence interval .77-1.30), P = .97], and bleeding endpoint [2.0 and 1.9, hazard ratio 1.02 (95% confidence interval .69-1.52), P = .92] in stopdapt-3."
+   ],
+   "exit": 0,
+   "seconds": 108.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 178326,
+    "cache_read_input_tokens": 1786520,
+    "output_tokens": 7274,
+    "output_tokens_details": {
+     "thinking_tokens": 1211
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 178326,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 378,
+      "cache_read_input_tokens": 86629,
+      "cache_creation_input_tokens": 636,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 636
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 1.0580364999999998,
+   "is_error": false,
+   "num_turns": 25
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 284.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 74,
+    "cache_creation_input_tokens": 392631,
+    "cache_read_input_tokens": 3448302,
+    "output_tokens": 13498,
+    "output_tokens_details": {
+     "thinking_tokens": 2370
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 392631,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 355,
+      "cache_read_input_tokens": 96301,
+      "cache_creation_input_tokens": 2775,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2775
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.4232751999999995,
+   "is_error": false,
+   "num_turns": 42
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "_f7d3056140f8ba7e\", \"identity\": \"sha256:f7d3056140f8ba7eac2bc42d75bee06d85e8af833a32cfe9134f6077b9853ab3\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"stopdapt-3\", \"windows\": [{\"end_line\": 79, \"page\": 3, \"source_id\": \"source_f2a3ee4732d32aff3026c9e4918a7451703c1fce56ad0839bfc5c0072434b28f\", \"start_line\": 73}]}, \"source_id\": \"source_f2a3ee4732d32aff3026c9e4918a7451703c1fce56ad0839bfc5c0072434b28f\", \"start_line\": 73, \"text_status\": \"omitted\", \"trial_id\": \"stopdapt-3\"}, {\"end_line\": 55, \"handle\": \"eh_f88af015105cc9d2\", \"identity\": \"sha256:f88af015105cc9d2aff2c954f94b52c0c39ac3fd1ebc79db199ec0c871a090a3\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"stopdapt-3\", \"windows\": [{\"end_line\": 55, \"page\": 3, \"source_id\": \"source_f2a3ee4732d32aff3026c9e4918a7451703c1fce56ad0839bfc5c0072434b28f\", \"start_line\": 48}]}, \"source_id\": \"source_f2a3ee4732d32aff3026c9e4918a7451703c1fce56ad0839bfc5c0072434b28f\", \"start_line\": 48, \"text_status\": \"omitted\", \"trial_id\": \"stopdapt-3\"}, {\"end_line\": 145, \"handle\": \"eh_f9c899d11418230a\", \"identity\": \"sha256:f9c899d11418230adf68a680c7f53c8243f8257673acbe7e8220db6b579f25fc\", \"kind\": \"narrative\", \"page\": 10, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"stopdapt-3\", \"windows\": [{\"end_line\": 145, \"page\": 10, \"source_id\": \"source_f2a3ee4732d32aff3026c9e4918a7451703c1fce56ad0839bfc5c0072434b28f\", \"start_line\": 129}]}, \"source_id\": \"source_f2a3ee4732d32aff3026c9e4918a7451703c1fce56ad0839bfc5c0072434b28f\", \"start_line\": 129, \"text_status\": \"omitted\", \"trial_id\": \"stopdapt-3\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"stopdapt-3\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"stopdapt-3\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"stopdapt-3\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.651624459773302, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"stopdapt-3\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "fb9e89d6e3fef6cc5856ad75e2201d508696bbc561752b831b8a1ce3c104d4f6.rob2.zip"
+ ]
+}

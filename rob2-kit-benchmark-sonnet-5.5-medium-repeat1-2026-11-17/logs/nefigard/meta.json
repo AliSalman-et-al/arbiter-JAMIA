@@ -1,0 +1,108 @@
+{
+ "slug": "nefigard",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for 'Total 2-year eGFR slope was the supportive endpoint' (Methods p4) defined as 'a difference in the 2-year total eGFR slope of 2\u00b795 mL/min per 1\u00b773 m\u00b2 per year (95% CI 1\u00b767\u20134\u00b758; p<0\u00b70001) in favour of Nefecon (appendix p 10)'; change in eGFR from baseline after 2 years \u22126\u00b711 (\u22128\u00b704 to \u22124\u00b711) Nefecon vs \u221212\u00b700 (\u221213\u00b776 to \u221210\u00b715) placebo in nefigard.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for 'Total 2-year eGFR slope was the supportive endpoint' (Methods p4) defined as 'a difference in the 2-year total eGFR slope of 2\u00b795 mL/min per 1\u00b773 m\u00b2 per year (95% CI 1\u00b767\u20134\u00b758; p<0\u00b70001) in favour of Nefecon (appendix p 10)'; change in eGFR from baseline after 2 years \u22126\u00b711 (\u22128\u00b704 to \u22124\u00b711) Nefecon vs \u221212\u00b700 (\u221213\u00b776 to \u221210\u00b715) placebo in nefigard."
+   ],
+   "exit": 0,
+   "seconds": 56.3,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 126852,
+    "cache_read_input_tokens": 1611586,
+    "output_tokens": 5277,
+    "output_tokens_details": {
+     "thinking_tokens": 573
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 126852,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 661,
+      "cache_read_input_tokens": 163306,
+      "cache_creation_input_tokens": 667,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 667
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.7213925999999999,
+   "is_error": false,
+   "num_turns": 17
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 369.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 74,
+    "cache_creation_input_tokens": 423125,
+    "cache_read_input_tokens": 3452314,
+    "output_tokens": 21362,
+    "output_tokens_details": {
+     "thinking_tokens": 5945
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 423125,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 655,
+      "cache_read_input_tokens": 80137,
+      "cache_creation_input_tokens": 3146,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3146
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.3749177999999995,
+   "is_error": false,
+   "num_turns": 51
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "ne\": 28, \"handle\": \"eh_e788628aac817536\", \"identity\": \"sha256:e788628aac81753687312ae9d92e26acee9a4eb079ed7d4a80200fac1d0a74b6\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"nefigard\", \"windows\": [{\"end_line\": 28, \"page\": 5, \"source_id\": \"source_02001b30cb36aacfca57e3171e1b8dd2d835b28b6ea0c1eabfac130b72549d6f\", \"start_line\": 23}]}, \"source_id\": \"source_02001b30cb36aacfca57e3171e1b8dd2d835b28b6ea0c1eabfac130b72549d6f\", \"start_line\": 23, \"text_status\": \"omitted\", \"trial_id\": \"nefigard\"}, {\"end_line\": 156, \"handle\": \"eh_e914b38309c9d6d5\", \"identity\": \"sha256:e914b38309c9d6d594eb752e92ebd22c350092e2176c8e8b39edeb33ef8fd663\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"nefigard\", \"windows\": [{\"end_line\": 156, \"page\": 6, \"source_id\": \"source_33d93e1129de736a074fdb1ba8eeff55ec587c74a8c0adab34c17d93f0300be0\", \"start_line\": 1}]}, \"source_id\": \"source_33d93e1129de736a074fdb1ba8eeff55ec587c74a8c0adab34c17d93f0300be0\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"nefigard\"}, {\"end_line\": 51, \"handle\": \"eh_f5a3efe198086c56\", \"identity\": \"sha256:f5a3efe198086c561f404dca99c4a9675d46e3be205eec07a165f3ffe6d6c616\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"nefigard\", \"windows\": [{\"end_line\": 51, \"page\": 6, \"source_id\": \"source_02001b30cb36aacfca57e3171e1b8dd2d835b28b6ea0c1eabfac130b72549d6f\", \"start_line\": 46}]}, \"source_id\": \"source_02001b30cb36aacfca57e3171e1b8dd2d835b28b6ea0c1eabfac130b72549d6f\", \"start_line\": 46, \"text_status\": \"omitted\", \"trial_id\": \"nefigard\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"nefigard\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"nefigard\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 13.581623323261738, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"nefigard\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "c3c4ee7bc418ebe514cce8163f66c67a8c939c934ee30f1e854e0a9b5d91b5cf.rob2.zip"
+ ]
+}

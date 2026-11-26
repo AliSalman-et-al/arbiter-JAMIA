@@ -1,0 +1,108 @@
+{
+ "slug": "kang25-recovery-2020",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Death from any cause (major secondary end point) defined as Table 2 'Death from any cause': Conservative Care 15 (21), Early Surgery 5 (7), hazard ratio 0.33 (0.12\u20130.90) (stratified Cox with Firth correction). Abstract: 'Death from any cause occurred in 5 patients in the early-surgery group (7%) and in 15 patients in the conservative-care group (21%) (hazard ratio, 0.33; 95% CI, 0.12 to 0.90).' in kang25-recovery-2020.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Death from any cause (major secondary end point) defined as Table 2 'Death from any cause': Conservative Care 15 (21), Early Surgery 5 (7), hazard ratio 0.33 (0.12\u20130.90) (stratified Cox with Firth correction). Abstract: 'Death from any cause occurred in 5 patients in the early-surgery group (7%) and in 15 patients in the conservative-care group (21%) (hazard ratio, 0.33; 95% CI, 0.12 to 0.90).' in kang25-recovery-2020."
+   ],
+   "exit": 0,
+   "seconds": 37.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 106398,
+    "cache_read_input_tokens": 982771,
+    "output_tokens": 3735,
+    "output_tokens_details": {
+     "thinking_tokens": 279
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 106398,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 398,
+      "cache_read_input_tokens": 142862,
+      "cache_creation_input_tokens": 657,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 657
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5612591000000001,
+   "is_error": false,
+   "num_turns": 13
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 223.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 54,
+    "cache_creation_input_tokens": 306536,
+    "cache_read_input_tokens": 2664003,
+    "output_tokens": 14318,
+    "output_tokens_details": {
+     "thinking_tokens": 3291
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 306536,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 548,
+      "cache_read_input_tokens": 64365,
+      "cache_creation_input_tokens": 1861,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1861
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.4509795000000008,
+   "is_error": false,
+   "num_turns": 36
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "e0de4a3c0c70c117cdaa2676dd6788\", \"kind\": \"narrative\", \"page\": 9, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"kang25-recovery-2020\", \"windows\": [{\"end_line\": 72, \"page\": 9, \"source_id\": \"source_26304a09859b2b93a0b5af5fd313a1cfb244b0905f06935852a1e8fd0927404e\", \"start_line\": 1}]}, \"source_id\": \"source_26304a09859b2b93a0b5af5fd313a1cfb244b0905f06935852a1e8fd0927404e\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"kang25-recovery-2020\"}, {\"end_line\": 75, \"handle\": \"eh_acef2e54a4ab5659\", \"identity\": \"sha256:acef2e54a4ab565935b8b47b6b4dab217f575caeaf6fa6b90f6c948e6f663146\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"kang25-recovery-2020\", \"windows\": [{\"end_line\": 75, \"page\": 1, \"source_id\": \"source_26304a09859b2b93a0b5af5fd313a1cfb244b0905f06935852a1e8fd0927404e\", \"start_line\": 1}]}, \"source_id\": \"source_26304a09859b2b93a0b5af5fd313a1cfb244b0905f06935852a1e8fd0927404e\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"kang25-recovery-2020\"}, {\"end_line\": 157, \"handle\": \"eh_f5d058e73b16c529\", \"identity\": \"sha256:f5d058e73b16c529f69cc829fa98d4fe011b014a3b2382559ec6c5e2b64885f9\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"kang25-recovery-2020\", \"windows\": [{\"end_line\": 157, \"page\": 5, \"source_id\": \"source_26304a09859b2b93a0b5af5fd313a1cfb244b0905f06935852a1e8fd0927404e\", \"start_line\": 144}]}, \"source_id\": \"source_26304a09859b2b93a0b5af5fd313a1cfb244b0905f06935852a1e8fd0927404e\", \"start_line\": 144, \"text_status\": \"omitted\", \"trial_id\": \"kang25-recovery-2020\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"kang25-recovery-2020\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"kang25-recovery-2020\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 12.028874829411507, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"kang25-recovery-2020\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "e8d0edf22224660159a1f40fb2c8be5f1b8b819a8c2963f9cc3d6c22007e40bf.rob2.zip"
+ ]
+}

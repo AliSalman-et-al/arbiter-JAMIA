@@ -1,0 +1,55 @@
+{
+ "slug": "dian-2018",
+ "prompt": "Assess risk of bias for Grade III-IV AE (CTCAE v4.03); AEs restricted to those possibly/probably related to treatment (haematological, gastrointestinal, skin); neurological events and respiratory failure excluded from safety defined as Table 3 'Grade III\u2013IV AE': All 15 (25); 450 mg 3 (15); 900 mg 8 (40); 1,350 mg 4 (20); P 0.503. Hepatotoxicity grade III-IV 12 (20): 3 (15), 5 (25), 4 (20). in dian-2018.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for Grade III-IV AE (CTCAE v4.03); AEs restricted to those possibly/probably related to treatment (haematological, gastrointestinal, skin); neurological events and respiratory failure excluded from safety defined as Table 3 'Grade III\u2013IV AE': All 15 (25); 450 mg 3 (15); 900 mg 8 (40); 1,350 mg 4 (20); P 0.503. Hepatotoxicity grade III-IV 12 (20): 3 (15), 5 (25), 4 (20). in dian-2018.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 36.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 24730,
+    "cache_read_input_tokens": 53615,
+    "output_tokens": 4179,
+    "output_tokens_details": {
+     "thinking_tokens": 2250
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 24730,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 3626,
+      "cache_read_input_tokens": 28470,
+      "cache_creation_input_tokens": 4359,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4359
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.1460875,
+   "is_error": false,
+   "num_turns": 6
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

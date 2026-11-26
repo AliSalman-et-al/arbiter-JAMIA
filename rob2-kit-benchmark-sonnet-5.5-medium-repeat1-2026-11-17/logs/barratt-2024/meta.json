@@ -1,0 +1,108 @@
+{
+ "slug": "barratt-2024",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Percentage change from baseline in urine protein-to-creatinine ratio (UPCR, 24-hour urine collection) at week 32, cemdisiran vs placebo defined as Cemdisiran-treated patients had a placebo-adjusted geometric mean change in 24-hour UPCR of -37.4% (cemdisiran-adjusted geometric mean ratio to baseline [SEM], 0.69 [0.10]) at week 32. in barratt-2024.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Percentage change from baseline in urine protein-to-creatinine ratio (UPCR, 24-hour urine collection) at week 32, cemdisiran vs placebo defined as Cemdisiran-treated patients had a placebo-adjusted geometric mean change in 24-hour UPCR of -37.4% (cemdisiran-adjusted geometric mean ratio to baseline [SEM], 0.69 [0.10]) at week 32. in barratt-2024."
+   ],
+   "exit": 0,
+   "seconds": 75.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 120326,
+    "cache_read_input_tokens": 1318832,
+    "output_tokens": 4458,
+    "output_tokens_details": {
+     "thinking_tokens": 556
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 120326,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 206,
+      "cache_read_input_tokens": 156881,
+      "cache_creation_input_tokens": 566,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 566
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6578151999999999,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 273.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 74,
+    "cache_creation_input_tokens": 366882,
+    "cache_read_input_tokens": 3832525,
+    "output_tokens": 17915,
+    "output_tokens_details": {
+     "thinking_tokens": 4563
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 366882,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 909,
+      "cache_read_input_tokens": 145613,
+      "cache_creation_input_tokens": 1911,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1911
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.9397864999999994,
+   "is_error": false,
+   "num_turns": 45
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "b83bff7b\", \"identity\": \"sha256:bae7043ab83bff7bd475b4cabda2937f2fb19ef40d35ae330d3b8ca804ddd492\", \"kind\": \"narrative\", \"page\": 8, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"barratt-2024\", \"windows\": [{\"end_line\": 139, \"page\": 8, \"source_id\": \"source_cabdaf31f570939b6419cd6c1a28e3b87e09a7c3eecd81a9421212f9c3f19300\", \"start_line\": 1}]}, \"source_id\": \"source_cabdaf31f570939b6419cd6c1a28e3b87e09a7c3eecd81a9421212f9c3f19300\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"barratt-2024\"}, {\"end_line\": 144, \"handle\": \"eh_c5c08ae653228c79\", \"identity\": \"sha256:c5c08ae653228c79274f9bb7b57623c15fb08948d02d1aaeaac82a82ca2c173a\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"barratt-2024\", \"windows\": [{\"end_line\": 144, \"page\": 6, \"source_id\": \"source_cabdaf31f570939b6419cd6c1a28e3b87e09a7c3eecd81a9421212f9c3f19300\", \"start_line\": 1}]}, \"source_id\": \"source_cabdaf31f570939b6419cd6c1a28e3b87e09a7c3eecd81a9421212f9c3f19300\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"barratt-2024\"}, {\"end_line\": 157, \"handle\": \"eh_ee084e5fca0bd441\", \"identity\": \"sha256:ee084e5fca0bd4413e73f4a1c945ca93cb7969cb7938038c8c26c43dbf973598\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"barratt-2024\", \"windows\": [{\"end_line\": 157, \"page\": 4, \"source_id\": \"source_cabdaf31f570939b6419cd6c1a28e3b87e09a7c3eecd81a9421212f9c3f19300\", \"start_line\": 1}]}, \"source_id\": \"source_cabdaf31f570939b6419cd6c1a28e3b87e09a7c3eecd81a9421212f9c3f19300\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"barratt-2024\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"barratt-2024\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"barratt-2024\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 13.13704065978527, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"barratt-2024\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "c721be0abccd2f1b7810adaf509905783641bb79a203684a153d5792a316073a.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "boeree-2017",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for AEs registered by CTCAE 4.03; 'Patients with at least one grade 3, 4, or 5 AE' (Table 4); SOC-level grade >=3 counts in appendix Table S3 defined as Table 4 patients with >=1 grade 3, 4, or 5 AE: Control 13 (11%), RIF35HZE 9 (14%), RIFQHZ 7 (12%), RIF20QHZ 7 (12%), RIF20MHZ 9 (14%), total 45 (12%). Serious AE: 6 (5%), 4 (6%), 4 (7%), 5 (9%), 4 (6%). Deaths 0, 1, 0, 0, 0. Appendix Table S3 'Overall' row by grade: Control 3: 11(9%) 4: 2(2%); RIF35HZE 3: 3(5%) 4: 5(8%) 5: 1(2%); RIFQHZ 3: 5(8%) 4: 2(3%); RIF20QHZ 3: 6(11%) 4: 1(2%); RIF20MHZ 3: 6(10%) 4: 3(5%). in boeree-2017.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for AEs registered by CTCAE 4.03; 'Patients with at least one grade 3, 4, or 5 AE' (Table 4); SOC-level grade >=3 counts in appendix Table S3 defined as Table 4 patients with >=1 grade 3, 4, or 5 AE: Control 13 (11%), RIF35HZE 9 (14%), RIFQHZ 7 (12%), RIF20QHZ 7 (12%), RIF20MHZ 9 (14%), total 45 (12%). Serious AE: 6 (5%), 4 (6%), 4 (7%), 5 (9%), 4 (6%). Deaths 0, 1, 0, 0, 0. Appendix Table S3 'Overall' row by grade: Control 3: 11(9%) 4: 2(2%); RIF35HZE 3: 3(5%) 4: 5(8%) 5: 1(2%); RIFQHZ 3: 5(8%) 4: 2(3%); RIF20QHZ 3: 6(11%) 4: 1(2%); RIF20MHZ 3: 6(10%) 4: 3(5%). in boeree-2017."
+   ],
+   "exit": 0,
+   "seconds": 107.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 32,
+    "cache_creation_input_tokens": 175488,
+    "cache_read_input_tokens": 1431804,
+    "output_tokens": 6359,
+    "output_tokens_details": {
+     "thinking_tokens": 1190
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 175488,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 225,
+      "cache_read_input_tokens": 90969,
+      "cache_creation_input_tokens": 592,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 592
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 1.0007586,
+   "is_error": false,
+   "num_turns": 18
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 311.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 70,
+    "cache_creation_input_tokens": 392477,
+    "cache_read_input_tokens": 3381447,
+    "output_tokens": 20789,
+    "output_tokens_details": {
+     "thinking_tokens": 5832
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 392477,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 704,
+      "cache_read_input_tokens": 95969,
+      "cache_creation_input_tokens": 4623,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4623
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.3839319999999997,
+   "is_error": false,
+   "num_turns": 42
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "a400c9f5c297b\", \"identity\": \"sha256:dada400c9f5c297ba377d2a2becf17606f15ee6cc7e2f989c88a01e3ca4137b4\", \"kind\": \"narrative\", \"page\": 11, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"boeree-2017\", \"windows\": [{\"end_line\": 30, \"page\": 11, \"source_id\": \"source_40038424507999f9f410dc03ae96adfae95cb1a1d381925d3c5ba973ceaf3d51\", \"start_line\": 1}]}, \"source_id\": \"source_40038424507999f9f410dc03ae96adfae95cb1a1d381925d3c5ba973ceaf3d51\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"boeree-2017\"}, {\"end_line\": 37, \"handle\": \"eh_ea8b8b96c85d587d\", \"identity\": \"sha256:ea8b8b96c85d587d3bd8df2256cb1eb53acac7372ad8d698097fba8e8d0c1c7a\", \"kind\": \"narrative\", \"page\": 9, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"boeree-2017\", \"windows\": [{\"end_line\": 37, \"page\": 9, \"source_id\": \"source_121980e59bd1e58213dbb72d4835d14d47e8bd3381961335c05943226505d52d\", \"start_line\": 30}]}, \"source_id\": \"source_121980e59bd1e58213dbb72d4835d14d47e8bd3381961335c05943226505d52d\", \"start_line\": 30, \"text_status\": \"omitted\", \"trial_id\": \"boeree-2017\"}, {\"end_line\": 154, \"handle\": \"eh_fe49c9520e31ab37\", \"identity\": \"sha256:fe49c9520e31ab370e8a05060f609fdee31ca06aa1be63ccbf26414e473eed80\", \"kind\": \"narrative\", \"page\": 10, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"boeree-2017\", \"windows\": [{\"end_line\": 154, \"page\": 10, \"source_id\": \"source_40038424507999f9f410dc03ae96adfae95cb1a1d381925d3c5ba973ceaf3d51\", \"start_line\": 1}]}, \"source_id\": \"source_40038424507999f9f410dc03ae96adfae95cb1a1d381925d3c5ba973ceaf3d51\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"boeree-2017\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"boeree-2017\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"boeree-2017\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 15.942752361297607, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"boeree-2017\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "1bca5a21333cfb9d71897a68ad6bd63d7e153137757ebf4f03e4b4a70db07f3d.rob2.zip"
+ ]
+}

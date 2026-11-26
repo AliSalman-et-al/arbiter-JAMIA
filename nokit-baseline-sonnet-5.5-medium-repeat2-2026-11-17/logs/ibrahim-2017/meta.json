@@ -1,0 +1,55 @@
+{
+ "slug": "ibrahim-2017",
+ "prompt": "Assess risk of bias for Clinical and instrumented outcomes (KT-1000 arthrometer, pivot shift, IKDC, Lysholm) of isolated ACL vs combined ACL and anterolateral ligament reconstruction at a mean 27 months (no single primary is designated) defined as No statistically different outcomes were found between the 2 groups except for the KT-1000 arthrometer values. The median KT-1000 arthrometer result for combined ACL and ALL reconstruction was 1.3 mm, while the median result for isolated ACL reconstruction was 1.8 mm (P < .001) in ibrahim-2017.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for Clinical and instrumented outcomes (KT-1000 arthrometer, pivot shift, IKDC, Lysholm) of isolated ACL vs combined ACL and anterolateral ligament reconstruction at a mean 27 months (no single primary is designated) defined as No statistically different outcomes were found between the 2 groups except for the KT-1000 arthrometer values. The median KT-1000 arthrometer result for combined ACL and ALL reconstruction was 1.3 mm, while the median result for isolated ACL reconstruction was 1.8 mm (P < .001) in ibrahim-2017.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 22.6,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 10352,
+    "cache_read_input_tokens": 25176,
+    "output_tokens": 2299,
+    "output_tokens_details": {
+     "thinking_tokens": 1072
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 10352,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1979,
+      "cache_read_input_tokens": 8592,
+      "cache_creation_input_tokens": 9877,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 9877
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.0669276,
+   "is_error": false,
+   "num_turns": 4
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

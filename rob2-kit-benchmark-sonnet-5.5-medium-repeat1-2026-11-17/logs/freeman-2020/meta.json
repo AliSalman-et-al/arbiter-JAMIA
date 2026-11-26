@@ -1,0 +1,108 @@
+{
+ "slug": "freeman-2020",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Cannabis Withdrawal Scale (secondary endpoint); Supplementary Table S5 'Means (95% Interval Estimates) for Cannabis Withdrawal Scale scores stratified by group and time point at final analysis of placebo (n=23), 400mg CBD (n=24) and 800mg CBD (n=23) treatment arms' defined as Week 16: Placebo 23.00 (13.16, 32.84); 400mg 25.26 (13.35, 37.17); 800mg 18.94 (8.75, 29.13) in freeman-2020.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Cannabis Withdrawal Scale (secondary endpoint); Supplementary Table S5 'Means (95% Interval Estimates) for Cannabis Withdrawal Scale scores stratified by group and time point at final analysis of placebo (n=23), 400mg CBD (n=24) and 800mg CBD (n=23) treatment arms' defined as Week 16: Placebo 23.00 (13.16, 32.84); 400mg 25.26 (13.35, 37.17); 800mg 18.94 (8.75, 29.13) in freeman-2020."
+   ],
+   "exit": 0,
+   "seconds": 56.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 120428,
+    "cache_read_input_tokens": 1459145,
+    "output_tokens": 4925,
+    "output_tokens_details": {
+     "thinking_tokens": 592
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 120428,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 227,
+      "cache_read_input_tokens": 157026,
+      "cache_creation_input_tokens": 523,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 523
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6769285,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 232.7,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 302935,
+    "cache_read_input_tokens": 2924740,
+    "output_tokens": 12270,
+    "output_tokens_details": {
+     "thinking_tokens": 2544
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 302935,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 530,
+      "cache_read_input_tokens": 85415,
+      "cache_creation_input_tokens": 2589,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2589
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.578622400000001,
+   "is_error": false,
+   "num_turns": 39
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "9b6bf640\", \"identity\": \"sha256:b07bf87c9b6bf640c7dec70495673f5fc49c2abcfb0f60b1547602e1fd1b0ae6\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"freeman-2020\", \"windows\": [{\"end_line\": 172, \"page\": 7, \"source_id\": \"source_08c08c63f9bf7b55ef3ed5be07508039391adb4bb66eeeab2f437998e5cffc35\", \"start_line\": 1}]}, \"source_id\": \"source_08c08c63f9bf7b55ef3ed5be07508039391adb4bb66eeeab2f437998e5cffc35\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"freeman-2020\"}, {\"end_line\": 117, \"handle\": \"eh_f2ff1e3c0bd281ae\", \"identity\": \"sha256:f2ff1e3c0bd281aed3ca553600b27750ec8ab7c024844288fa69f2935c8db7fb\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"freeman-2020\", \"windows\": [{\"end_line\": 117, \"page\": 2, \"source_id\": \"source_08c08c63f9bf7b55ef3ed5be07508039391adb4bb66eeeab2f437998e5cffc35\", \"start_line\": 1}]}, \"source_id\": \"source_08c08c63f9bf7b55ef3ed5be07508039391adb4bb66eeeab2f437998e5cffc35\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"freeman-2020\"}, {\"end_line\": 91, \"handle\": \"eh_f55b5bb4484a0174\", \"identity\": \"sha256:f55b5bb4484a01741d56bc7e455ece0bcefeb49e397bbb0d2f0029bbb15df54a\", \"kind\": \"narrative\", \"page\": 10, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"freeman-2020\", \"windows\": [{\"end_line\": 91, \"page\": 10, \"source_id\": \"source_08c08c63f9bf7b55ef3ed5be07508039391adb4bb66eeeab2f437998e5cffc35\", \"start_line\": 1}]}, \"source_id\": \"source_08c08c63f9bf7b55ef3ed5be07508039391adb4bb66eeeab2f437998e5cffc35\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"freeman-2020\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"freeman-2020\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"freeman-2020\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 10.522542521357536, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"freeman-2020\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "a8ec21ff06a6ac3907fcd91203e074cd7a63cdf1c4cf15922e1395e59834c346.rob2.zip"
+ ]
+}

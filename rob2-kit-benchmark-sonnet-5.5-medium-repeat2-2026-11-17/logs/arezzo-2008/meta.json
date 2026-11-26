@@ -1,0 +1,108 @@
+{
+ "slug": "arezzo-2008",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Proportion of responders \u2013 those patients with t50% reduction in mean pain score from baseline to endpoint \u2013 was compared between pregabalin and placebo groups using the Cochran-Mantel-Haenszel procedure, adjusting for center. ('t' is the PDF's glyph for >=) defined as At endpoint, a greater proportion of patients in the pregabalin group (49%) met the responder criterion (t50% reduction in mean pain score from baseline to endpoint) than did those in the placebo group (23%; p <.001). ITT n: pregabalin 82, placebo 85. in arezzo-2008.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Proportion of responders \u2013 those patients with t50% reduction in mean pain score from baseline to endpoint \u2013 was compared between pregabalin and placebo groups using the Cochran-Mantel-Haenszel procedure, adjusting for center. ('t' is the PDF's glyph for >=) defined as At endpoint, a greater proportion of patients in the pregabalin group (49%) met the responder criterion (t50% reduction in mean pain score from baseline to endpoint) than did those in the placebo group (23%; p <.001). ITT n: pregabalin 82, placebo 85. in arezzo-2008."
+   ],
+   "exit": 0,
+   "seconds": 51.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 110102,
+    "cache_read_input_tokens": 1549245,
+    "output_tokens": 4865,
+    "output_tokens_details": {
+     "thinking_tokens": 371
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 110102,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 174,
+      "cache_read_input_tokens": 151933,
+      "cache_creation_input_tokens": 601,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 601
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6440345,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 245.7,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 74,
+    "cache_creation_input_tokens": 312117,
+    "cache_read_input_tokens": 3470960,
+    "output_tokens": 13905,
+    "output_tokens_details": {
+     "thinking_tokens": 2260
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 312117,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 438,
+      "cache_read_input_tokens": 88100,
+      "cache_creation_input_tokens": 3551,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3551
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.6314145000000004,
+   "is_error": false,
+   "num_turns": 40
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "7a8dc86f885aae\", \"identity\": \"sha256:bf7a8dc86f885aae770324973a93e7b97d2d43e5b29c9313e40f77546aa904fd\", \"kind\": \"narrative\", \"page\": 11, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"arezzo-2008\", \"windows\": [{\"end_line\": 131, \"page\": 11, \"source_id\": \"source_8bde9c37f2cebf869b3a50279dac8a475dd2c1ac26be0a96d5f3fb81664dbd07\", \"start_line\": 1}]}, \"source_id\": \"source_8bde9c37f2cebf869b3a50279dac8a475dd2c1ac26be0a96d5f3fb81664dbd07\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"arezzo-2008\"}, {\"end_line\": 99, \"handle\": \"eh_c67dd45d9fa88130\", \"identity\": \"sha256:c67dd45d9fa88130918e9de35c0db36de3b3956d47ca533250ab3fddfe20818a\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"arezzo-2008\", \"windows\": [{\"end_line\": 99, \"page\": 4, \"source_id\": \"source_8bde9c37f2cebf869b3a50279dac8a475dd2c1ac26be0a96d5f3fb81664dbd07\", \"start_line\": 49}]}, \"source_id\": \"source_8bde9c37f2cebf869b3a50279dac8a475dd2c1ac26be0a96d5f3fb81664dbd07\", \"start_line\": 49, \"text_status\": \"omitted\", \"trial_id\": \"arezzo-2008\"}, {\"end_line\": 104, \"handle\": \"eh_c6f25b7f2b3e10a3\", \"identity\": \"sha256:c6f25b7f2b3e10a38ef65d66ad9f70fba8f20cfb3ffd9f5521b6e68b6a579b7a\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"arezzo-2008\", \"windows\": [{\"end_line\": 104, \"page\": 2, \"source_id\": \"source_8bde9c37f2cebf869b3a50279dac8a475dd2c1ac26be0a96d5f3fb81664dbd07\", \"start_line\": 1}]}, \"source_id\": \"source_8bde9c37f2cebf869b3a50279dac8a475dd2c1ac26be0a96d5f3fb81664dbd07\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"arezzo-2008\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"arezzo-2008\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"arezzo-2008\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"arezzo-2008\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 8.03929241374135, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"arezzo-2008\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "0d68c165cc1e0e244a5caeddb9fda96f573f3743ef607084cdd1bbb15f73e450.rob2.zip"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "guitton-2019",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Mortality rate on day 28 (secondary endpoint) defined as Table 3 Primary and secondary outcomes: Mortality at day 28, n (%) | HFNC 26 (27) | SMO 24 (27) | P 0.93 | 0.99 (0.90\u20131.24) in guitton-2019.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Mortality rate on day 28 (secondary endpoint) defined as Table 3 Primary and secondary outcomes: Mortality at day 28, n (%) | HFNC 26 (27) | SMO 24 (27) | P 0.93 | 0.99 (0.90\u20131.24) in guitton-2019."
+   ],
+   "exit": 0,
+   "seconds": 58.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 26,
+    "cache_creation_input_tokens": 122477,
+    "cache_read_input_tokens": 1442986,
+    "output_tokens": 6248,
+    "output_tokens_details": {
+     "thinking_tokens": 1115
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 122477,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 397,
+      "cache_read_input_tokens": 157983,
+      "cache_creation_input_tokens": 1615,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1615
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6967386,
+   "is_error": false,
+   "num_turns": 17
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 250.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 62,
+    "cache_creation_input_tokens": 344374,
+    "cache_read_input_tokens": 2917138,
+    "output_tokens": 14401,
+    "output_tokens_details": {
+     "thinking_tokens": 3206
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 344374,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 613,
+      "cache_read_input_tokens": 111996,
+      "cache_creation_input_tokens": 2042,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2042
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.779139,
+   "is_error": false,
+   "num_turns": 39
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "3 withdrew consent, 2 guardianship, 3 not intubated; 184 ITT (95 HFNC/89 SMO); 183 PP; no patient lost to follow-up.\"}, {\"sources\": [{\"end_line\": 158, \"page\": 7, \"source_id\": \"sh_30e3363b83f48a0c\", \"start_line\": 154}, {\"end_line\": 99, \"page\": 3, \"source_id\": \"sh_30e3363b83f48a0c\", \"start_line\": 84}], \"text\": \"Table 3 mortality at day 28: 26 (27) vs 24 (27), P 0.93, 0.99 (0.90-1.24). No imputation; ITT with MH tests.\"}], \"open_questions\": [], \"premise_records\": [], \"result_identity\": \"sha256:7d97f2dcba34502c8fde70cfb0a76887a8111c681e6176ba5b6250107108d139\", \"source_scope\": [{\"projection_hash\": \"sha256:d51b042370820e3762208c0195e24b3fa53592c741ed07ba2f91f7b68f8db51d\", \"source_id\": \"source_30e3363b83f48a0c3bc25cb0cb0d915ec9dfc88b08f9164db3c7ce1b9b7d29f0\"}, {\"projection_hash\": \"sha256:fdf08cd8f61fb0a7ea359e2755f1e4a8a50578dbf512467834274be64023e1a1\", \"source_id\": \"source_34e9b69f403121c013d55744156002425a996e77125d4a97c178080c5b21b492\"}, {\"projection_hash\": \"sha256:5324b3fc70f28ff65f4274b8aea9287639c1f4b5b2013a9a8dcef331051a46e1\", \"source_id\": \"source_39d4e8a720c2d48ebec0c20a8f9a65cc7805789707a3aeae2cb21655e27fc8aa\"}, {\"projection_hash\": \"sha256:a4d1ff23e8cbfa6abe385240a93a6ad3439a36d9698d525ff6767f6e266f9a3f\", \"source_id\": \"source_3d4d6f1ea3b0ebb4d8af16f55b0412d3e22daf381814ffeec84dc5ab189241d1\"}, {\"projection_hash\": \"sha256:e0e38e3d2e6dbffdcddfde987434f9ab86dc7fa6de927f2b5cab493fb0e71dac\", \"source_id\": \"source_7069332120334e69a8e2574e132186939ea2b8b468db876f16bdd2586f0e7230\"}, {\"projection_hash\": \"sha256:45f0c2e2b968626247ecaeac5656c5f516a4548b19823d7b96e5f9c30d553ce7\", \"source_id\": \"source_9f2b3fa2c348fc07907ce0ce1a71a9fc74ed1b0155b4df4a985835082b2ec146\"}], \"terminology\": [], \"trial_id\": \"guitton-2019\", \"unread_ranges\": []}, \"checkpoint_identity\": \"sha256:5500b2071775d32c0c7b48019f433848a2daf3f47a94bdcf31c84987e226b75b\", \"reason\": null, \"reconsideration\": [], \"recovery\": \"resume_from_checkpoint\", \"stale_domains\": [], \"status\": \"current\", \"trial_id\": \"guitton-2019\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed. Inspect intake conditions before concluding that evidence is unavailable. Search covers captured text projections only. Supplied files listed as unsupported, unreadable, or missing were not searched. A declared role does not establish document contents.\", \"companion_sources\": [], \"conditions\": [{\"code\": \"declared_source_missing\", \"declared_role\": \"other\", \"path\": \"orig\", \"reason\": \"declared role path was not found among ordinary contained files\", \"role\": \"other\", \"sha256\": null, \"trial_id\": \"guitton-2019\"}], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.327290441840887, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"guitton-2019\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "b200ddbd641eb13f223805ba4a4ee737990127ae467c8d3f4fcb430222f106bb.rob2.zip"
+ ]
+}

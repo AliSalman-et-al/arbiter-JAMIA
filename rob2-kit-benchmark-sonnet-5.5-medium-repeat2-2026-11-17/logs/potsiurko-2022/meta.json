@@ -1,0 +1,108 @@
+{
+ "slug": "potsiurko-2022",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Composite of bronchopulmonary dysplasia or death at 36 weeks postmenstrual age (noninferiority) defined as No significant difference between the groups was found for the primary clinical outcomes, BPD/death, or the secondary outcomes at a postmenstrual age of 36 weeks or discharge in potsiurko-2022.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Composite of bronchopulmonary dysplasia or death at 36 weeks postmenstrual age (noninferiority) defined as No significant difference between the groups was found for the primary clinical outcomes, BPD/death, or the secondary outcomes at a postmenstrual age of 36 weeks or discharge in potsiurko-2022."
+   ],
+   "exit": 0,
+   "seconds": 43.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 105186,
+    "cache_read_input_tokens": 1276060,
+    "output_tokens": 4884,
+    "output_tokens_details": {
+     "thinking_tokens": 389
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 105186,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 151,
+      "cache_read_input_tokens": 146982,
+      "cache_creation_input_tokens": 458,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 458
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.597238,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 188.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 66,
+    "cache_creation_input_tokens": 276204,
+    "cache_read_input_tokens": 3473773,
+    "output_tokens": 12776,
+    "output_tokens_details": {
+     "thinking_tokens": 2228
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 276204,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 625,
+      "cache_read_input_tokens": 160554,
+      "cache_creation_input_tokens": 3897,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3897
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.3655352,
+   "is_error": false,
+   "num_turns": 37
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "entity\": \"sha256:950b289aea632d639516ec69a1672f20315c02d896efaa2e77b6383c850f54da\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"potsiurko-2022\", \"windows\": [{\"end_line\": 116, \"page\": 2, \"source_id\": \"source_260eff88318f08bd3387a74b60922ca88991c76a235dc755f8fcb2d35aff29fe\", \"start_line\": 1}]}, \"source_id\": \"source_260eff88318f08bd3387a74b60922ca88991c76a235dc755f8fcb2d35aff29fe\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"potsiurko-2022\"}, {\"end_line\": 71, \"handle\": \"eh_95d26eefd0ad865d\", \"identity\": \"sha256:95d26eefd0ad865d271fa60428dc1cd8458b6f3ae07b8d1c1c32c37c678f630c\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"potsiurko-2022\", \"windows\": [{\"end_line\": 71, \"page\": 1, \"source_id\": \"source_260eff88318f08bd3387a74b60922ca88991c76a235dc755f8fcb2d35aff29fe\", \"start_line\": 1}]}, \"source_id\": \"source_260eff88318f08bd3387a74b60922ca88991c76a235dc755f8fcb2d35aff29fe\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"potsiurko-2022\"}, {\"end_line\": 177, \"handle\": \"eh_9f1b711ad1af062e\", \"identity\": \"sha256:9f1b711ad1af062e4666bc18d46af6a4711716cd46a9fd0db16025d2a87919f1\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"potsiurko-2022\", \"windows\": [{\"end_line\": 177, \"page\": 6, \"source_id\": \"source_260eff88318f08bd3387a74b60922ca88991c76a235dc755f8fcb2d35aff29fe\", \"start_line\": 1}]}, \"source_id\": \"source_260eff88318f08bd3387a74b60922ca88991c76a235dc755f8fcb2d35aff29fe\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"potsiurko-2022\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"potsiurko-2022\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"potsiurko-2022\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 13.407165184617043, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"potsiurko-2022\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "7dc06ed22978c176002aebbdd9b274342f380eccec4d7c8a6851fefe9920700b.rob2.zip"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "host-exam",
+ "prompt": "Assess risk of bias for Composite of all-cause death, non-fatal myocardial infarction, stroke, readmission for acute coronary syndrome, and BARC type 3 or greater bleeding at 24 months defined as During 24-month follow-up, the primary outcome occurred in 152 (5.7%) patients in the clopidogrel group and 207 (7.7%) in the aspirin group (hazard ratio 0.73 [95% CI 0.59-0.90]; p=0.0035) in host-exam.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for Composite of all-cause death, non-fatal myocardial infarction, stroke, readmission for acute coronary syndrome, and BARC type 3 or greater bleeding at 24 months defined as During 24-month follow-up, the primary outcome occurred in 152 (5.7%) patients in the clopidogrel group and 207 (7.7%) in the aspirin group (hazard ratio 0.73 [95% CI 0.59-0.90]; p=0.0035) in host-exam.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 20.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 19565,
+    "cache_read_input_tokens": 25067,
+    "output_tokens": 2101,
+    "output_tokens_details": {
+     "thinking_tokens": 746
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 19565,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1688,
+      "cache_read_input_tokens": 8576,
+      "cache_creation_input_tokens": 19064,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 19064
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.1017887,
+   "is_error": false,
+   "num_turns": 5
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

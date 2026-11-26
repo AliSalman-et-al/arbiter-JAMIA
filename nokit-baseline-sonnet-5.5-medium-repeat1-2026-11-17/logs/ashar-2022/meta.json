@@ -1,0 +1,55 @@
+{
+ "slug": "ashar-2022",
+ "prompt": "Assess risk of bias for Pain intensity (0-10), BPI average pain over last week (primary); Oswestry Disability Index (0-100) (secondary) defined as Table 2, mean (SD), PRT / Placebo / Usual care: Pain At 12 mo 1.51 (1.59) / 2.79 (1.78) / 3.00 (1.77), PRT vs placebo g \u22120.70 (0.21) P .001, PRT vs usual care \u22121.05 (0.24) P <.001; ODI At 12 mo 11.16 (13.13) / 18.52 (12.60) / 18.78 (12.59), \u22120.23 P <.001, \u22120.83 (0.24) P <.001 in ashar-2022.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for Pain intensity (0-10), BPI average pain over last week (primary); Oswestry Disability Index (0-100) (secondary) defined as Table 2, mean (SD), PRT / Placebo / Usual care: Pain At 12 mo 1.51 (1.59) / 2.79 (1.78) / 3.00 (1.77), PRT vs placebo g \u22120.70 (0.21) P .001, PRT vs usual care \u22121.05 (0.24) P <.001; ODI At 12 mo 11.16 (13.13) / 18.52 (12.60) / 18.78 (12.59), \u22120.23 P <.001, \u22120.83 (0.24) P <.001 in ashar-2022.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 33.7,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 48716,
+    "cache_read_input_tokens": 120464,
+    "output_tokens": 3258,
+    "output_tokens_details": {
+     "thinking_tokens": 1473
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 48716,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 2300,
+      "cache_read_input_tokens": 48380,
+      "cache_creation_input_tokens": 7857,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 7857
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.23951039999999998,
+   "is_error": false,
+   "num_turns": 7
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

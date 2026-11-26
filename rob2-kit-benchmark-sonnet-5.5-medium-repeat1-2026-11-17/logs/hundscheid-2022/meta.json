@@ -1,0 +1,108 @@
+{
+ "slug": "hundscheid-2022",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Composite of necrotizing enterocolitis (Bell stage IIa or higher), moderate to severe bronchopulmonary dysplasia, or death at 36 weeks postmenstrual age (noninferiority) defined as A primary-outcome event occurred in 63 of 136 infants (46.3%) in the expectant-management group and in 87 of 137 (63.5%) in the early-ibuprofen group (absolute risk difference, -17.2 percentage points; upper boundary of the one-sided 95% confidence interval [CI], -7.4; P<0.001 for noninferiority) in hundscheid-2022.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Composite of necrotizing enterocolitis (Bell stage IIa or higher), moderate to severe bronchopulmonary dysplasia, or death at 36 weeks postmenstrual age (noninferiority) defined as A primary-outcome event occurred in 63 of 136 infants (46.3%) in the expectant-management group and in 87 of 137 (63.5%) in the early-ibuprofen group (absolute risk difference, -17.2 percentage points; upper boundary of the one-sided 95% confidence interval [CI], -7.4; P<0.001 for noninferiority) in hundscheid-2022."
+   ],
+   "exit": 0,
+   "seconds": 52.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 22,
+    "cache_creation_input_tokens": 117933,
+    "cache_read_input_tokens": 1141717,
+    "output_tokens": 4333,
+    "output_tokens_details": {
+     "thinking_tokens": 495
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 117933,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 417,
+      "cache_read_input_tokens": 154391,
+      "cache_creation_input_tokens": 663,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 663
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6292777,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 324.9,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 82,
+    "cache_creation_input_tokens": 400551,
+    "cache_read_input_tokens": 3661717,
+    "output_tokens": 16419,
+    "output_tokens_details": {
+     "thinking_tokens": 2920
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 400551,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 617,
+      "cache_read_input_tokens": 52337,
+      "cache_creation_input_tokens": 3344,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3344
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.1080167999999997,
+   "is_error": false,
+   "num_turns": 43
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "a256:a673cd856f57c4bddd472405209d4985368019e14cd9251913908782e8f6c3fe\", \"kind\": \"narrative\", \"page\": 9, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"hundscheid-2022\", \"windows\": [{\"end_line\": 189, \"page\": 9, \"source_id\": \"source_6842a2f7ce890e538df9a263010ab2a21361aea8e3015d5d1304ad37725fd11b\", \"start_line\": 1}]}, \"source_id\": \"source_6842a2f7ce890e538df9a263010ab2a21361aea8e3015d5d1304ad37725fd11b\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"hundscheid-2022\"}, {\"end_line\": 111, \"handle\": \"eh_b6f03e9bc2dfc8b6\", \"identity\": \"sha256:b6f03e9bc2dfc8b6c2f33e47a46c9fa7692f756576375779e9ee393bb37a3ab4\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"hundscheid-2022\", \"windows\": [{\"end_line\": 111, \"page\": 2, \"source_id\": \"source_6842a2f7ce890e538df9a263010ab2a21361aea8e3015d5d1304ad37725fd11b\", \"start_line\": 1}]}, \"source_id\": \"source_6842a2f7ce890e538df9a263010ab2a21361aea8e3015d5d1304ad37725fd11b\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"hundscheid-2022\"}, {\"end_line\": 102, \"handle\": \"eh_b86149ee5de06821\", \"identity\": \"sha256:b86149ee5de06821f187793c4ae1f991e2551cd721dda13f1fd898395d8ddf96\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"hundscheid-2022\", \"windows\": [{\"end_line\": 102, \"page\": 5, \"source_id\": \"source_6842a2f7ce890e538df9a263010ab2a21361aea8e3015d5d1304ad37725fd11b\", \"start_line\": 48}]}, \"source_id\": \"source_6842a2f7ce890e538df9a263010ab2a21361aea8e3015d5d1304ad37725fd11b\", \"start_line\": 48, \"text_status\": \"omitted\", \"trial_id\": \"hundscheid-2022\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"hundscheid-2022\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"hundscheid-2022\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 16.355374362319708, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"hundscheid-2022\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "cfa8c924b4ea022b28c4fa8d1d396ed3a5ff2d097f928b3a181f6dcdea91fdf8.rob2.zip"
+ ]
+}

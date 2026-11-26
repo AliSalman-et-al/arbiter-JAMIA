@@ -1,0 +1,108 @@
+{
+ "slug": "bendix-2000",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Back pain, 11-point box scale 0 (no pain) to 10 (worst possible pain), average over preceding 2 weeks defined as Table 3: Back pain (0-10) Functional Restoration n 48, median 5.1, IQR 2-7, range 0-10; Outpatient Training n 50, median 5.7, IQR 3-7.3, range 0-9; P 0.33 in bendix-2000.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Back pain, 11-point box scale 0 (no pain) to 10 (worst possible pain), average over preceding 2 weeks defined as Table 3: Back pain (0-10) Functional Restoration n 48, median 5.1, IQR 2-7, range 0-10; Outpatient Training n 50, median 5.7, IQR 3-7.3, range 0-9; P 0.33 in bendix-2000."
+   ],
+   "exit": 0,
+   "seconds": 45.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 99036,
+    "cache_read_input_tokens": 1252927,
+    "output_tokens": 4845,
+    "output_tokens_details": {
+     "thinking_tokens": 236
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 99036,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 216,
+      "cache_read_input_tokens": 140750,
+      "cache_creation_input_tokens": 594,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 594
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5699347000000001,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 190.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 56,
+    "cache_creation_input_tokens": 246713,
+    "cache_read_input_tokens": 2809925,
+    "output_tokens": 13789,
+    "output_tokens_details": {
+     "thinking_tokens": 3157
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 246713,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 528,
+      "cache_read_input_tokens": 129796,
+      "cache_creation_input_tokens": 4251,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 4251
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.1567236000000007,
+   "is_error": false,
+   "num_turns": 31
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "a974e101d1332b30\", \"identity\": \"sha256:a974e101d1332b3093adbf2d141b1de12949ba5c6c7b49c608cd19dabe2c625e\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"bendix-2000\", \"windows\": [{\"end_line\": 145, \"page\": 6, \"source_id\": \"source_c92a26b26824f320ca2b2121452184248932a5bf81cdf1164627126a5abe9f94\", \"start_line\": 1}]}, \"source_id\": \"source_c92a26b26824f320ca2b2121452184248932a5bf81cdf1164627126a5abe9f94\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"bendix-2000\"}, {\"end_line\": 108, \"handle\": \"eh_c02f75d78358d887\", \"identity\": \"sha256:c02f75d78358d8876030594e461e0ae37ce0f5489e05b9d51cab6bc3881f5099\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"bendix-2000\", \"windows\": [{\"end_line\": 108, \"page\": 1, \"source_id\": \"source_c92a26b26824f320ca2b2121452184248932a5bf81cdf1164627126a5abe9f94\", \"start_line\": 1}]}, \"source_id\": \"source_c92a26b26824f320ca2b2121452184248932a5bf81cdf1164627126a5abe9f94\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"bendix-2000\"}, {\"end_line\": 118, \"handle\": \"eh_d2a851be84651907\", \"identity\": \"sha256:d2a851be84651907a3a0e87e8239de4d7a4201984e2f3cefadce26e74c840ea7\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"bendix-2000\", \"windows\": [{\"end_line\": 118, \"page\": 4, \"source_id\": \"source_c92a26b26824f320ca2b2121452184248932a5bf81cdf1164627126a5abe9f94\", \"start_line\": 1}]}, \"source_id\": \"source_c92a26b26824f320ca2b2121452184248932a5bf81cdf1164627126a5abe9f94\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"bendix-2000\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"bendix-2000\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"bendix-2000\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 14.929747674614191, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"bendix-2000\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "1dd1edbe045e1307598402271b5e6b7b9342f46f66fa1a6ea0598675a97c07f6.rob2.zip"
+ ]
+}

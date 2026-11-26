@@ -1,0 +1,108 @@
+{
+ "slug": "heemskerk-2016",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Clinical grade 3 and 4 adverse events (Table 3 title 'Clinical Grade 3 and 4 Adverse Events'); also new grade 3&4 laboratory abnormalities (appendix Table S8) defined as Table 3: Any event 229 (56.0) standard vs 240 (58.8) intensified, P 0.44; footnote 'In total, 446 adverse events occurred in the standard-treatment group and 534 adverse events occurred in the intensified-treatment group (P = 0.09, by the Wilcoxon rank-sum test)'. Appendix Table S8: patients with >=1 new grade 3/4 lab abnormality 161 (39.36%) vs 185 (45.34%), P 0.09; total new lab abnormalities 422 vs 533, P 0.06. in heemskerk-2016.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Clinical grade 3 and 4 adverse events (Table 3 title 'Clinical Grade 3 and 4 Adverse Events'); also new grade 3&4 laboratory abnormalities (appendix Table S8) defined as Table 3: Any event 229 (56.0) standard vs 240 (58.8) intensified, P 0.44; footnote 'In total, 446 adverse events occurred in the standard-treatment group and 534 adverse events occurred in the intensified-treatment group (P = 0.09, by the Wilcoxon rank-sum test)'. Appendix Table S8: patients with >=1 new grade 3/4 lab abnormality 161 (39.36%) vs 185 (45.34%), P 0.09; total new lab abnormalities 422 vs 533, P 0.06. in heemskerk-2016."
+   ],
+   "exit": 0,
+   "seconds": 66.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 120730,
+    "cache_read_input_tokens": 1417661,
+    "output_tokens": 5973,
+    "output_tokens_details": {
+     "thinking_tokens": 893
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 120730,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 491,
+      "cache_read_input_tokens": 157151,
+      "cache_creation_input_tokens": 700,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 700
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6844640999999999,
+   "is_error": false,
+   "num_turns": 15
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 277.8,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 98,
+    "cache_creation_input_tokens": 350552,
+    "cache_read_input_tokens": 4730731,
+    "output_tokens": 18680,
+    "output_tokens_details": {
+     "thinking_tokens": 2532
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 350552,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 723,
+      "cache_read_input_tokens": 130643,
+      "cache_creation_input_tokens": 1894,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1894
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.9781571999999996,
+   "is_error": false,
+   "num_turns": 56
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": ": \"sha256:dc4800bf0f1c4c377b6e8e0deb230f561c56b6acb76a3384144c42dcbc46741e\", \"kind\": \"narrative\", \"page\": 19, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"heemskerk-2016\", \"windows\": [{\"end_line\": 82, \"page\": 19, \"source_id\": \"source_86486afff863733e92d8cdf9daabc2c6b4e7c1a880b9110cfc9a36f875855806\", \"start_line\": 22}]}, \"source_id\": \"source_86486afff863733e92d8cdf9daabc2c6b4e7c1a880b9110cfc9a36f875855806\", \"start_line\": 22, \"text_status\": \"omitted\", \"trial_id\": \"heemskerk-2016\"}, {\"end_line\": 94, \"handle\": \"eh_f11355ba3601199b\", \"identity\": \"sha256:f11355ba3601199bb41b93ee0f3758c5a93194f0daa9067f6ff57281a1fc2566\", \"kind\": \"narrative\", \"page\": 19, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"heemskerk-2016\", \"windows\": [{\"end_line\": 94, \"page\": 19, \"source_id\": \"source_86486afff863733e92d8cdf9daabc2c6b4e7c1a880b9110cfc9a36f875855806\", \"start_line\": 88}]}, \"source_id\": \"source_86486afff863733e92d8cdf9daabc2c6b4e7c1a880b9110cfc9a36f875855806\", \"start_line\": 88, \"text_status\": \"omitted\", \"trial_id\": \"heemskerk-2016\"}, {\"end_line\": 105, \"handle\": \"eh_fb223bde56999a84\", \"identity\": \"sha256:fb223bde56999a84adf6742e568fde9c1d44fa475904629f294bb7fa1146564a\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"heemskerk-2016\", \"windows\": [{\"end_line\": 105, \"page\": 4, \"source_id\": \"source_a252079a1a0bc75b4be4842de82eea4d0db1660873b8816a7552deff56dc7201\", \"start_line\": 1}]}, \"source_id\": \"source_a252079a1a0bc75b4be4842de82eea4d0db1660873b8816a7552deff56dc7201\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"heemskerk-2016\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"heemskerk-2016\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"heemskerk-2016\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.343125253915787, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"heemskerk-2016\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "d12356dc2f41059bf2740650702c69b4ae6e3d074e16e1dc40d1dc3ffa0e6917.rob2.zip"
+ ]
+}

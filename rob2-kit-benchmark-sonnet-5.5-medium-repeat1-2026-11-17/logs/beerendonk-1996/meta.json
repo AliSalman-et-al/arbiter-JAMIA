@@ -1,0 +1,108 @@
+{
+ "slug": "beerendonk-1996",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Pregnancy not defined; weight and blood pressure measured at start of study, start of stimulation and day of oocyte retrieval. defined as 'Unfortunately, none of the patients became pregnant during the study.' Weight on day of oocyte retrieval: normal sodium '63.5 (SD 11.3) kg'; low sodium '57.3 (SD 6.7) kg'. Systolic BP '121 (SD 16) and 111 (SD 13) mm Hg', diastolic '70 (SD 11) and 67 (SD 8) mm Hg' (normal vs low sodium). in beerendonk-1996.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Pregnancy not defined; weight and blood pressure measured at start of study, start of stimulation and day of oocyte retrieval. defined as 'Unfortunately, none of the patients became pregnant during the study.' Weight on day of oocyte retrieval: normal sodium '63.5 (SD 11.3) kg'; low sodium '57.3 (SD 6.7) kg'. Systolic BP '121 (SD 16) and 111 (SD 13) mm Hg', diastolic '70 (SD 11) and 67 (SD 8) mm Hg' (normal vs low sodium). in beerendonk-1996."
+   ],
+   "exit": 0,
+   "seconds": 38.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 100399,
+    "cache_read_input_tokens": 958167,
+    "output_tokens": 3918,
+    "output_tokens_details": {
+     "thinking_tokens": 799
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 100399,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 396,
+      "cache_read_input_tokens": 137235,
+      "cache_creation_input_tokens": 285,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 285
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5366327,
+   "is_error": false,
+   "num_turns": 12
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 179.1,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 58,
+    "cache_creation_input_tokens": 241017,
+    "cache_read_input_tokens": 2973968,
+    "output_tokens": 12081,
+    "output_tokens_details": {
+     "thinking_tokens": 2592
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 241017,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 700,
+      "cache_read_input_tokens": 126950,
+      "cache_creation_input_tokens": 3793,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3793
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.0588764999999998,
+   "is_error": false,
+   "num_turns": 30
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "sha256:a4ecc05390176fdca230571812523ea4d9471b4dda86ec934676b61827bae54b\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"beerendonk-1996\", \"windows\": [{\"end_line\": 200, \"page\": 4, \"source_id\": \"source_d9901bd0f0be8692e5ca1d13ffdf07e2dea7b1a35643f6862595ecb207199c17\", \"start_line\": 1}]}, \"source_id\": \"source_d9901bd0f0be8692e5ca1d13ffdf07e2dea7b1a35643f6862595ecb207199c17\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"beerendonk-1996\"}, {\"end_line\": 114, \"handle\": \"eh_b52c23eddb25e719\", \"identity\": \"sha256:b52c23eddb25e719f7ab93bf6b06c86e0ce74d2dc5307d1e29d3ca462a146afe\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"beerendonk-1996\", \"windows\": [{\"end_line\": 114, \"page\": 5, \"source_id\": \"source_d9901bd0f0be8692e5ca1d13ffdf07e2dea7b1a35643f6862595ecb207199c17\", \"start_line\": 1}]}, \"source_id\": \"source_d9901bd0f0be8692e5ca1d13ffdf07e2dea7b1a35643f6862595ecb207199c17\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"beerendonk-1996\"}, {\"end_line\": 101, \"handle\": \"eh_f4086b0eed5d1545\", \"identity\": \"sha256:f4086b0eed5d15454871289f589e4fa83a38be4de056265fc0069283950f3a63\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"beerendonk-1996\", \"windows\": [{\"end_line\": 101, \"page\": 1, \"source_id\": \"source_d9901bd0f0be8692e5ca1d13ffdf07e2dea7b1a35643f6862595ecb207199c17\", \"start_line\": 1}]}, \"source_id\": \"source_d9901bd0f0be8692e5ca1d13ffdf07e2dea7b1a35643f6862595ecb207199c17\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"beerendonk-1996\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"beerendonk-1996\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"beerendonk-1996\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 12.207542546093464, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"beerendonk-1996\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "2aefae837b8047c33267b32941dcf848841bc0100195267dd5a624dac94b333a.rob2.zip"
+ ]
+}

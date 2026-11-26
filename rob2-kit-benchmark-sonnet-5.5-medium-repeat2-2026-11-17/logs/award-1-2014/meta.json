@@ -1,0 +1,108 @@
+{
+ "slug": "award-1-2014",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for GI adverse events (the 15 MedDRA-grouped events; AWARD-1 contributes to cholecystitis, cholelithiasis, pancreatitis, GERD, gastritis, esophagitis, GI ulceration), dulaglutide 1.5 mg + 0.75 mg pooled vs placebo; exenatide arm not used defined as ClinicalTrials.gov serious AEs, 26-week groups (0.75 mg / 1.5 mg / exenatide / placebo): Cholelithiasis 0/280, 1/279, 0/278, 0/141; Gastritis 0/280, 1/279, 0/278, 0/141; Gastric ulcer 1/280, 0/279, 0/278, 0/141; Oesophagitis 0, 0, 0, 0 (56-week: 1/280 in 0.75 mg); Pancreatitis acute 0, 0, 1/278, 0; Cholecystitis acute 0, 0, 0, 0; GERD 0, 0, 0, 0 in award-1-2014.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for GI adverse events (the 15 MedDRA-grouped events; AWARD-1 contributes to cholecystitis, cholelithiasis, pancreatitis, GERD, gastritis, esophagitis, GI ulceration), dulaglutide 1.5 mg + 0.75 mg pooled vs placebo; exenatide arm not used defined as ClinicalTrials.gov serious AEs, 26-week groups (0.75 mg / 1.5 mg / exenatide / placebo): Cholelithiasis 0/280, 1/279, 0/278, 0/141; Gastritis 0/280, 1/279, 0/278, 0/141; Gastric ulcer 1/280, 0/279, 0/278, 0/141; Oesophagitis 0, 0, 0, 0 (56-week: 1/280 in 0.75 mg); Pancreatitis acute 0, 0, 1/278, 0; Cholecystitis acute 0, 0, 0, 0; GERD 0, 0, 0, 0 in award-1-2014."
+   ],
+   "exit": 0,
+   "seconds": 139.5,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 34,
+    "cache_creation_input_tokens": 163389,
+    "cache_read_input_tokens": 1388842,
+    "output_tokens": 10956,
+    "output_tokens_details": {
+     "thinking_tokens": 2193
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 163389,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 365,
+      "cache_read_input_tokens": 76406,
+      "cache_creation_input_tokens": 284,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 284
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 1.0103063,
+   "is_error": false,
+   "num_turns": 21
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 283.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 78,
+    "cache_creation_input_tokens": 362321,
+    "cache_read_input_tokens": 3931890,
+    "output_tokens": 16148,
+    "output_tokens_details": {
+     "thinking_tokens": 2791
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 362321,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 547,
+      "cache_read_input_tokens": 48451,
+      "cache_creation_input_tokens": 2863,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 2863
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.2680494000000007,
+   "is_error": false,
+   "num_turns": 46
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "191aa83\", \"identity\": \"sha256:de0dd3767191aa83842f321dbe2cdb0d011cdc05078f71554cf6b4722e5aa8f9\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"award-1-2014\", \"windows\": [{\"end_line\": 79, \"page\": 1, \"source_id\": \"source_96f19a498cde4e5f1b1ac7c18765515e8ae98096f74939b52227a60f14690c51\", \"start_line\": 67}]}, \"source_id\": \"source_96f19a498cde4e5f1b1ac7c18765515e8ae98096f74939b52227a60f14690c51\", \"start_line\": 67, \"text_status\": \"omitted\", \"trial_id\": \"award-1-2014\"}, {\"end_line\": 71, \"handle\": \"eh_e098a8f0703cf2e0\", \"identity\": \"sha256:e098a8f0703cf2e04b96d518ff942fe83bbd6645a27a57b87e5d110ec535cd09\", \"kind\": \"narrative\", \"page\": 1, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"award-1-2014\", \"windows\": [{\"end_line\": 71, \"page\": 1, \"source_id\": \"source_96f19a498cde4e5f1b1ac7c18765515e8ae98096f74939b52227a60f14690c51\", \"start_line\": 59}]}, \"source_id\": \"source_96f19a498cde4e5f1b1ac7c18765515e8ae98096f74939b52227a60f14690c51\", \"start_line\": 59, \"text_status\": \"omitted\", \"trial_id\": \"award-1-2014\"}, {\"end_line\": 112, \"handle\": \"eh_f2bc9a2e6cb7c984\", \"identity\": \"sha256:f2bc9a2e6cb7c9845067ae4e0dfd78bac07a56615124843f5624720c38fee302\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"award-1-2014\", \"windows\": [{\"end_line\": 112, \"page\": 3, \"source_id\": \"source_9c930b3bf92f1574811a437f9f437b764e5e20c57ff42b278479199ead8c5ab8\", \"start_line\": 1}]}, \"source_id\": \"source_9c930b3bf92f1574811a437f9f437b764e5e20c57ff42b278479199ead8c5ab8\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"award-1-2014\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"award-1-2014\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"award-1-2014\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 14.624208677560091, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"award-1-2014\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "cb2d7f6d17b61fca7b117c79529ce95808f2d3e597a3e98380244ca66e315a54.rob2.zip"
+ ]
+}

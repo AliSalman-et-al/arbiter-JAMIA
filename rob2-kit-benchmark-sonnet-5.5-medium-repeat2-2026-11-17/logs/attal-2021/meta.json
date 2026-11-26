@@ -1,0 +1,108 @@
+{
+ "slug": "attal-2021",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Secondary outcome: pain relief scale (from 0 = no relief to 100% = maximal pain relief); NNT at Week 25 calculated based on the 0\u2013100% pain relief scale, NRS-pain intensity (for \u226550% pain relief) ('5' is the PDF glyph for >= in '550%') defined as 44.7% had 550% pain relief based on the pain relief scale (12% for sham-rTMS). ... The NNT for 550% pain relief was 3.1 based on the pain relief scale, 7.7 based on 0\u201310 NRS for average pain intensity from the BPI. Discussion: the proportion of patient completers with 550% pain relief based on the pain relief scale, was more than three times higher for M1-rTMS (44.7%) than sham-rTMS (12%). ITT n: M1 49, DLPFC 52, sham 48. in attal-2021.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Secondary outcome: pain relief scale (from 0 = no relief to 100% = maximal pain relief); NNT at Week 25 calculated based on the 0\u2013100% pain relief scale, NRS-pain intensity (for \u226550% pain relief) ('5' is the PDF glyph for >= in '550%') defined as 44.7% had 550% pain relief based on the pain relief scale (12% for sham-rTMS). ... The NNT for 550% pain relief was 3.1 based on the pain relief scale, 7.7 based on 0\u201310 NRS for average pain intensity from the BPI. Discussion: the proportion of patient completers with 550% pain relief based on the pain relief scale, was more than three times higher for M1-rTMS (44.7%) than sham-rTMS (12%). ITT n: M1 49, DLPFC 52, sham 48. in attal-2021."
+   ],
+   "exit": 0,
+   "seconds": 54.3,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 118548,
+    "cache_read_input_tokens": 1330187,
+    "output_tokens": 4626,
+    "output_tokens_details": {
+     "thinking_tokens": 473
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 118548,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 197,
+      "cache_read_input_tokens": 160601,
+      "cache_creation_input_tokens": 567,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 567
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6535187,
+   "is_error": false,
+   "num_turns": 14
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 291.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 78,
+    "cache_creation_input_tokens": 399210,
+    "cache_read_input_tokens": 3599638,
+    "output_tokens": 16032,
+    "output_tokens_details": {
+     "thinking_tokens": 2796
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 399210,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 755,
+      "cache_read_input_tokens": 62887,
+      "cache_creation_input_tokens": 3463,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3463
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 3.0891877,
+   "is_error": false,
+   "num_turns": 44
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "andle\": \"eh_bfe7cb51d3cda2bb\", \"identity\": \"sha256:bfe7cb51d3cda2bb3be73b3a2cb3d05b9d11322db6a115969e9f77a3726252a4\", \"kind\": \"narrative\", \"page\": 5, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"attal-2021\", \"windows\": [{\"end_line\": 131, \"page\": 5, \"source_id\": \"source_313609ce71f21d5862f908da6120bc37a44682f269b704a20b4937529bd3cf30\", \"start_line\": 1}]}, \"source_id\": \"source_313609ce71f21d5862f908da6120bc37a44682f269b704a20b4937529bd3cf30\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"attal-2021\"}, {\"end_line\": 47, \"handle\": \"eh_e10b76ec0c22fa8f\", \"identity\": \"sha256:e10b76ec0c22fa8fe17e34920697baac59868a561fbe92b9150a42b5107d28bf\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"attal-2021\", \"windows\": [{\"end_line\": 47, \"page\": 6, \"source_id\": \"source_313609ce71f21d5862f908da6120bc37a44682f269b704a20b4937529bd3cf30\", \"start_line\": 1}]}, \"source_id\": \"source_313609ce71f21d5862f908da6120bc37a44682f269b704a20b4937529bd3cf30\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"attal-2021\"}, {\"end_line\": 72, \"handle\": \"eh_ea2afd6f044d87d1\", \"identity\": \"sha256:ea2afd6f044d87d1b6984b0f3def63cad93cd43a630806b04c75e0ffdd93b3b5\", \"kind\": \"narrative\", \"page\": 4, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"attal-2021\", \"windows\": [{\"end_line\": 72, \"page\": 4, \"source_id\": \"source_313609ce71f21d5862f908da6120bc37a44682f269b704a20b4937529bd3cf30\", \"start_line\": 1}]}, \"source_id\": \"source_313609ce71f21d5862f908da6120bc37a44682f269b704a20b4937529bd3cf30\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"attal-2021\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"attal-2021\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"attal-2021\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 13.304166030138731, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"attal-2021\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "a91e3e990333b765eec214d677803ef829bb3ddc3b491060c99e714ff9a2801c.rob2.zip"
+ ]
+}

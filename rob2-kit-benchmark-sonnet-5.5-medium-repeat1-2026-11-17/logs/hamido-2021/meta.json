@@ -1,0 +1,108 @@
+{
+ "slug": "hamido-2021",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Clinical and functional outcomes (pivot shift, instrumented laxity, IKDC) of ACL vs combined ACL and anterolateral ligament reconstruction (no single primary is designated) defined as Postoperatively, the pivot shift was normal in 43 (82.7%) and 48 (96%) patients in groups A and B, respectively (p < 0.001). The median instrumented knee laxity was 2.5 +/- 0.7 mm in group A and 1.2 +/- 0.7 mm in group B (p < 0.001) in hamido-2021.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Clinical and functional outcomes (pivot shift, instrumented laxity, IKDC) of ACL vs combined ACL and anterolateral ligament reconstruction (no single primary is designated) defined as Postoperatively, the pivot shift was normal in 43 (82.7%) and 48 (96%) patients in groups A and B, respectively (p < 0.001). The median instrumented knee laxity was 2.5 +/- 0.7 mm in group A and 1.2 +/- 0.7 mm in group B (p < 0.001) in hamido-2021."
+   ],
+   "exit": 0,
+   "seconds": 57.2,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 110987,
+    "cache_read_input_tokens": 1553463,
+    "output_tokens": 6624,
+    "output_tokens_details": {
+     "thinking_tokens": 593
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 110987,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 576,
+      "cache_read_input_tokens": 147824,
+      "cache_creation_input_tokens": 284,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 284
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.6655903,
+   "is_error": false,
+   "num_turns": 16
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 221.0,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 72,
+    "cache_creation_input_tokens": 264369,
+    "cache_read_input_tokens": 3750027,
+    "output_tokens": 14071,
+    "output_tokens_details": {
+     "thinking_tokens": 2901
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 264369,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 684,
+      "cache_read_input_tokens": 141847,
+      "cache_creation_input_tokens": 5729,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 5729
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.4308662000000005,
+   "is_error": false,
+   "num_turns": 39
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "h_c1433823f602c80d\", \"identity\": \"sha256:c1433823f602c80dd1b2fe83faf1c186d9b6d5f35c2691e781fea03977a38177\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"hamido-2021\", \"windows\": [{\"end_line\": 116, \"page\": 7, \"source_id\": \"source_18c29fc89dd5c72824765e87c14899f4f3b6bde490cfeaf64973d858c5a36b7a\", \"start_line\": 1}]}, \"source_id\": \"source_18c29fc89dd5c72824765e87c14899f4f3b6bde490cfeaf64973d858c5a36b7a\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"hamido-2021\"}, {\"end_line\": 114, \"handle\": \"eh_d4330cf90db63124\", \"identity\": \"sha256:d4330cf90db6312435deb1804d1ae1d367d40160163740152dc769ed7eaf7709\", \"kind\": \"narrative\", \"page\": 3, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"hamido-2021\", \"windows\": [{\"end_line\": 114, \"page\": 3, \"source_id\": \"source_18c29fc89dd5c72824765e87c14899f4f3b6bde490cfeaf64973d858c5a36b7a\", \"start_line\": 1}]}, \"source_id\": \"source_18c29fc89dd5c72824765e87c14899f4f3b6bde490cfeaf64973d858c5a36b7a\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"hamido-2021\"}, {\"end_line\": 46, \"handle\": \"eh_f401413752f56749\", \"identity\": \"sha256:f401413752f56749aa80e593645b476c03286a58612e2e1ff2e4e7ba8011fc83\", \"kind\": \"narrative\", \"page\": 8, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"hamido-2021\", \"windows\": [{\"end_line\": 46, \"page\": 8, \"source_id\": \"source_18c29fc89dd5c72824765e87c14899f4f3b6bde490cfeaf64973d858c5a36b7a\", \"start_line\": 1}]}, \"source_id\": \"source_18c29fc89dd5c72824765e87c14899f4f3b6bde490cfeaf64973d858c5a36b7a\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"hamido-2021\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"hamido-2021\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"hamido-2021\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 11.771750170737505, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"hamido-2021\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "8746bbc65415fd2db4bc4cf1be77f03ee681b5a85dda4d8901ed72ccb573a163.rob2.zip"
+ ]
+}

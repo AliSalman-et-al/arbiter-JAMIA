@@ -1,0 +1,55 @@
+{
+ "slug": "grant-2017",
+ "prompt": "Assess risk of bias for Muscle strength by hand-held dynamometry (first-named outcome measure; no primary outcome is designated) defined as A statistically significant difference was found between the treatment groups for knee extension strength on both operative (P = 0.05) and non-operative sides (P = 0.002), hip flexor strength operative side (P = 0.02) and for EQ-5D-5L health (P = 0.03), in favour of the intervention group in grant-2017.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for Muscle strength by hand-held dynamometry (first-named outcome measure; no primary outcome is designated) defined as A statistically significant difference was found between the treatment groups for knee extension strength on both operative (P = 0.05) and non-operative sides (P = 0.002), hip flexor strength operative side (P = 0.02) and for EQ-5D-5L health (P = 0.03), in favour of the intervention group in grant-2017.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 20.4,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 11451,
+    "cache_read_input_tokens": 24456,
+    "output_tokens": 1953,
+    "output_tokens_details": {
+     "thinking_tokens": 877
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 11451,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1660,
+      "cache_read_input_tokens": 8530,
+      "cache_creation_input_tokens": 10442,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 10442
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.06779160000000001,
+   "is_error": false,
+   "num_turns": 4
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "stopdapt-2",
+ "prompt": "Assess risk of bias for Composite of cardiovascular death, MI, ischemic or hemorrhagic stroke, definite stent thrombosis, or TIMI major or minor bleeding at 12 months (noninferiority margin 50%) defined as One-month DAPT was both noninferior and superior to 12-month DAPT for the primary end point, occurring in 2.36% with 1-month DAPT and 3.70% with 12-month DAPT (absolute difference, -1.34% [95% CI, -2.57% to -0.11%]; hazard ratio [HR], 0.64 [95% CI, 0.42-0.98]), meeting criteria for noninferiority (P < .001) and for superiority (P = .04) in stopdapt-2.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "condition": "no-kit",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "message": "Assess risk of bias for Composite of cardiovascular death, MI, ischemic or hemorrhagic stroke, definite stent thrombosis, or TIMI major or minor bleeding at 12 months (noninferiority margin 50%) defined as One-month DAPT was both noninferior and superior to 12-month DAPT for the primary end point, occurring in 2.36% with 1-month DAPT and 3.70% with 12-month DAPT (absolute difference, -1.34% [95% CI, -2.57% to -0.11%]; hazard ratio [HR], 0.64 [95% CI, 0.42-0.98]), meeting criteria for noninferiority (P < .001) and for superiority (P = .04) in stopdapt-2.\n\nWhen you have finished, give your answers in this format: a table with one row per signalling question (columns: domain, question number, answer as Y, PY, PN, N, NI or NA), and then a final line exactly like \"FINAL: D1=<judgement>; D2=<judgement>; D3=<judgement>; D4=<judgement>; D5=<judgement>; Overall=<judgement>\", where each judgement is Low, Some concerns or High.",
+   "exit": 0,
+   "seconds": 13.8,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 350,
+    "cache_read_input_tokens": 8153,
+    "output_tokens": 1496,
+    "output_tokens_details": {
+     "thinking_tokens": 778
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 350,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 1496,
+      "cache_read_input_tokens": 8153,
+      "cache_creation_input_tokens": 350,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 350
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.017179299999999998,
+   "is_error": false,
+   "num_turns": 1
+  }
+ ],
+ "continues": [],
+ "complete": true
+}

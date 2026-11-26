@@ -1,0 +1,108 @@
+{
+ "slug": "becker-2015",
+ "target": "assess",
+ "prompt": "/rob2-assess Assess risk of bias for Anthropometric and metabolic variables, ghrelin and leptin, and pregnancy rate after a 12-week hypocaloric low-glycaemic-index diet (no single primary is designated) defined as There were greater reductions in body mass, BMI, percentage of body fat, waist:hip ratio, and leptin in the LGI-diet group than in the control group (P < 0.05). The LGI-diet group had 85.4% more oocytes retrieved than did the control group (7.75 +/- 1.44 and 4.18 +/- 0.87, respectively; P = 0.039) in becker-2015.",
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "kit_commit": "2848c7926a2acc25402345a42be39d695a99861a",
+ "claude_version": "2.1.278 (Claude Code)",
+ "turns": [
+  {
+   "n": 1,
+   "args": [
+    "/rob2-assess Assess risk of bias for Anthropometric and metabolic variables, ghrelin and leptin, and pregnancy rate after a 12-week hypocaloric low-glycaemic-index diet (no single primary is designated) defined as There were greater reductions in body mass, BMI, percentage of body fat, waist:hip ratio, and leptin in the LGI-diet group than in the control group (P < 0.05). The LGI-diet group had 85.4% more oocytes retrieved than did the control group (7.75 +/- 1.44 and 4.18 +/- 0.87, respectively; P = 0.039) in becker-2015."
+   ],
+   "exit": 0,
+   "seconds": 48.3,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 108834,
+    "cache_read_input_tokens": 1064814,
+    "output_tokens": 4239,
+    "output_tokens_details": {
+     "thinking_tokens": 1147
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 108834,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 223,
+      "cache_read_input_tokens": 145375,
+      "cache_creation_input_tokens": 580,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 580
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 0.5842474,
+   "is_error": false,
+   "num_turns": 13
+  },
+  {
+   "n": 2,
+   "args": [
+    "Approved."
+   ],
+   "exit": 0,
+   "seconds": 209.7,
+   "stderr_tail": "[claude-code:unrecognized_model] {\"model\":\"claude-sonnet-5-5\",\"query_source\":\"sdk\"}\n",
+   "usage": {
+    "input_tokens": 64,
+    "cache_creation_input_tokens": 327512,
+    "cache_read_input_tokens": 2776847,
+    "output_tokens": 11997,
+    "output_tokens_details": {
+     "thinking_tokens": 2189
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 327512,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 649,
+      "cache_read_input_tokens": 108752,
+      "cache_creation_input_tokens": 3709,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 3709
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard"
+   },
+   "cost_usd": 2.7721833,
+   "is_error": false,
+   "num_turns": 36
+  }
+ ],
+ "continues": [],
+ "status_after_turn1": "eaf0ec514af4bfd6\", \"identity\": \"sha256:eaf0ec514af4bfd620a10cbb6ade7ea9798de7fb58339c3c67b17992ffcccc6a\", \"kind\": \"narrative\", \"page\": 7, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"becker-2015\", \"windows\": [{\"end_line\": 137, \"page\": 7, \"source_id\": \"source_54aad59e4d80562665fd4bc2c6daace1f6d1e570b6f441d774f5c5889334838f\", \"start_line\": 1}]}, \"source_id\": \"source_54aad59e4d80562665fd4bc2c6daace1f6d1e570b6f441d774f5c5889334838f\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"becker-2015\"}, {\"end_line\": 113, \"handle\": \"eh_f285baedb6284450\", \"identity\": \"sha256:f285baedb6284450333e6e1b99d63425c145ebbcbb7a424c3a225e9cd8798817\", \"kind\": \"narrative\", \"page\": 2, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"becker-2015\", \"windows\": [{\"end_line\": 113, \"page\": 2, \"source_id\": \"source_54aad59e4d80562665fd4bc2c6daace1f6d1e570b6f441d774f5c5889334838f\", \"start_line\": 1}]}, \"source_id\": \"source_54aad59e4d80562665fd4bc2c6daace1f6d1e570b6f441d774f5c5889334838f\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"becker-2015\"}, {\"end_line\": 149, \"handle\": \"eh_f584a5e32008f761\", \"identity\": \"sha256:f584a5e32008f7612766f6c1cd742b3572997d12e797664747197c4615979b79\", \"kind\": \"narrative\", \"page\": 6, \"recovery\": {\"operation\": \"read_pages\", \"trial_id\": \"becker-2015\", \"windows\": [{\"end_line\": 149, \"page\": 6, \"source_id\": \"source_54aad59e4d80562665fd4bc2c6daace1f6d1e570b6f441d774f5c5889334838f\", \"start_line\": 1}]}, \"source_id\": \"source_54aad59e4d80562665fd4bc2c6daace1f6d1e570b6f441d774f5c5889334838f\", \"start_line\": 1, \"text_status\": \"omitted\", \"trial_id\": \"becker-2015\"}], \"state_revision\": 3, \"terminal_counts\": {\"assessed\": 0, \"failed\": 0, \"needs_input\": 0, \"pending\": 1, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"becker-2015\": \"pending\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"not_saved\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": \"becker-2015\"}}\n",
+ "review_exit": 0,
+ "final_status": "{\"authoritative_wording\": \"Batch finalized. RoB 2 assessments completed for 1/1 Trials. 0 Trials need information; 0 have unsupported designs; 0 Trials failed.\", \"companion_sources\": [], \"conditions\": [], \"continuation\": null, \"counters\": {\"candidate_reconstructions\": 0, \"database_queries\": 8, \"derivative_rebuilds\": 0, \"elapsed_ms\": 12.675249483436346, \"extraction_calls\": 0, \"fts_rows_read\": 0, \"projection_rows_read\": 0, \"render_bytes\": 0, \"response_bytes\": 0, \"search_cache_writes\": 0, \"search_fts_corpus_builds\": 0, \"search_fts_corpus_cache_hits\": 0, \"search_fts_rows_built\": 0, \"search_ranking_builds\": 0, \"search_ranking_cache_hits\": 0, \"search_ranking_cache_writes\": 0, \"search_ranking_recomputations\": 0, \"search_ranking_validations\": 0, \"search_spelling_catalogue_builds\": 0, \"search_spelling_catalogue_cache_hits\": 0, \"serialized_bytes\": 0, \"source_bytes_hashed\": 0, \"source_projection_verifications\": 0}, \"investigation\": null, \"main_report_reading\": {}, \"outcome\": \"success\", \"phase\": \"finalized\", \"scope_review\": [], \"selected_evidence\": [], \"state_revision\": 12, \"terminal_counts\": {\"assessed\": 1, \"failed\": 0, \"needs_input\": 0, \"pending\": 0, \"reviewable\": 0, \"unsupported_design\": 0}, \"trial_dispositions\": {\"becker-2015\": \"assessed\"}, \"trial_review\": null, \"working_checkpoint\": {\"checkpoint\": null, \"checkpoint_identity\": null, \"reason\": \"no_active_trial\", \"recovery\": \"reorient_from_sources\", \"status\": \"absent\", \"trial_id\": null}}\n",
+ "finalized": [
+  "f5f839a8d6f0c618f3786809c9015ead9163e19610733a8a9a2ebfcfba32b536.rob2.zip"
+ ]
+}
