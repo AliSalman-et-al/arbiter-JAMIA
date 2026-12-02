@@ -12,7 +12,7 @@ The following items remain partial or unreported in the current manuscript. They
 | 5b | Data distribution | Review specialties, document availability and rating distributions are reported. Dataset language and country distributions are not described. |
 | 5c | Text dates | Oldest and newest text dates for development and evaluation data are not stated. Review publication years do not establish these ranges. |
 | 6a | Model identity | The model identifier, reasoning effort and host version are stated. The last training date and an immutable model-snapshot identifier are not stated. |
-| 6c | Inference settings | The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 17). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported. |
+| 6c | Inference settings | The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 13). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported. |
 | 7a | Generated-output quality | Rating and answer agreement and structural checks are reported. The relevance or support of generated rationales was not independently assessed. |
 | 7c | Outcomes and inference dates | Targets, rating derivation and metrics are defined. Closed-source model inference dates are not stated in the manuscript. |
 | 7d | Assessors | Two researchers, RoB 2 guidance, blinding and agreement are described. Professional qualifications, prior experience and calibration are not stated. |

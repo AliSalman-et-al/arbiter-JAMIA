@@ -11,19 +11,14 @@ eTable,1,Source meta-analyses and benchmark composition
 eTable,2,Trial selection and assessed results
 eTable,3,Trials outside the analysis set and replacements
 eTable,4,Pooled distribution of domain ratings
-eTable,5,Agreement with independent human reviews
+eTable,5,Agreement with the human reviews and relative to their agreement with each other
 eTable,6,Agreement under four metrics
-eTable,7,Model agreement relative to human agreement
-eTable,8,Pooled category disagreements
-eTable,9,Direction of disagreement by reference
-eTable,10,Sensitivity and specificity by reference
-eTable,11,Exact agreement by reference rating severity
-eTable,12,Agreement with Published labels
-eTable,13,Distribution of ratings by source
-eTable,14,Agreement with published labels covering the same result
-eTable,15,Overall judgment agreement
-eTable,16,Overall judgment availability
-eTable,17,Repeatability sensitivity analysis
-eTable,18,Signaling eligibility counts
-eTable,19,Signaling-answer agreement
-eTable,20,Paired signaling-answer differences by question
+eTable,7,Pooled category disagreements
+eTable,8,"Sources of the agreement differences: direction, detection, and severity"
+eTable,9,Agreement with Published labels
+eTable,10,Distribution of ratings by source
+eTable,11,Agreement with published labels covering the same result
+eTable,12,Overall judgment agreement and availability
+eTable,13,Repeatability sensitivity analysis
+eTable,14,Signaling-answer eligibility and agreement
+eTable,15,Paired signaling-answer differences by question

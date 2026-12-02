@@ -129,8 +129,9 @@ posthoc_display <- function(file) {
 
 add_requested_posthoc_tables <- function(doc,e) {
   section <- e$source
-  heading <- paste0('eTable ',e$number,'. ',e$title)
-  note <- paste('Exact agreement is n/N (%); its differences are percentage points. Coefficient differences are in coefficient units. Missing model ratings count as disagreements; missing counts are in eTable 13.',CI_NOTE)
+  heading <- supplement_heading(e)
+  missing_counts <- if(section=='four-metrics') '; missing counts are in eTable 10' else ''
+  note <- paste0('Exact agreement is n/N (%); its differences are percentage points. Coefficient differences are in coefficient units. Missing model ratings count as disagreements',missing_counts,'. ',CI_NOTE)
   # Split by metric: four comparison columns stay readable on a portrait page.
   for(file in intersect(section,c('four-metrics','overall-agreement'))) {
     title <- if(file=='four-metrics') 'Agreement under four metrics' else 'Overall judgment agreement'

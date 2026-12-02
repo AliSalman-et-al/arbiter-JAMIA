@@ -61,7 +61,7 @@ for name in ['Table1','Table2','Table3','Main-analysis','Supplement','TRIPOD-LLM
      match=re.match(r'^eTable (\d+)\.', ''.join(node.xpath('.//w:t/text()',namespaces=NS)))
      if match:
       family=int(match[1])
-    if node.tag.endswith('}tbl') and family in {1,4,5,6,7,8,12,13,15,16,18,19,20}:
+    if node.tag.endswith('}tbl') and family in {1,4,5,6,7,9,10,12,14,15}:
      retained_tables.append(node)
    assert len(retained_tables)==43
    assert not re.search(r'post[ -]?hoc',' '.join(''.join(t.xpath('.//w:t/text()',namespaces=NS))
@@ -69,9 +69,18 @@ for name in ['Table1','Table2','Table3','Main-analysis','Supplement','TRIPOD-LLM
    headings=[int(m[1]) for p in paragraphs if (m:=re.match(r'^eTable (\d+)\.',p))]
    assert headings==list(range(1,metadata.SUPPLEMENT_TABLE_COUNT+1)),headings
    assert not any(re.match(r'eTable \d+[A-Z][ .]',p) for p in paragraphs),'Lettered eTable remains'
+   family_panels={}
+   for p in body_paragraphs:
+    if match := re.match(r'^eTable (\d+)\.',p):
+     panels=family_panels.setdefault(int(match[1]),[])
+    elif match := re.match(r'^([A-F])\. ',p):
+     if match[1] not in panels:
+      panels.append(match[1])
+   assert {number: ''.join(panels) for number,panels in family_panels.items() if panels}=={
+    5:'AB',8:'ABC',12:'AB',13:'ABCDEF',14:'AB'}
    assert not any(re.search(r'post[ -]?hoc',p,re.I) for p in paragraphs if p.startswith('eTable ')), 'Post hoc table label remains'
-   for caption in ('eTable 8. Pooled category disagreements',
-                   'eTable 20. Paired signaling-answer differences by question','eTable 18. Signaling eligibility counts'):
+   for caption in ('eTable 7. Pooled category disagreements',
+                   'eTable 15. Paired signaling-answer differences by question','eTable 14. Signaling-answer eligibility and agreement'):
     assert caption in paragraphs,caption
    for value in ('−39.6','−28.4'):
     assert value in text,('Retained adverse diagnostic missing',value)
@@ -116,7 +125,7 @@ for name in ['Table1','Table2','Table3','Main-analysis','Supplement','TRIPOD-LLM
    assert [''.join(c.xpath('.//w:t/text()',namespaces=NS)) for c in cells]==[
     '6c',inference['topic'],inference['section'],inference['status']+'. '+inference['applicability_and_notes']]
   checks[name]={'tables':len(tables),'page_footer':True,'editable_gt_ooxml':True}
-  if name=='Supplement':checks[name]['twenty_tables_in_citation_order']=True
+  if name=='Supplement':checks[name]['supplement_families_in_citation_order']=True
 for name in ['results','supplement']:
  page=html.fromstring((ROOT/f'analysis/{name}.html').read_bytes())
  tables=page.xpath('//table')

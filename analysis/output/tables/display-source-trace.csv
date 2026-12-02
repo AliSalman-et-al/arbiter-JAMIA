@@ -37272,20 +37272,20 @@ reporting-checklist-skeleton,3,section,Introduction
 reporting-checklist-skeleton,4,section,"Introduction; Discussion, draft assessment and reviewer checking"
 reporting-checklist-skeleton,5,section,"Introduction, final paragraph; Methods, opening paragraph"
 reporting-checklist-skeleton,6,section,"Methods, Benchmark and Reference Assessments; eTables 1–3"
-reporting-checklist-skeleton,7,section,"Results, Benchmark and References; Table 1; eTables 1, 4 and 13"
+reporting-checklist-skeleton,7,section,"Results, Benchmark and References; Table 1; eTables 1, 4 and 10"
 reporting-checklist-skeleton,8,section,Not reported
-reporting-checklist-skeleton,9,section,"Methods, ARBITER Workflow; Methods, Benchmark and Reference Assessments"
-reporting-checklist-skeleton,10,section,"Methods, Benchmark and Reference Assessments; Methods, Measures; eTables 2–4, 6 and 18–19"
+reporting-checklist-skeleton,9,section,"Methods, ARBITER Workflow; Methods, Benchmark and Reference Assessments; Methods, Measures; Results, Consistency of Ratings with Answers; Table 2"
+reporting-checklist-skeleton,10,section,"Methods, Benchmark and Reference Assessments; Methods, Measures; eTables 2–4, 6 and 14"
 reporting-checklist-skeleton,11,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist-skeleton,12,section,"Methods, ARBITER Workflow; Methods, Benchmark and Reference Assessments"
-reporting-checklist-skeleton,13,section,"Methods, Benchmark and Reference Assessments; Methods, Statistical Analysis; Results, Repeatability; eTable 17"
+reporting-checklist-skeleton,13,section,"Methods, Benchmark and Reference Assessments; Methods, Statistical Analysis; Results, Repeatability; eTable 13"
 reporting-checklist-skeleton,14,section,"Methods, ARBITER Workflow; Methods, Measures; Supplement, Prompt Templates"
 reporting-checklist-skeleton,15,section,"Methods, ARBITER Workflow; Methods, Measures"
 reporting-checklist-skeleton,16,section,"Methods, Measures; Results, Signaling Answers; Results, Consistency of Ratings with Answers; Table 2; Discussion, evidence support and limitations"
 reporting-checklist-skeleton,17,section,"Methods, Measures; Discussion, evidence support and limitations"
 reporting-checklist-skeleton,18,section,"Methods, ARBITER Workflow; Methods, Measures; Methods, Statistical Analysis"
 reporting-checklist-skeleton,19,section,"Methods, Benchmark and Reference Assessments; Results, Agreement with the Human Reviews"
-reporting-checklist-skeleton,20,section,"Methods, Benchmark and Reference Assessments; Methods, Measures; Figures 3–5; eTables 5–12 and 14–20"
+reporting-checklist-skeleton,20,section,"Methods, Benchmark and Reference Assessments; Methods, Measures; Figures 3–5; eTables 5–9 and 11–15; Results, Blinded Label Choices; Table 3"
 reporting-checklist-skeleton,21,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist-skeleton,22,section,"Methods, Benchmark and Reference Assessments; Results, Agreement with the Human Reviews; eTable 5"
 reporting-checklist-skeleton,23,section,"Methods, Benchmark and Reference Assessments"
@@ -37293,7 +37293,7 @@ reporting-checklist-skeleton,24,section,"Methods, ARBITER Workflow; Methods, Ben
 reporting-checklist-skeleton,25,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist-skeleton,26,section,"Methods, ARBITER Workflow"
 reporting-checklist-skeleton,27,section,"Methods, Benchmark and Reference Assessments"
-reporting-checklist-skeleton,28,section,"Methods, Measures; Results, Computational Resources; Discussion, resource use; Table 2; eTable 17F"
+reporting-checklist-skeleton,28,section,"Methods, Measures; Results, Computational Resources; Discussion, resource use; Table 2; eTable 13F"
 reporting-checklist-skeleton,29,section,Ethics
 reporting-checklist-skeleton,30,section,Funding
 reporting-checklist-skeleton,31,section,Competing Interests
@@ -37306,7 +37306,7 @@ reporting-checklist-skeleton,37,section,Figure 3; Table 1; eTables 1–3
 reporting-checklist-skeleton,38,section,"Results, Benchmark and References; Table 1; eTables 1–3"
 reporting-checklist-skeleton,39,section,"Methods, Measures"
 reporting-checklist-skeleton,40,section,Figure 3; Table 1
-reporting-checklist-skeleton,41,section,Results; Figures 4–5; Tables 2–3; eTables 4–20
+reporting-checklist-skeleton,41,section,Results; Figures 4–5; Tables 2–3; eTables 4–15
 reporting-checklist-skeleton,42,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist-skeleton,43,section,"Discussion, findings and comparison with prior work; Conclusion"
 reporting-checklist-skeleton,44,section,"Methods, Statistical Analysis; Discussion, limitations"
@@ -37325,11 +37325,11 @@ reporting-checklist-skeleton,56,section,"Methods, Benchmark and Reference Assess
 reporting-checklist-skeleton,57,section,"Methods, Benchmark and Reference Assessments; Figure 3"
 reporting-checklist-skeleton,58,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist-skeleton,59,section,"Methods, Measures; Methods, Statistical Analysis"
-reporting-checklist-skeleton,60,section,"Results, Benchmark and References; Figure 3; Table 1"
+reporting-checklist-skeleton,60,section,"Results, Benchmark and References; Figure 3; Table 1; Results, Blinded Label Choices; Table 3"
 reporting-checklist-skeleton,61,section,"Methods, Benchmark and Reference Assessments; Table 1; eTable 1"
-reporting-checklist-skeleton,62,section,Results; Figure 4; eTables 5–7 and 12
+reporting-checklist-skeleton,62,section,Results; Figure 4; eTables 5–6 and 9
 reporting-checklist-skeleton,63,section,"Discussion, evidence support and reviewer checking; Conclusion"
-reporting-checklist-skeleton,64,section,eTables 1–20; Data Availability
+reporting-checklist-skeleton,64,section,eTables 1–15; Data Availability
 reporting-checklist-skeleton,1,status,Partial
 reporting-checklist-skeleton,2,status,Partial
 reporting-checklist-skeleton,3,status,Reported
@@ -37406,7 +37406,7 @@ reporting-checklist-skeleton,9,applicability_and_notes,"Captured text and page-i
 reporting-checklist-skeleton,10,applicability_and_notes,"Trial exclusions, missing-rating disagreement rules, label-prevalence checks and source-specific versus paired eligibility are reported."
 reporting-checklist-skeleton,11,applicability_and_notes,"The model identifier, reasoning effort and host version are stated. The last training date and an immutable model-snapshot identifier are not stated."
 reporting-checklist-skeleton,12,applicability_and_notes,An existing proprietary model is evaluated with workflow instructions and tools. The study does not train or fine-tune model weights.
-reporting-checklist-skeleton,13,applicability_and_notes,The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 17). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported.
+reporting-checklist-skeleton,13,applicability_and_notes,The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 13). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported.
 reporting-checklist-skeleton,14,applicability_and_notes,"Answers, evidence, justifications and domain ratings are defined. Proposed and adopted ARBITER ratings are distinguished."
 reporting-checklist-skeleton,15,applicability_and_notes,Ordinal RoB 2 categories and software-applied decision rules are described. No probability threshold is used.
 reporting-checklist-skeleton,16,applicability_and_notes,Rating and answer agreement and structural checks are reported. The relevance or support of generated rationales was not independently assessed.
@@ -37784,20 +37784,20 @@ reporting-checklist,3,section,Introduction
 reporting-checklist,4,section,"Introduction; Discussion, draft assessment and reviewer checking"
 reporting-checklist,5,section,"Introduction, final paragraph; Methods, opening paragraph"
 reporting-checklist,6,section,"Methods, Benchmark and Reference Assessments; eTables 1–3"
-reporting-checklist,7,section,"Results, Benchmark and References; Table 1; eTables 1, 4 and 13"
+reporting-checklist,7,section,"Results, Benchmark and References; Table 1; eTables 1, 4 and 10"
 reporting-checklist,8,section,Not reported
-reporting-checklist,9,section,"Methods, ARBITER Workflow; Methods, Benchmark and Reference Assessments"
-reporting-checklist,10,section,"Methods, Benchmark and Reference Assessments; Methods, Measures; eTables 2–4, 6 and 18–19"
+reporting-checklist,9,section,"Methods, ARBITER Workflow; Methods, Benchmark and Reference Assessments; Methods, Measures; Results, Consistency of Ratings with Answers; Table 2"
+reporting-checklist,10,section,"Methods, Benchmark and Reference Assessments; Methods, Measures; eTables 2–4, 6 and 14"
 reporting-checklist,11,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist,12,section,"Methods, ARBITER Workflow; Methods, Benchmark and Reference Assessments"
-reporting-checklist,13,section,"Methods, Benchmark and Reference Assessments; Methods, Statistical Analysis; Results, Repeatability; eTable 17"
+reporting-checklist,13,section,"Methods, Benchmark and Reference Assessments; Methods, Statistical Analysis; Results, Repeatability; eTable 13"
 reporting-checklist,14,section,"Methods, ARBITER Workflow; Methods, Measures; Supplement, Prompt Templates"
 reporting-checklist,15,section,"Methods, ARBITER Workflow; Methods, Measures"
 reporting-checklist,16,section,"Methods, Measures; Results, Signaling Answers; Results, Consistency of Ratings with Answers; Table 2; Discussion, evidence support and limitations"
 reporting-checklist,17,section,"Methods, Measures; Discussion, evidence support and limitations"
 reporting-checklist,18,section,"Methods, ARBITER Workflow; Methods, Measures; Methods, Statistical Analysis"
 reporting-checklist,19,section,"Methods, Benchmark and Reference Assessments; Results, Agreement with the Human Reviews"
-reporting-checklist,20,section,"Methods, Benchmark and Reference Assessments; Methods, Measures; Figures 3–5; eTables 5–12 and 14–20"
+reporting-checklist,20,section,"Methods, Benchmark and Reference Assessments; Methods, Measures; Figures 3–5; eTables 5–9 and 11–15; Results, Blinded Label Choices; Table 3"
 reporting-checklist,21,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist,22,section,"Methods, Benchmark and Reference Assessments; Results, Agreement with the Human Reviews; eTable 5"
 reporting-checklist,23,section,"Methods, Benchmark and Reference Assessments"
@@ -37805,7 +37805,7 @@ reporting-checklist,24,section,"Methods, ARBITER Workflow; Methods, Benchmark an
 reporting-checklist,25,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist,26,section,"Methods, ARBITER Workflow"
 reporting-checklist,27,section,"Methods, Benchmark and Reference Assessments"
-reporting-checklist,28,section,"Methods, Measures; Results, Computational Resources; Discussion, resource use; Table 2; eTable 17F"
+reporting-checklist,28,section,"Methods, Measures; Results, Computational Resources; Discussion, resource use; Table 2; eTable 13F"
 reporting-checklist,29,section,Ethics
 reporting-checklist,30,section,Funding
 reporting-checklist,31,section,Competing Interests
@@ -37818,7 +37818,7 @@ reporting-checklist,37,section,Figure 3; Table 1; eTables 1–3
 reporting-checklist,38,section,"Results, Benchmark and References; Table 1; eTables 1–3"
 reporting-checklist,39,section,"Methods, Measures"
 reporting-checklist,40,section,Figure 3; Table 1
-reporting-checklist,41,section,Results; Figures 4–5; Tables 2–3; eTables 4–20
+reporting-checklist,41,section,Results; Figures 4–5; Tables 2–3; eTables 4–15
 reporting-checklist,42,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist,43,section,"Discussion, findings and comparison with prior work; Conclusion"
 reporting-checklist,44,section,"Methods, Statistical Analysis; Discussion, limitations"
@@ -37837,11 +37837,11 @@ reporting-checklist,56,section,"Methods, Benchmark and Reference Assessments; Fi
 reporting-checklist,57,section,"Methods, Benchmark and Reference Assessments; Figure 3"
 reporting-checklist,58,section,"Methods, Benchmark and Reference Assessments"
 reporting-checklist,59,section,"Methods, Measures; Methods, Statistical Analysis"
-reporting-checklist,60,section,"Results, Benchmark and References; Figure 3; Table 1"
+reporting-checklist,60,section,"Results, Benchmark and References; Figure 3; Table 1; Results, Blinded Label Choices; Table 3"
 reporting-checklist,61,section,"Methods, Benchmark and Reference Assessments; Table 1; eTable 1"
-reporting-checklist,62,section,Results; Figure 4; eTables 5–7 and 12
+reporting-checklist,62,section,Results; Figure 4; eTables 5–6 and 9
 reporting-checklist,63,section,"Discussion, evidence support and reviewer checking; Conclusion"
-reporting-checklist,64,section,eTables 1–20; Data Availability
+reporting-checklist,64,section,eTables 1–15; Data Availability
 reporting-checklist,1,status,Partial
 reporting-checklist,2,status,Partial
 reporting-checklist,3,status,Reported
@@ -37918,7 +37918,7 @@ reporting-checklist,9,applicability_and_notes,"Captured text and page-image hand
 reporting-checklist,10,applicability_and_notes,"Trial exclusions, missing-rating disagreement rules, label-prevalence checks and source-specific versus paired eligibility are reported."
 reporting-checklist,11,applicability_and_notes,"The model identifier, reasoning effort and host version are stated. The last training date and an immutable model-snapshot identifier are not stated."
 reporting-checklist,12,applicability_and_notes,An existing proprietary model is evaluated with workflow instructions and tools. The study does not train or fine-tune model weights.
-reporting-checklist,13,applicability_and_notes,The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 17). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported.
+reporting-checklist,13,applicability_and_notes,The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 13). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported.
 reporting-checklist,14,applicability_and_notes,"Answers, evidence, justifications and domain ratings are defined. Proposed and adopted ARBITER ratings are distinguished."
 reporting-checklist,15,applicability_and_notes,Ordinal RoB 2 categories and software-applied decision rules are described. No probability threshold is used.
 reporting-checklist,16,applicability_and_notes,Rating and answer agreement and structural checks are reported. The relevance or support of generated rationales was not independently assessed.

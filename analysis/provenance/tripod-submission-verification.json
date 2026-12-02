@@ -48,7 +48,7 @@
       "item": "5b",
       "topic": "Data distribution",
       "page": "Section or display",
-      "section": "Results, Benchmark and References; Table 1; eTables 1, 4 and 13",
+      "section": "Results, Benchmark and References; Table 1; eTables 1, 4 and 10",
       "status": "Partial",
       "applicability_and_notes": "Review specialties, document availability and rating distributions are reported. Dataset language and country distributions are not described.",
       "source": "https://www.tripod-statement.org/wp-content/uploads/2025/01/TRIPOD-LLM-Checklist.pdf"
@@ -78,9 +78,9 @@
       "item": "6c",
       "topic": "Inference settings",
       "page": "Section or display",
-      "section": "Methods, Benchmark and Reference Assessments; Methods, Statistical Analysis; Results, Repeatability; eTable 17",
+      "section": "Methods, Benchmark and Reference Assessments; Methods, Statistical Analysis; Results, Repeatability; eTable 13",
       "status": "Partial",
-      "applicability_and_notes": "The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 17). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported.",
+      "applicability_and_notes": "The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 13). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported.",
       "source": "https://www.tripod-statement.org/wp-content/uploads/2025/01/TRIPOD-LLM-Checklist.pdf"
     },
     {

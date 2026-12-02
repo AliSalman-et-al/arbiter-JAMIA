@@ -166,11 +166,12 @@ source_trials <- readxl::read_xlsx(selection_workbook,sheet='Trials (102)',
 read_selection_csv <- function(name) readr::read_csv(paste0('output/tables/',name,'.csv'),
   col_types=readr::cols(.default='c'),trim_ws=FALSE,na='')
 selected <- read_selection_csv('trial-selection')
-etable14 <- read_selection_csv('display-supplement-trial-selection-and-assessed-results')
+etable2 <- read_selection_csv('display-supplement-trial-selection-and-assessed-results')
+qualified <- qualify_trial_selection_locators(selected)
 check(identical(selected[['Trial ID']],source_trials[['Trial ID']]) &&
   identical(selected[[comparison_column]],source_trials[['Label comparison']]) &&
-  identical(etable14[[comparison_column]],source_trials[['Label comparison']]),
-  'eTable 2 preserves published-label comparisons verbatim')
+  identical(etable2[[comparison_column]],qualified[[comparison_column]]),
+  'trial selection preserves workbook comparisons and eTable 2 qualifies external locators')
 approved <- readr::read_csv('data-curated/assessed-comparisons.csv',
   col_types=readr::cols(.default='c'),trim_ws=FALSE)
 approval <- match(source_trials[['Trial ID']],approved$slug)
@@ -178,29 +179,30 @@ expected <- source_trials[['Label comparison']]
 expected[!is.na(approval)] <- approved$assessed_comparison[stats::na.omit(approval)]
 flag <- ifelse(is.na(approval),'No','Yes')
 check(sum(flag=='Yes')==11L &&
-  all(vapply(list(selected,etable14),function(table)
-    identical(table[['Assessed comparison']],expected) &&
-    identical(table[['Assessed comparison differs']],flag),logical(1))),
+  identical(selected[['Assessed comparison']],expected) &&
+  identical(etable2[['Assessed comparison']],qualified[['Assessed comparison']]) &&
+  identical(selected[['Assessed comparison differs']],flag) &&
+  identical(etable2[['Assessed comparison differs']],flag),
   'eTable 2 shows 11 approved assessed comparisons and otherwise uses workbook comparisons')
 assessed_result <- vapply(seq_len(nrow(selected)),function(i) {
-  fields <- c(selected$Outcome[i],expected[i],selected[['Time point']][i],
-    selected[['Numerical result as printed']][i])
+  fields <- c(qualified$Outcome[i],qualified[['Assessed comparison']][i],qualified[['Time point']][i],
+    qualified[['Numerical result as printed']][i])
   paste(fields[!is.na(fields) & nzchar(fields)],collapse=' | ')
 },character(1))
 corrections <- read_selection_csv('trial-selection-corrections')
 logged <- corrections[corrections$correction_type=='Author-approved',]
-check(identical(etable14[['Assessed result']],reader_label(assessed_result)) &&
+check(identical(etable2[['Assessed result']],reader_label(assessed_result)) &&
   identical(logged$slug,approved$slug) && identical(logged$new,approved$assessed_comparison) &&
   identical(logged$approved_by,approved$approved_by) &&
   identical(logged$approved_date,approved$approved_date) && identical(logged$reason,approved$reason) &&
   all(corrections$correction_type %in% c('Author-approved','Clerical')),
   'assessed results use the assessed comparison and the corrections log distinguishes author approvals')
 outside <- read_selection_csv('trial-exclusions')
-etable15 <- read_selection_csv('display-supplement-trials-outside-the-analysis-set-and-replacements')
+etable3 <- read_selection_csv('display-supplement-trials-outside-the-analysis-set-and-replacements')
 source_outside <- readxl::read_xlsx(selection_workbook,sheet='Not in the 102',col_types='text')
 counts <- vapply(c('replaced by','no replacement','skipped as a replacement','Same RCT','unsupported design'),
   function(pattern) sum(grepl(pattern,outside$Reason,fixed=TRUE)),integer(1))
-check(identical(lapply(outside,identity),lapply(etable15,identity)) &&
+check(identical(lapply(outside,identity),lapply(etable3,identity)) &&
   identical(lapply(outside[outside$Trial!='Heard 2023',],identity),lapply(source_outside,identity)) &&
   sum(outside$Trial=='Heard 2023' & grepl('Same RCT as Getgood 2020',outside$Reason,fixed=TRUE))==1L &&
   identical(unname(counts),c(7L,4L,3L,2L,3L)) && nrow(selected)+sum(counts)==121L,

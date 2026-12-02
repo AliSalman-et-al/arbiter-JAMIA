@@ -15,12 +15,12 @@ figure_legend_sections <- function() {
       "Choices were among three anonymized labels in random order without rationales.",
       "The conditional comparison uses 60 agreed choices from 80 cells where arms differed;",
       "20 split choices enter sensitivities.",
-      "Agreement analyses use all 510 cells and the original run of each arm.",
-      "Two additional runs per arm were used only for the repeatability analysis (eTable 17).",
+      "Full-cohort domain agreement uses all 510 cells from the original run of each arm.",
+      "Two additional runs per arm were used only for the repeatability analysis (eTable 13).",
       "AI indicates artificial intelligence; RCT, randomized controlled trial."
     ),
     paste('Figure 4 Domain agreement with human reviews and published labels. Blue circles show ARBITER; orange squares, Direct prompting. Bars show 95% CIs. Diamonds show paired ARBITER minus Direct prompting differences in percentage points; zero lines indicate no difference. Each human review includes 510 pooled cells, 102 per domain. Human agreement provides context, not a performance ceiling.',domains,CI_NOTE),
-    paste('Figure 5 Paired differences in signalling-answer agreement. Diamonds and bars show paired ARBITER minus Direct prompting differences and 95% CIs. The sample size is the number of answer components evaluable in both arms. Five-level coding keeps yes, probably yes, no, probably no and no information separate. Collapsed coding merges definite and probable answers, retaining no information. Eligibility and question-level results are in eTables 18 to 20.',domains,CI_NOTE))
+    paste('Figure 5 Paired differences in signalling-answer agreement. Diamonds and bars show paired ARBITER minus Direct prompting differences and 95% CIs. The sample size is the number of answer components evaluable in both arms. Five-level coding keeps yes, probably yes, no, probably no and no information separate. Collapsed coding merges definite and probable answers, retaining no information. Eligibility and question-level results are in eTables 14A and 15.',domains,CI_NOTE))
   reader_label(sub('^(e?Figure [0-9]+) ','\\1. ',sections))
 }
 build_figure_legends <- function() writeLines(enc2utf8(paste(figure_legend_sections(),collapse='\n\n')),'output/manuscript/figure-legends.md',useBytes=TRUE)

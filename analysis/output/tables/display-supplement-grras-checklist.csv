@@ -9,8 +9,8 @@ Item,Reporting item,Location,Reporting note
 8,Rating process,"Methods, Benchmark and Reference Assessments; Figure 3","Reported. Inputs, independent assessments, label freezing and subsequent anonymized label choices are distinguished."
 9,Independent ratings,"Methods, Benchmark and Reference Assessments",Reported. Both researchers submitted ratings before seeing other labels. Blinded choices form a separate stage.
 10,Statistical methods,"Methods, Measures; Methods, Statistical Analysis","Reported. Agreement metrics, paired contrasts, missingness rules and trial-within-review bootstrap resampling are defined."
-11,Analysis counts,"Results, Benchmark and References; Figure 3; Table 1",Reported. Trial and domain-cell counts and conditional-choice denominators are reported.
+11,Analysis counts,"Results, Benchmark and References; Figure 3; Table 1; Results, Blinded Label Choices; Table 3",Reported. Trial and domain-cell counts and conditional-choice denominators are reported.
 12,Rater characteristics,"Methods, Benchmark and Reference Assessments; Table 1; eTable 1",Partial. Benchmark characteristics are reported. Rater qualifications and experience remain unstated.
-13,Estimates and uncertainty,Results; Figure 4; eTables 5–7 and 12,Reported. Agreement and paired estimates include confidence intervals; references are kept separate.
+13,Estimates and uncertainty,Results; Figure 4; eTables 5–6 and 9,Reported. Agreement and paired estimates include confidence intervals; references are kept separate.
 14,Practical relevance,"Discussion, evidence support and reviewer checking; Conclusion","Reported. Interpretation distinguishes agreement, evidence support and supervised reviewer use."
-15,Detailed results,eTables 1–20; Data Availability,Reported. Detailed numerical results and reproducibility materials are identified.
+15,Detailed results,eTables 1–15; Data Availability,Reported. Detailed numerical results and reproducibility materials are identified.

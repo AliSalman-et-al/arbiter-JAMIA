@@ -2,9 +2,30 @@ read_revision_table <- function(name) {
   readr::read_csv(file.path('output/tables',paste0(name,'.csv')),show_col_types=FALSE)
 }
 
+qualify_trial_selection_locators <- function(x) {
+  # LABEL-TARGETS.csv records assess_source for trial report and appendix
+  # locators. The comparison locators for these two reviews use their supplements.
+  qualify_trial_locator <- function(value) {
+    sub_prefix <- "(?i)\\b(?:paper |(appendix |supplementary ))?((?:table|figure) +[A-Z]?[0-9]+[A-Z]?\\b)"
+    gsub(sub_prefix, "Trial report, \\1\\2", value, perl=TRUE)
+  }
+  qualify_review_locator <- function(value, trial) {
+    case_when(
+      trial %in% c('canvas-program','empa-reg-outcome') ~
+        gsub('eTable ', 'Neuen et al., eTable ', value, fixed=TRUE),
+      trial == 'attal-2021' ~
+        sub('Table 1 or Figure 9A', 'Soliman et al., Table 1 or Soliman et al., Figure 9A', value, fixed=TRUE),
+      .default=value)
+  }
+  x |> mutate(
+    across(c(Outcome,`Time point`,`Numerical result as printed`), qualify_trial_locator),
+    across(c(`Comparison in the published label`,`Assessed comparison`),
+      ~qualify_review_locator(.x,`Trial ID`)))
+}
+
 trial_selection_display <- function() {
   x <- readr::read_csv('output/tables/trial-selection.csv',col_types=readr::cols(.default='c'),
-    trim_ws=FALSE,na='')
+    trim_ws=FALSE,na='') |> qualify_trial_selection_locators()
   paste_fields <- function(...) apply(cbind(...),1,function(r) paste(r[!is.na(r) & nzchar(r)],collapse=' | '))
   x |> transmute(
     Trial=paste_fields(Trial,`Trial ID`,NCT),

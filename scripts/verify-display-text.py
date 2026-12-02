@@ -90,11 +90,11 @@ def verify():
         '3': ['Trial selection, paired evaluation, and blinded label choices',
               "each review's risk-of-bias table order", 'eTables 2 and 3',
               '60 agreed choices', '80 cells', '20 split choices',
-              'all 510 cells and the original run of each arm',
-              'Two additional runs per arm were used only for the repeatability analysis (eTable 17)',
+              'Full-cohort domain agreement uses all 510 cells from the original run of each arm.',
+              'Two additional runs per arm were used only for the repeatability analysis (eTable 13)',
               'AI indicates artificial intelligence; RCT, randomized controlled trial.'],
         '4': ['percentage points', '510 pooled cells', '102 per domain', 'performance ceiling'],
-        '5': ['evaluable in both arms', 'retaining no information', 'eTables 18 to 20'],
+        '5': ['evaluable in both arms', 'retaining no information', 'eTables 14A and 15'],
     }
     for number, phrases in checks.items():
         for phrase in phrases:
