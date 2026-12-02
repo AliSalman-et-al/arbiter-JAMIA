@@ -99,9 +99,14 @@ for name in ['Table1','Table2','Table3','Main-analysis','Supplement','TRIPOD-LLM
      '1440','1440','1440','1440','720','720','0']
   if name=='TRIPOD-LLM':
    with (ROOT/'analysis/data-curated/reporting-checklist.csv').open(encoding='utf-8',newline='') as f:
-    expected_items=[r['item'] for r in csv.DictReader(f)]
+    checklist=list(csv.DictReader(f))
+   expected_items=[r['item'] for r in checklist]
    items=doc.xpath('//w:tr[not(w:trPr/w:tblHeader)]/w:tc[2]/preceding-sibling::w:tc[1]',namespaces=NS)
    assert [''.join(c.xpath('.//w:t/text()',namespaces=NS)) for c in items]==expected_items
+   inference=next(r for r in checklist if r['item']=='6c')
+   cells=items[expected_items.index('6c')].getparent().xpath('./w:tc',namespaces=NS)
+   assert [''.join(c.xpath('.//w:t/text()',namespaces=NS)) for c in cells]==[
+    '6c',inference['topic'],inference['section'],inference['status']+'. '+inference['applicability_and_notes']]
   checks[name]={'tables':len(tables),'page_footer':True,'editable_gt_ooxml':True}
   if name=='Supplement':checks[name]['twenty_tables_in_citation_order']=True
 for name in ['results','supplement']:

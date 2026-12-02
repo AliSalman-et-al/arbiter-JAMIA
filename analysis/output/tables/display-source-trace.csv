@@ -37278,7 +37278,7 @@ reporting-checklist-skeleton,9,section,"Methods, ARBITER workflow; Methods, Benc
 reporting-checklist-skeleton,10,section,"Methods, Benchmark and reference assessments; Methods, Measures; eTables 4 and 11-12"
 reporting-checklist-skeleton,11,section,"Methods, Benchmark and reference assessments"
 reporting-checklist-skeleton,12,section,"Methods, ARBITER workflow; Methods, Benchmark and reference assessments"
-reporting-checklist-skeleton,13,section,"Methods, Benchmark and reference assessments; Supplement, Prompt templates"
+reporting-checklist-skeleton,13,section,Methods (Benchmark and Reference Assessments; Statistical Analysis)
 reporting-checklist-skeleton,14,section,"Methods, ARBITER workflow; Methods, Measures; Supplement, Prompt templates"
 reporting-checklist-skeleton,15,section,"Methods, ARBITER workflow; Methods, Measures"
 reporting-checklist-skeleton,16,section,"Methods, Measures; Table 2; Discussion, paragraphs 8-12"
@@ -37406,7 +37406,7 @@ reporting-checklist-skeleton,9,applicability_and_notes,"Captured text and page-i
 reporting-checklist-skeleton,10,applicability_and_notes,"Trial exclusions, missing-rating disagreement rules, label-prevalence checks and source-specific versus paired eligibility are reported."
 reporting-checklist-skeleton,11,applicability_and_notes,"The model identifier, reasoning effort and host version are stated. The last training date and an immutable model-snapshot identifier are not stated."
 reporting-checklist-skeleton,12,applicability_and_notes,An existing proprietary model is evaluated with workflow instructions and tools. The study does not train or fine-tune model weights.
-reporting-checklist-skeleton,13,applicability_and_notes,"Reasoning effort, host version, isolated settings and one run per arm per trial are stated. Temperature, output-length limits and an inference seed are not reported."
+reporting-checklist-skeleton,13,applicability_and_notes,The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 20). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported.
 reporting-checklist-skeleton,14,applicability_and_notes,"Answers, evidence, justifications and domain ratings are defined. Proposed and adopted ARBITER ratings are distinguished."
 reporting-checklist-skeleton,15,applicability_and_notes,Ordinal RoB 2 categories and software-applied decision rules are described. No probability threshold is used.
 reporting-checklist-skeleton,16,applicability_and_notes,Rating and answer agreement and structural checks are reported. The relevance or support of generated rationales was not independently assessed.
@@ -37790,7 +37790,7 @@ reporting-checklist,9,section,"Methods, ARBITER workflow; Methods, Benchmark and
 reporting-checklist,10,section,"Methods, Benchmark and reference assessments; Methods, Measures; eTables 4 and 11-12"
 reporting-checklist,11,section,"Methods, Benchmark and reference assessments"
 reporting-checklist,12,section,"Methods, ARBITER workflow; Methods, Benchmark and reference assessments"
-reporting-checklist,13,section,"Methods, Benchmark and reference assessments; Supplement, Prompt templates"
+reporting-checklist,13,section,Methods (Benchmark and Reference Assessments; Statistical Analysis)
 reporting-checklist,14,section,"Methods, ARBITER workflow; Methods, Measures; Supplement, Prompt templates"
 reporting-checklist,15,section,"Methods, ARBITER workflow; Methods, Measures"
 reporting-checklist,16,section,"Methods, Measures; Table 2; Discussion, paragraphs 8-12"
@@ -37918,7 +37918,7 @@ reporting-checklist,9,applicability_and_notes,"Captured text and page-image hand
 reporting-checklist,10,applicability_and_notes,"Trial exclusions, missing-rating disagreement rules, label-prevalence checks and source-specific versus paired eligibility are reported."
 reporting-checklist,11,applicability_and_notes,"The model identifier, reasoning effort and host version are stated. The last training date and an immutable model-snapshot identifier are not stated."
 reporting-checklist,12,applicability_and_notes,An existing proprietary model is evaluated with workflow instructions and tools. The study does not train or fine-tune model weights.
-reporting-checklist,13,applicability_and_notes,"Reasoning effort, host version, isolated settings and one run per arm per trial are stated. Temperature, output-length limits and an inference seed are not reported."
+reporting-checklist,13,applicability_and_notes,The main analyses used the original run per arm. Two repeat runs per arm used the same settings for the post hoc repeatability analysis (eTable 20). Claude Code 2.1.278 exposed no temperature or seed controls. Output-length limits are not reported.
 reporting-checklist,14,applicability_and_notes,"Answers, evidence, justifications and domain ratings are defined. Proposed and adopted ARBITER ratings are distinguished."
 reporting-checklist,15,applicability_and_notes,Ordinal RoB 2 categories and software-applied decision rules are described. No probability threshold is used.
 reporting-checklist,16,applicability_and_notes,Rating and answer agreement and structural checks are reported. The relevance or support of generated rationales was not independently assessed.
