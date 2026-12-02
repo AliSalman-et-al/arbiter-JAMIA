@@ -170,7 +170,7 @@ etable14 <- read_selection_csv('display-supplement-trial-selection-and-assessed-
 check(identical(selected[['Trial ID']],source_trials[['Trial ID']]) &&
   identical(selected[[comparison_column]],source_trials[['Label comparison']]) &&
   identical(etable14[[comparison_column]],source_trials[['Label comparison']]),
-  'eTable 14 preserves published-label comparisons verbatim')
+  'eTable 2 preserves published-label comparisons verbatim')
 approved <- readr::read_csv('data-curated/assessed-comparisons.csv',
   col_types=readr::cols(.default='c'),trim_ws=FALSE)
 approval <- match(source_trials[['Trial ID']],approved$slug)
@@ -181,7 +181,7 @@ check(sum(flag=='Yes')==11L &&
   all(vapply(list(selected,etable14),function(table)
     identical(table[['Assessed comparison']],expected) &&
     identical(table[['Assessed comparison differs']],flag),logical(1))),
-  'eTable 14 shows 11 approved assessed comparisons and otherwise uses workbook comparisons')
+  'eTable 2 shows 11 approved assessed comparisons and otherwise uses workbook comparisons')
 assessed_result <- vapply(seq_len(nrow(selected)),function(i) {
   fields <- c(selected$Outcome[i],expected[i],selected[['Time point']][i],
     selected[['Numerical result as printed']][i])
@@ -204,4 +204,4 @@ check(identical(lapply(outside,identity),lapply(etable15,identity)) &&
   identical(lapply(outside[outside$Trial!='Heard 2023',],identity),lapply(source_outside,identity)) &&
   sum(outside$Trial=='Heard 2023' & grepl('Same RCT as Getgood 2020',outside$Reason,fixed=TRUE))==1L &&
   identical(unname(counts),c(7L,4L,3L,2L,3L)) && nrow(selected)+sum(counts)==121L,
-  'eTable 15 accounts for 121 considered entries, 105 obtained reports and 102 analyzed trials')
+  'eTable 3 accounts for 121 considered entries, 105 obtained reports and 102 analyzed trials')

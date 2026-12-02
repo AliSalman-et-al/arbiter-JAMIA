@@ -11,9 +11,9 @@ METHODS_APPENDIX <- c(
   'Evidence records and source verification'=paste('ARBITER retains captured documents, versioned extracted text, selected evidence, signalling answers and proposed/adopted ratings. Table 2 section C reports 1,538/1,538 active required answers citing evidence, 1,407/1,407 text spans with complete binding fields, 14/14 image records with complete fields, and 102/102 exported records passing verification. Text selection uses returned passage references, page/line ranges or copied text as a locator. Copied text must match the captured source; unmatched or ambiguous selections are rejected. Software stores the captured source slice with source identity, page and character offsets. The structural audit counts distinct cited records in current active answers, excluding superseded histories. Text spans require quotation, source/version identity and valid page/offset records. Visual records require a captured source, page, PNG hash, valid region and transcription. Image transcriptions are model-written. The audit did not independently re-extract quotations or judge their relevance, completeness or support. Assessment-file verification is a separate structural check. Unassisted evidence traces were unavailable. The repository AVATAR answer and evidence CSVs retain the worked example without duplicating its full trace here.'),
   'Runtime and API equivalents'=paste('Runtime sums recorded model-turn elapsed durations. API list-price equivalents use frozen 18 October 2026 rates in US dollars per million tokens. Sonnet uncached input 2.00, one-hour cache write 4.00, five-minute write 2.50, cache read 0.10 and output 10.00. Output includes thinking tokens. Main-thread events are deduplicated by message identity within turn; synthetic zero-usage events are excluded. Additional-call usage is total recorded model usage minus terminal usage, using one-hour cache writes for the main reconstruction. Equivalents sum the rate-weighted tokens over recorded calls and divide by one million. Routing was global without a geographic multiplier. Runs used a subscription, so equivalents are not expenditure. Source summaries include medians and IQRs and means and standard deviations. Paired contrasts compare means. Alternative five-minute cache-write assumptions, reconstruction bounds and signed token gaps are retained in the linked current API ledgers. Human review time was not measured.'))
 RUN_PROVENANCE <- c(
-  'Both arms used claude-sonnet-5-5 at medium effort in Claude Code 2.1.278. The original run assessed each trial once per arm. Each arm was run twice more with the same settings for the post hoc repeatability analysis (eTable 20). The original ARBITER run was on 12 October 2026 and the original direct prompting run on 14 October. Immutable model-snapshot identity across dates was not established. Isolated settings disabled memory and external connectors. The protocol allowed Continue at most twice per phase without coaching. Direct prompting received the task and fixed output-format instruction without RoB 2 guidance. ARBITER additionally received the packaged assessment instructions, RoB 2 guidance and software tools.',
+  'Both arms used claude-sonnet-5-5 at medium effort in Claude Code 2.1.278. The original run assessed each trial once per arm. Each arm was run twice more with the same settings for the post hoc repeatability analysis (eTable 17). The original ARBITER run was on 12 October 2026 and the original direct prompting run on 14 October. Immutable model-snapshot identity across dates was not established. Isolated settings disabled memory and external connectors. The protocol allowed Continue at most twice per phase without coaching. Direct prompting received the task and fixed output-format instruction without RoB 2 guidance. ARBITER additionally received the packaged assessment instructions, RoB 2 guidance and software tools.',
   'The evaluated revision was 2848c7926a2acc25402345a42be39d695a99861a; public ARBITER 1.0.0 is 2f549ae30f056ff441ea61a04b719968716f2219. Findings concern the evaluated revision. Development included ten prostate-cancer trials and synthetic cases. Benchmark non-use in development is author-attested; complete exposure, prompt-selection and version-freeze histories remain pending.')
-SUPPLEMENT_SPECS <- list(
+SUPPLEMENT_TEMPLATE_SPECS <- list(
   c('Source meta-analyses and benchmark composition','benchmark-set'),
   c('Pooled distribution of domain ratings','label-distributions'),
   c('Agreement with independent human reviews','expert-agreement'),
@@ -34,6 +34,8 @@ SUPPLEMENT_SPECS <- list(
   c('Direction of disagreement by reference','disagreement-direction'),
   c('Agreement with published labels covering the same result','same-result-published-agreement'),
   c('Repeatability sensitivity analysis','repeatability'))
+SUPPLEMENT_ORDER <- c(1,14,15,2,3,4,5,6,18,16,17,7,8,19,9,10,20,11,12,13)
+SUPPLEMENT_SPECS <- SUPPLEMENT_TEMPLATE_SPECS[SUPPLEMENT_ORDER]
 supplement_number <- function(caption) match(caption,vapply(SUPPLEMENT_SPECS,`[`,character(1),1))
 clean_display <- function(x) {
   for(k in names(x)) {
@@ -117,8 +119,9 @@ supplement_entries <- function(inputs) {
     revision_pair_display('severity-stratified-agreement',c('reference','stratum')),
     clean_display(read_display('disagreement-direction')),
     same_result_display(),list())
-  lapply(seq_along(SUPPLEMENT_SPECS),function(i) list(number=i,title=SUPPLEMENT_SPECS[[i]][1],
-    source=SUPPLEMENT_SPECS[[i]][2],data=data[[i]]))
+  lapply(seq_along(SUPPLEMENT_TEMPLATE_SPECS),function(i) list(
+    number=match(i,SUPPLEMENT_ORDER),title=SUPPLEMENT_TEMPLATE_SPECS[[i]][1],
+    source=SUPPLEMENT_TEMPLATE_SPECS[[i]][2],data=data[[i]]))
 }
 SUPPLEMENT_HTML <- new.env(parent=emptyenv())
 SUPPLEMENT_HTML$tables <- list()
@@ -141,7 +144,7 @@ supplement_note <- function(e) {
     'benchmark-set'='DOI, digital object identifier; SC, Some concerns. Published domain counts pool five domains per trial, ordered Low / SC / High. Overall given indicates whether a Published Overall judgment was recorded.',
     'published-agreement'='Pooled N=510; each domain N=102. All-Low rates every cell Low. Exact agreement is n/N (%); paired differences are percentage points. Kappa is linearly weighted Cohen\'s kappa; its differences are in coefficient units. A dash indicates an undefined or omitted value.',
     'expert-agreement'='Human reviews were recorded before blinded label choices. Pooled N=510; each domain N=102. Between-review rows compare the human reviews. Exact agreement is n/N (%); differences are percentage points. Kappa is linearly weighted Cohen\'s kappa; its differences are in coefficient units.',
-    'label-distributions'='Values are n/N (%), with 510 cells per source. Category disagreements appear in eTable 6. References are not treated as error-free.',
+    'label-distributions'='Values are n/N (%), with 510 cells per source. Category disagreements appear in eTable 8. References are not treated as error-free.',
     'category-disagreements'='Rows give human-reference ratings; columns give model predictions, including missing predictions. Counts sum to 510 per review/arm pair. Disagreements are not verified errors.',
     'signalling-eligibility'='Counts are answer components, not trials. Eligibility requires matching trial, domain, question and component. Exclusion reasons are mutually exclusive within each source comparison; paired contrasts use the intersection.',
     'paired-question'=paste('Differences are ARBITER minus Direct prompting percentage points among components evaluable in both arms. Not evaluable indicates no paired components. Five-level coding keeps all answers separate; collapsed coding merges yes/probably yes and no/probably no, retaining no information.',CI_NOTE),
@@ -158,23 +161,26 @@ build_supplement <- function(inputs) {
   entries <- supplement_entries(inputs)
   dir.create('../docs/revision',showWarnings=FALSE,recursive=TRUE)
   readr::write_csv(tibble(old=if_else(seq_along(entries)<=13L,seq_along(entries),NA_integer_),
-    new=seq_along(entries),title=vapply(entries,`[[`,'','title')),
+    new=seq_along(entries),title=vapply(entries,`[[`,'','title'),
+    final=vapply(entries,`[[`,integer(1),'number')),
     '../docs/revision/ETABLE-CROSSWALK.csv',na='')
   SUPPLEMENT_HTML$tables <- list()
   doc <- manuscript_doc() |> manuscript_par('ARBITER supplementary tables and materials',style='heading 1') |>
     manuscript_par('CONTENTS AND STABLE DISPLAY LOCATORS',style='heading 2')
+  # Render in template slot order before the Word layout step moves complete families.
+  html_tables <- vector('list',length(entries))
   for(e in entries) {
+    SUPPLEMENT_HTML$tables <- list()
     if(e$source=='repeatability') {
       doc <- add_repeatability_tables(doc,e)
-      next
+    } else if(is.null(e$data)) {
+      doc <- add_requested_posthoc_tables(doc,e)
+    } else {
+      doc <- officer::body_add_break(doc) |> manuscript_par(paste0('eTable ',e$number,'. ',e$title),style='heading 2')
+      rows <- if(e$source=='benchmark-set') 9L else if(e$source=='category-disagreements' || ncol(e$data)>6L) 12L else 18L
+      doc <- add_paginated_table(doc,e$data,e$title,supplement_note(e),rows)
     }
-    if(is.null(e$data)) {
-      doc <- add_requested_posthoc_tables(doc,e$source)
-      next
-    }
-    doc <- officer::body_add_break(doc) |> manuscript_par(paste0('eTable ',e$number,'. ',e$title),style='heading 2')
-    rows <- if(e$source=='benchmark-set') 9L else if(e$source=='category-disagreements' || ncol(e$data)>6L) 12L else 18L
-    doc <- add_paginated_table(doc,e$data,e$title,supplement_note(e),rows)
+    html_tables[[e$number]] <- SUPPLEMENT_HTML$tables
   }
   doc <- officer::body_add_break(doc) |> manuscript_par('PROMPT TEMPLATES',style='heading 2')
   prompts <- read_display('prompt-template-example')
@@ -184,7 +190,7 @@ build_supplement <- function(inputs) {
   }
   unlink('output/tables/display-supplement-tripod-llm-reporting-map.csv')
   save_manuscript_doc(doc,'output/manuscript/Supplement.docx')
-  writeLines(paste(SUPPLEMENT_HTML$tables,collapse='\n<!--GT_TABLE_BOUNDARY-->\n'),'output/manuscript/qa/supplement-gt.html')
+  writeLines(paste(unlist(html_tables,use.names=FALSE),collapse='\n<!--GT_TABLE_BOUNDARY-->\n'),'output/manuscript/qa/supplement-gt.html')
   build_reporting_map()
   invisible(entries)
 }
@@ -195,9 +201,9 @@ build_reporting_map <- function() {
   readr::write_csv(checklist,'output/tables/reporting-checklist-skeleton.csv',na='')
   doc <- manuscript_doc() |>
     manuscript_par('TRIPOD-LLM reporting checklist',style='heading 1') |>
-    manuscript_par('ARBITER: inspectable agentic risk-of-bias assessment of randomized trials') |>
+    manuscript_par('ARBITER: agentic risk-of-bias assessment of randomized trials') |>
     manuscript_par('The study is an LLM evaluation with risk-of-bias classification, evidence retrieval and generated justifications. Locations use manuscript section headings and numbered displays because pagination is not fixed. Item labels are abbreviated from the 2025 checklist.') |>
-    manuscript_par('Reported identifies information at the cited location. Partial identifies an unreported component. Not reported means no statement was found. Not applicable is explained for each item. Author declarations supplied on 3 November 2026 are identified explicitly.')
+    manuscript_par('Reported identifies information at the cited location. Partial identifies an unreported component. Not reported means no statement was found. Not applicable is explained for each item.')
   doc <- officer::body_add_fpar(doc,officer::fpar(officer::hyperlink_ftext(
     text='Official TRIPOD-LLM checklist (Gallifant et al., Nature Medicine, 2025)',
     href='https://www.tripod-statement.org/wp-content/uploads/2025/01/TRIPOD-LLM-Checklist.pdf')))

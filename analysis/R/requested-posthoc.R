@@ -127,13 +127,14 @@ posthoc_display <- function(file) {
     `ARBITER minus Direct prompting`,`All-Low`,any_of('Human Review 1'))
 }
 
-add_requested_posthoc_tables <- function(doc,section) {
-  note <- paste('Exact agreement is n/N (%); its differences are percentage points. Coefficient differences are in coefficient units. Missing model ratings count as disagreements; missing counts are in eTable 8.',CI_NOTE)
+add_requested_posthoc_tables <- function(doc,e) {
+  section <- e$source
+  heading <- paste0('eTable ',e$number,'. ',e$title)
+  note <- paste('Exact agreement is n/N (%); its differences are percentage points. Coefficient differences are in coefficient units. Missing model ratings count as disagreements; missing counts are in eTable 13.',CI_NOTE)
   # Split by metric: four comparison columns stay readable on a portrait page.
   for(file in intersect(section,c('four-metrics','overall-agreement'))) {
     title <- if(file=='four-metrics') 'Agreement under four metrics' else 'Overall judgment agreement'
-    number <- if(file=='four-metrics') 4L else 9L
-    doc <- officer::body_add_break(doc) |> manuscript_par(paste0('eTable ',number,'. ',title),style='heading 2')
+    doc <- officer::body_add_break(doc) |> manuscript_par(heading,style='heading 2')
     x <- posthoc_display(file)
     hh <- filter(x,!is.na(`Human Review 1`)) |> select(Reference,Domain,N,Metric,`Human Review 1`)
     x <- x |> select(-`Human Review 1`)
@@ -155,7 +156,7 @@ add_requested_posthoc_tables <- function(doc,section) {
     fmt_ci(ifelse(x$metric=='accuracy',100,1)*x$lower,ifelse(x$metric=='accuracy',100,1)*x$upper,3))
   x <- x |> select(domain,metric,source,value) |> pivot_wider(names_from=source,values_from=value) |>
     rename(Domain=domain,Metric=metric)
-  doc <- officer::body_add_break(doc) |> manuscript_par('eTable 5. Model agreement relative to human agreement',style='heading 2') |>
+  doc <- officer::body_add_break(doc) |> manuscript_par(heading,style='heading 2') |>
     add_paginated_table(x,'Model agreement relative to human agreement',paste('For each arm, D is its mean agreement with the two human reviews minus agreement between those reviews, recomputed in every resample. Exact-agreement differences are percentage points; kappa differences are in coefficient units.',CI_NOTE),12L)
   }
   if(section=='rating-distribution') {
@@ -164,11 +165,11 @@ add_requested_posthoc_tables <- function(doc,section) {
     mutate(value=paste0(count,' (',sprintf('%.1f',percent),'%)')) |>
     select(domain,source,n,label,value) |> pivot_wider(names_from=label,values_from=value) |>
     select(domain,source,n,all_of(c(LABELS,'Missing')))
-  doc <- officer::body_add_break(doc) |> manuscript_par('eTable 8. Distribution of ratings by source',style='heading 2') |>
+  doc <- officer::body_add_break(doc) |> manuscript_par(heading,style='heading 2') |>
     add_paginated_table(x,'Distribution of ratings by source','Values are counts (%). Pooled N=510; each domain and Overall N=102. Human Overall judgments were not recorded.',10L)
   }
   if(section=='overall-availability') {
-  doc <- officer::body_add_break(doc) |> manuscript_par('eTable 10. Overall judgment availability',style='heading 2') |>
+  doc <- officer::body_add_break(doc) |> manuscript_par(heading,style='heading 2') |>
     add_paginated_table(read_display('posthoc-overall-availability') |> select(-analysis,-provenance),'Overall judgment availability','Recorded Overall judgments only. Human Overall judgments were not independently recorded; derived ratings are excluded.',5L)
   }
   doc

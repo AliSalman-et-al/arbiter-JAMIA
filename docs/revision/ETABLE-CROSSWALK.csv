@@ -1,21 +1,21 @@
-old,new,title
-1,1,Source meta-analyses and benchmark composition
-2,2,Pooled distribution of domain ratings
-3,3,Agreement with independent human reviews
-4,4,Agreement under four metrics
-5,5,Model agreement relative to human agreement
-6,6,Pooled category disagreements
-7,7,Agreement with Published labels
-8,8,Distribution of ratings by source
-9,9,Overall judgment agreement
-10,10,Overall judgment availability
-11,11,Signalling eligibility counts
-12,12,Signalling-answer agreement
-13,13,Paired signalling-answer differences by question
-,14,Trial selection and assessed results
-,15,Trials outside the analysis set and replacements
-,16,Sensitivity and specificity by reference
-,17,Exact agreement by reference rating severity
-,18,Direction of disagreement by reference
-,19,Agreement with published labels covering the same result
-,20,Repeatability sensitivity analysis
+old,new,title,final
+1,1,Source meta-analyses and benchmark composition,1
+2,2,Pooled distribution of domain ratings,4
+3,3,Agreement with independent human reviews,5
+4,4,Agreement under four metrics,6
+5,5,Model agreement relative to human agreement,7
+6,6,Pooled category disagreements,8
+7,7,Agreement with Published labels,12
+8,8,Distribution of ratings by source,13
+9,9,Overall judgment agreement,15
+10,10,Overall judgment availability,16
+11,11,Signalling eligibility counts,18
+12,12,Signalling-answer agreement,19
+13,13,Paired signalling-answer differences by question,20
+,14,Trial selection and assessed results,2
+,15,Trials outside the analysis set and replacements,3
+,16,Sensitivity and specificity by reference,10
+,17,Exact agreement by reference rating severity,11
+,18,Direction of disagreement by reference,9
+,19,Agreement with published labels covering the same result,14
+,20,Repeatability sensitivity analysis,17

@@ -44,7 +44,7 @@ study_flow_plot <- function(cells) {
       'ARBITER\nComplete workflow\nGuidance, tools and rules',
       'Unassisted\nMinimal task and\nformat prompt',
       'Human Reviewers\nTwo independent reviews\nRatings and signaling answers\nfrozen before label exposure',
-      'Paired AI outputs: 510 domain cells per arm\nSame reported model identifier and supplied trial files\nOne run per arm for the main analysis\nTwo additional runs per arm for repeatability (eTable 20)',
+      'Paired AI outputs: 510 domain cells per arm\nSame reported model identifier and supplied trial files\nOne run per arm for the main analysis\nTwo additional runs per arm for repeatability (eTable 17)',
       'Human Review 1 and 2\n510 ratings per review\nPlus signaling answers',
       'Full-cohort comparison\nEach AI arm against each human review\nAll 510 domain cells retained\nSignaling: paired eligible components',
       'Later blinded label choice\nHuman reviewers choose among\nthree randomly ordered labels\nRetain 80 arm-discordant cells',

@@ -177,7 +177,7 @@ def supplement(path):
     toc = target.xpath('./w:p[w:pPr/w:pStyle/@w:val="TOC1"]')
     front, landscape = target.xpath('./w:p[w:pPr/w:sectPr]')
     old_nodes = list(target)[target.index(front) + 1:target.index(landscape)]
-    first_new = next(p for p in paragraphs if text(p).startswith('eTable 14.'))
+    first_new = next(p for p in paragraphs if re.fullmatch(r'eTable \d+\. Trial selection and assessed results', text(p)))
     retained_heads = [p for p in old_nodes if heading_style(p)]
     assert len(retained_heads) == paragraphs.index(first_new) - 2
     for dst, src in zip(list(target)[:2] + retained_heads, paragraphs):
@@ -210,6 +210,23 @@ def supplement(path):
     end_toc = toc[-1]
     for i, heading in enumerate(new_titles, 14):
         add_toc_entry(end_toc, toc[1], heading, i)
+    # Move populated template blocks intact, including their continuation pages.
+    nodes = list(target)[target.index(front) + 1:target.index(landscape)]
+    starts = [(int(match[1]), i) for i, node in enumerate(nodes)
+              if node.tag == qn('w:p') and (match := re.match(r'^eTable (\d+)\.', text(node)))]
+    ends = [i for _, i in starts[1:]] + [len(nodes)]
+    for _, start, end in sorted((number, i, j) for (number, i), j in zip(starts, ends)):
+        for node in nodes[start:end]:
+            landscape.addprevious(node)
+
+    by_anchor = {link.get(qn('w:anchor')): p
+                 for p in target.xpath('./w:p[w:pPr/w:pStyle/@w:val="TOC1"]')
+                 for link in p.xpath('./w:hyperlink') if p is not end_toc}
+    sorted_headings = [p for p in target.xpath('./w:p[w:bookmarkStart]') if re.match(r'^eTable \d+\.', text(p))]
+    for heading in sorted_headings:
+        anchor = next(name for name in heading.xpath('./w:bookmarkStart/@w:name') if name in by_anchor)
+        end_toc.addprevious(by_anchor[anchor])
+
     set_text(end_toc.xpath('./w:hyperlink//w:t')[1], '')
 
     end_paragraphs = target.xpath('./w:p')[target.xpath('./w:p').index(landscape) + 1:]

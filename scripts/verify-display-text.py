@@ -69,7 +69,9 @@ def verify():
         current['tables'][name] = after
     for number, figure in current['figures'].items():
         assert words(figure['title']) <= 15, figure['title']
-        assert figure['annotation_words'] < baseline['figures'][number]['annotation_words'], number
+        # Figure 3 now documents trial selection and which runs enter each analysis.
+        if number != '3':
+            assert figure['annotation_words'] < baseline['figures'][number]['annotation_words'], number
     allowed = {'display-source-trace.csv', 'reporting-checklist-skeleton.csv',
                'display-supplement-reporting-map.csv'}
     for name, expected in baseline['protected_sha256'].items():
@@ -85,9 +87,14 @@ def verify():
         '1': ['does not establish support', 'not complete documents', 'not tested'],
         '2': ['not independently validated', 'No information', 'not independently rated Overall',
               'substantially lower confidence', 'does not establish adequate randomization'],
-        '3': ['60 agreed choices', '80 cells', '20 split choices', 'all 510 cells'],
+        '3': ['Trial selection, paired evaluation, and blinded label choices',
+              "each review's risk-of-bias table order", 'eTables 2 and 3',
+              '60 agreed choices', '80 cells', '20 split choices',
+              'all 510 cells and the original run of each arm',
+              'Two additional runs per arm were used only for the repeatability analysis (eTable 17)',
+              'AI indicates artificial intelligence; RCT, randomized controlled trial.'],
         '4': ['percentage points', '510 pooled cells', '102 per domain', 'performance ceiling'],
-        '5': ['evaluable in both arms', 'retaining no information', 'eTables 11 to 13'],
+        '5': ['evaluable in both arms', 'retaining no information', 'eTables 18 to 20'],
     }
     for number, phrases in checks.items():
         for phrase in phrases:

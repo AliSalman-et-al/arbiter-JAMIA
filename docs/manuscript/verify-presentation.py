@@ -54,7 +54,15 @@ for name in ['Table1','Table2','Table3','Main-analysis','Supplement','TRIPOD-LLM
    for number in range(1,metadata.SUPPLEMENT_TABLE_COUNT+1):
     assert any(p.startswith(f'eTable {number}.') for p in paragraphs),f'Missing eTable {number}'
    # Trial-selection cells include source wording, including post hoc results.
-   retained_tables=doc.xpath('//w:tbl[following-sibling::w:p[starts-with(w:r/w:t,"eTable 14.")]]',namespaces=NS)
+   retained_tables=[]
+   family=None
+   for node in doc.xpath('/w:document/w:body/*',namespaces=NS):
+    if node.tag.endswith('}p') and not node.xpath('w:pPr/w:pStyle/@w:val="TOC1"',namespaces=NS):
+     match=re.match(r'^eTable (\d+)\.', ''.join(node.xpath('.//w:t/text()',namespaces=NS)))
+     if match:
+      family=int(match[1])
+    if node.tag.endswith('}tbl') and family in {1,4,5,6,7,8,12,13,15,16,18,19,20}:
+     retained_tables.append(node)
    assert len(retained_tables)==43
    assert not re.search(r'post[ -]?hoc',' '.join(''.join(t.xpath('.//w:t/text()',namespaces=NS))
                    for t in retained_tables),re.I),'Post hoc term remains in the circulated tables'
@@ -62,8 +70,8 @@ for name in ['Table1','Table2','Table3','Main-analysis','Supplement','TRIPOD-LLM
    assert headings==list(range(1,metadata.SUPPLEMENT_TABLE_COUNT+1)),headings
    assert not any(re.match(r'eTable \d+[A-Z][ .]',p) for p in paragraphs),'Lettered eTable remains'
    assert not any(re.search(r'post[ -]?hoc',p,re.I) for p in paragraphs if p.startswith('eTable ')), 'Post hoc table label remains'
-   for caption in ('eTable 6. Pooled category disagreements',
-                   'eTable 13. Paired signaling-answer differences by question','eTable 11. Signaling eligibility counts'):
+   for caption in ('eTable 8. Pooled category disagreements',
+                   'eTable 20. Paired signaling-answer differences by question','eTable 18. Signaling eligibility counts'):
     assert caption in paragraphs,caption
    for value in ('−39.6','−28.4'):
     assert value in text,('Retained adverse diagnostic missing',value)

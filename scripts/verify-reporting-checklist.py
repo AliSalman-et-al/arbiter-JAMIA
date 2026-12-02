@@ -1,7 +1,7 @@
 """Verify the reporting checklist against its manuscript and official item list."""
 from collections import Counter
 import csv
-import hashlib
+import argparse
 import json
 from pathlib import Path
 import re
@@ -15,12 +15,31 @@ OUT = ROOT / 'analysis/output/manuscript'
 NS = {'w': 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'}
 
 
-def verify():
+def accepted_paragraphs(path):
+    with ZipFile(path) as archive:
+        doc = etree.fromstring(archive.read('word/document.xml'))
+    for node in doc.xpath('//w:del|//w:delText|//w:moveFrom|//w:tr[w:trPr/w:del]', namespaces=NS):
+        node.getparent().remove(node)
+    return [''.join(p.xpath('.//w:t/text()', namespaces=NS))
+            for p in doc.xpath('/w:document/w:body/w:p', namespaces=NS)]
+
+
+def verify(manuscript):
     record = json.loads(RECORD.read_text())
-    manuscript = Path(record['manuscript'])
-    assert hashlib.sha256(manuscript.read_bytes()).hexdigest() == record['manuscript_sha256'], 'Manuscript version changed'
-    text = manuscript.read_text(encoding='utf-8-sig')
-    headings = re.findall(r'^#{1,2} (.+)$', text, re.M)
+    headings = accepted_paragraphs(manuscript)
+    title = 'ARBITER: agentic risk-of-bias assessment of randomized trials'
+    assert title == headings[0]
+    for declaration in (
+        'This study used published reports and reviews and involved no human participants; ethics approval was not required.',
+        'This study received no funding.',
+        'A.S. and Z.A. developed ARBITER, which is open source; they receive no income from it. The other authors declare no competing interests.',
+    ):
+        assert declaration in headings
+    assert any('https://github.com/AliSalman-et-al/arbiter-rob2-evaluation' in p for p in headings)
+    with ZipFile(OUT / 'Supplement.docx') as archive:
+        supplement = etree.fromstring(archive.read('word/document.xml'))
+    numbers = {int(match[1]) for p in supplement.xpath('/w:document/w:body/w:p', namespaces=NS)
+               if (match := re.match(r'^eTable (\d+)\.', ''.join(p.xpath('./w:r/w:t/text()', namespaces=NS))))}
     with (ROOT / 'analysis/data-curated/reporting-checklist.csv').open(encoding='utf-8', newline='') as stream:
         rows = list(csv.DictReader(stream))
     tripod = [row for row in rows if row['guideline'] == 'TRIPOD-LLM']
@@ -34,25 +53,32 @@ def verify():
         for _, section in re.findall(r'\b(Methods|Results), ([^;]+)', row['section']):
             if section != 'opening paragraph':
                 assert section in headings, (row['item'], section)
-        for span in re.findall(r'\beTables? ([0-9]+(?:-[0-9]+)?(?: and [0-9]+(?:-[0-9]+)?)?)', row['section']):
-            assert all(1 <= int(number) <= 13 for number in re.findall(r'\d+', span)), row
+        for span in re.findall(r'\beTables? ((?:\d+[A-F]?(?:[–-]\d+[A-F]?)?)(?:(?:, | and )\d+[A-F]?(?:[–-]\d+[A-F]?)?)*)',
+                               row['section'] + '; ' + row['applicability_and_notes']):
+            assert all(int(number) in numbers for number in re.findall(r'\d+', span)), row
         for span in re.findall(r'\bTables? ([0-9]+(?:-[0-9]+)?)', row['section']):
             assert all(1 <= int(number) <= 3 for number in re.findall(r'\d+', span)), row
         for span in re.findall(r'\bFigures? ([0-9]+(?:-[0-9]+)?)', row['section']):
             assert all(1 <= int(number) <= 5 for number in re.findall(r'\d+', span)), row
     indexed = {row['item']: row for row in tripod}
-    assert 'authors deemed ethics approval unnecessary' in indexed['13']['applicability_and_notes']
-    assert 'publicly available data' in indexed['13']['applicability_and_notes']
+    assert 'ethics approval was not required' in indexed['13']['applicability_and_notes'].lower()
     assert 'no funding' in indexed['14a']['applicability_and_notes']
-    assert 'no conflicts of interest' in indexed['14b']['applicability_and_notes']
-    for item in ['13', '14a', '14b']:
-        assert indexed[item]['section'] == 'This checklist, author declaration'
+    assert 'receive no income' in indexed['14b']['applicability_and_notes']
+    for item, section in {'13': 'Ethics', '14a': 'Funding', '14b': 'Competing Interests',
+                          '14e': 'Data Availability'}.items():
+        assert section.upper() in headings
+        assert indexed[item]['section'].split(';')[0] == section
+    assert 'CC BY 4.0' in indexed['14e']['applicability_and_notes']
+    assert 'eTable 2' in indexed['14e']['applicability_and_notes']
+    assert indexed['14f']['status'] == 'Not reported'
+    assert 'Analysis code is not distributed' in indexed['14f']['applicability_and_notes']
     assert indexed['7a']['status'] == 'Partial'
     for item in ['14c', '14d', '15', '16a', '16b', '16c', '16d']:
         assert indexed[item]['status'] == 'Not applicable', item
     with ZipFile(OUT / 'TRIPOD-LLM.docx') as archive:
         doc = etree.fromstring(archive.read('word/document.xml'))
     visible = ' '.join(doc.xpath('//w:t/text()', namespaces=NS))
+    assert title in visible
     assert 'TRIPOD-LLM reporting checklist' in visible and 'GRRAS reporting checklist' in visible
     assert not re.search(r'pending|previous IMRaD|METHODS_APPENDIX|RUN_PROVENANCE|signalling|/rob2-assess', visible, re.I)
     items = []
@@ -66,28 +92,24 @@ def verify():
     assert len(items) == len(rows)
     for row, cells in zip(rows, items):
         assert cells == [row['item'], row['topic'], row['section'], row['status'] + '. ' + row['applicability_and_notes']], row['item']
-    metadata = {'reporting-checklist-skeleton.csv', 'display-supplement-reporting-map.csv'}
-    for name, expected in record['protected_sha256'].items():
-        path = ROOT / name
-        if path.name not in metadata:
-            assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, name
     issues = [row for row in tripod if row['status'] in {'Partial', 'Not reported'}]
     summary = {'status': 'PASS', 'official_item_order_complete': True,
-               'manuscript_unchanged': True, 'all_numerical_exports_and_figures_unchanged': True,
-               'author_declarations_preserved': True,
+               'revised_manuscript_locations_and_declarations_checked': True,
                'tripod_status_counts': dict(Counter(row['status'] for row in tripod)),
                'grras_status_counts': dict(Counter(row['status'] for row in grras)),
                'manuscript_reporting_gaps': issues}
     (ROOT / 'analysis/provenance/tripod-submission-verification.json').write_text(json.dumps(summary, indent=2) + '\n')
     notes = ['# Manuscript reporting checks', '',
-             'The checklist includes the author-supplied ethics, funding and conflict declarations. These declarations have not been inserted into the manuscript.', '',
+             'The checklist cites the revised manuscript’s Ethics, Funding and Competing Interests sections.', '',
              'The following items remain partial or unreported in the current manuscript. They are described explicitly in the completed checklist.', '',
              '| Item | Topic | Specific reporting gap |', '|---|---|---|']
     notes += [f"| {row['item']} | {row['topic']} | {row['applicability_and_notes']} |" for row in issues]
     notes += ['', 'The official downloadable 2025 form enumerates the item identifiers used here. Healthcare-setting and individual-patient items are marked not applicable with reasons; this does not assert protocol, registration or public-involvement facts that the authors have not supplied.']
     (OUT / 'TRIPOD-LLM-author-checks.md').write_text('\n'.join(notes) + '\n')
-    print('PASS: official item coverage, exact Word rows, current locations, author declarations and unchanged numerical outputs.')
+    print('PASS: official item coverage, exact Word rows, revised manuscript locations and author declarations.')
 
 
 if __name__ == '__main__':
-    verify()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--manuscript", type=Path, default=ROOT / "docs/revision/manuscript/ARBITER Manuscript revision.docx")
+    verify(parser.parse_args().manuscript)
