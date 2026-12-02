@@ -1,29 +1,29 @@
 {
-  "source_commit": "62ce071a1d4ca1e04bce10cfacdbf0e753e87718",
+  "source_commit": "66d68889973f9c2608fe6ef742fc85d8c37f760a",
   "files": {
     "index.html": {
       "sha256": "858ecc723c27219a8cbc6d2816912141e52235b8a4c35e1b3a80373f6f7ce946",
       "bytes": 3438
     },
     "results.html": {
-      "sha256": "81160427b0b8a229efe3f4cdce497e5860f3d31d12b463073170db40dfbfc768",
-      "bytes": 4353812
+      "sha256": "33059c34926144e8e4cd267752950da933f4bc6dd914911850c2f5452cea666f",
+      "bytes": 4353884
     },
     "supplement.html": {
-      "sha256": "fc32fe0518d106da994fa08d4736316012166ce12de03a6c34d1e565af16005d",
-      "bytes": 1472623
+      "sha256": "a5e3db3938b44fb60e35b4c8e508827079e20c735864881544a8f1f09e0cde51",
+      "bytes": 1473491
     },
     "output/manuscript/Main-analysis.docx": {
-      "sha256": "91547f218c40e1bf6dd60331a0720a5ab94f8461c2b5e7c085e1d8db327fe93e",
-      "bytes": 1019880
+      "sha256": "47e92b9810121e7b824ecd1627fdc74c2ebec8ffc349792c586eb6f6d0fc2810",
+      "bytes": 1020361
     },
     "output/manuscript/Supplement.docx": {
-      "sha256": "6e91acbcb9d1d7bf07c9734fd0f03fe5a22ecd2bd8d86344cefd35a1aa62ef23",
-      "bytes": 151480
+      "sha256": "c2d75fbefaf04fa46f69dafc30d3fd78ed652b4d5ce864f750087163b1256939",
+      "bytes": 150762
     },
     "output/manuscript/TRIPOD-LLM.docx": {
-      "sha256": "aa00a4706c1913cb0fb4da69b13d518785e1d6257d2ba7a312675f6298164e61",
-      "bytes": 26060
+      "sha256": "36797e80fe651e137ab75e94d0f84f67f1f2547a4e939a5a8610a9db4963708e",
+      "bytes": 26100
     },
     "output/manuscript/Table1.docx": {
       "sha256": "d43388dc75090892bc077e4a7ac51cec4cd8fc81dbc2f096f9018eda14ae66e3",
@@ -54,12 +54,12 @@
       "bytes": 1468282
     },
     "output/manuscript/Figure3.pdf": {
-      "sha256": "af530211c782f334948fe14a4567d50b7cc706d139eb2bc88c50963f661d017f",
-      "bytes": 12148
+      "sha256": "247fcdaec3c0f21234ee978b9f54bfa40827a460d174450f7673541da4d849f9",
+      "bytes": 12149
     },
     "output/manuscript/Figure3.png": {
-      "sha256": "7685add9789d43f190fb50fc777630ea10ab2b7908e8eaccf6ced9161846a9fc",
-      "bytes": 102252
+      "sha256": "ac4f0618057cec292ddba0ea4a61e0a8e6a0e4c004098c28d8bc3757168e74dc",
+      "bytes": 102292
     },
     "output/manuscript/Figure4.pdf": {
       "sha256": "79d1779c895446cf7235ce3845009087003bb137070a6bd8e44047cd96546d9e",
