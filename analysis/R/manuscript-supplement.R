@@ -221,7 +221,7 @@ build_reporting_map <- function() {
   readr::write_csv(checklist,'output/tables/reporting-checklist-skeleton.csv',na='')
   doc <- manuscript_doc() |>
     manuscript_par('TRIPOD-LLM reporting checklist',style='heading 1') |>
-    manuscript_par('ARBITER: agentic risk-of-bias assessment of randomized trials') |>
+    manuscript_par('ARBITER: agentic language-model risk-of-bias assessment of randomized trials compared with direct prompting') |>
     manuscript_par('The study is an LLM evaluation with risk-of-bias classification, evidence retrieval and generated justifications. Locations use manuscript section headings and numbered displays because pagination is not fixed. Item labels are abbreviated from the 2025 checklist.') |>
     manuscript_par('Reported identifies information at the cited location. Partial identifies an unreported component. Not reported means no statement was found. Not applicable is explained for each item.')
   doc <- officer::body_add_fpar(doc,officer::fpar(officer::hyperlink_ftext(

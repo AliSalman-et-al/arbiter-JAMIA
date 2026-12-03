@@ -27,8 +27,16 @@ def accepted_paragraphs(path):
 def verify(manuscript):
     record = json.loads(RECORD.read_text())
     headings = accepted_paragraphs(manuscript)
-    title = 'ARBITER: agentic risk-of-bias assessment of randomized trials'
-    assert title == headings[0]
+    title = 'ARBITER: agentic language-model risk-of-bias assessment of randomized trials compared with direct prompting'
+    assert title == headings[0], ('Manuscript title', headings[0])
+    for text in (
+        'All documents were in English.',
+        'Trial reports were published from 1996 to 2025.',
+        'We recommend that ARBITER users be trained in RoB 2.',
+    ):
+        assert any(text in paragraph for paragraph in headings), text
+    background = next(paragraph for paragraph in headings if paragraph.startswith('Background.'))
+    assert '(claude-sonnet-5-5)' in background
     for declaration in (
         'This study used published reports and reviews and involved no human participants; ethics approval was not required.',
         'This study received no funding.',
@@ -53,7 +61,7 @@ def verify(manuscript):
         for _, section in re.findall(r'\b(Methods|Results), ([^;]+)', row['section']):
             if section != 'opening paragraph':
                 assert section in headings, (row['item'], section)
-        for span in re.findall(r'\beTables? ((?:\d+[A-F]?(?:[–-]\d+[A-F]?)?)(?:(?:, | and )\d+[A-F]?(?:[–-]\d+[A-F]?)?)*)',
+        for span in re.findall(r'\beTables? ((?:\d+[A-F]?(?:[–-]\d+[A-F]?)?)(?:(?:, and |, | and )\d+[A-F]?(?:[–-]\d+[A-F]?)?)*)',
                                row['section'] + '; ' + row['applicability_and_notes']):
             assert all(int(number) in numbers for number in re.findall(r'\d+', span)), row
         for span in re.findall(r'\bTables? ([0-9]+(?:-[0-9]+)?)', row['section']):
@@ -70,9 +78,13 @@ def verify(manuscript):
         assert indexed[item]['section'].split(';')[0] == section
     assert 'CC BY 4.0' in indexed['14e']['applicability_and_notes']
     assert 'eTable 2' in indexed['14e']['applicability_and_notes']
-    assert indexed['14f']['status'] == 'Not reported'
+    assert indexed['14f']['status'] == 'Reported'
     assert 'Analysis code is not distributed' in indexed['14f']['applicability_and_notes']
-    assert indexed['7a']['status'] == 'Partial'
+    assert indexed['7a']['status'] == 'Reported'
+    assert Counter(row['status'] for row in rows) == {
+        'Reported': 52, 'Partial': 1, 'Not applicable': 11,
+    }
+    assert indexed['8c']['status'] == 'Partial'
     for item in ['14c', '14d', '15', '16a', '16b', '16c', '16d']:
         assert indexed[item]['status'] == 'Not applicable', item
     with ZipFile(OUT / 'TRIPOD-LLM.docx') as archive:
@@ -80,7 +92,7 @@ def verify(manuscript):
     visible = ' '.join(doc.xpath('//w:t/text()', namespaces=NS))
     assert title in visible
     assert 'TRIPOD-LLM reporting checklist' in visible and 'GRRAS reporting checklist' in visible
-    assert not re.search(r'pending|previous IMRaD|METHODS_APPENDIX|RUN_PROVENANCE|signalling|/rob2-assess', visible, re.I)
+    assert not re.search(r'pending|previous IMRaD|METHODS_APPENDIX|RUN_PROVENANCE|signalling|/rob2-assess|post hoc|rob2-kit', visible, re.I)
     items = []
     for table in doc.xpath('//w:tbl', namespaces=NS):
         assert table.xpath('./w:tblPr/w:tblLayout[@w:type="fixed"]', namespaces=NS)
@@ -98,14 +110,15 @@ def verify(manuscript):
                'tripod_status_counts': dict(Counter(row['status'] for row in tripod)),
                'grras_status_counts': dict(Counter(row['status'] for row in grras)),
                'manuscript_reporting_gaps': issues}
-    (ROOT / 'analysis/provenance/tripod-submission-verification.json').write_text(json.dumps(summary, indent=2) + '\n')
+    (ROOT / 'analysis/provenance/tripod-submission-verification.json').write_text(
+        json.dumps(summary, indent=2) + '\n', encoding='utf-8', newline='\n')
     notes = ['# Manuscript reporting checks', '',
              'The checklist cites the revised manuscript’s Ethics, Funding and Competing Interests sections.', '',
-             'The following items remain partial or unreported in the current manuscript. They are described explicitly in the completed checklist.', '',
-             '| Item | Topic | Specific reporting gap |', '|---|---|---|']
+             'Item 8c is the only partially reported item. The checklist describes the independent annotation process.', '',
+             '| Item | Topic | What is reported |', '|---|---|---|']
     notes += [f"| {row['item']} | {row['topic']} | {row['applicability_and_notes']} |" for row in issues]
     notes += ['', 'The official downloadable 2025 form enumerates the item identifiers used here. Healthcare-setting and individual-patient items are marked not applicable with reasons; this does not assert protocol, registration or public-involvement facts that the authors have not supplied.']
-    (OUT / 'TRIPOD-LLM-author-checks.md').write_text('\n'.join(notes) + '\n')
+    (OUT / 'TRIPOD-LLM-author-checks.md').write_text('\n'.join(notes) + '\n', encoding='utf-8', newline='\n')
     print('PASS: official item coverage, exact Word rows, revised manuscript locations and author declarations.')
 
 
