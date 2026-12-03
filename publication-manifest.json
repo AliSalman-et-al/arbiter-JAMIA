@@ -1,5 +1,5 @@
 {
-  "source_commit": "66d68889973f9c2608fe6ef742fc85d8c37f760a",
+  "source_commit": "f32531ad8ab8b9abc0c15a672494adcc41bb7a4e",
   "files": {
     "index.html": {
       "sha256": "858ecc723c27219a8cbc6d2816912141e52235b8a4c35e1b3a80373f6f7ce946",
@@ -22,8 +22,8 @@
       "bytes": 150762
     },
     "output/manuscript/TRIPOD-LLM.docx": {
-      "sha256": "36797e80fe651e137ab75e94d0f84f67f1f2547a4e939a5a8610a9db4963708e",
-      "bytes": 26100
+      "sha256": "931fa5fd47ea2602b0076dde02ad0865d6b68a3d62f2df856331d7a9b6e06b0c",
+      "bytes": 27249
     },
     "output/manuscript/Table1.docx": {
       "sha256": "d43388dc75090892bc077e4a7ac51cec4cd8fc81dbc2f096f9018eda14ae66e3",
